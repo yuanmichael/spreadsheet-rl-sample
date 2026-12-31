@@ -1,0 +1,9 @@
+{
+  "prompt": "prompt_v1.md",
+  "workbook": "Project Quotient Model.xlsx",
+  "template": "quotient",
+  "templateCaseSelector": "Scenarios!D5",
+  "circBreak": "Scenarios!D7",
+  "answerFormat": "generic",
+  "difficulty": "medium"
+}

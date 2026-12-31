@@ -1,0 +1,398 @@
+{
+    "schema_version": 1,
+    "id": "f9509e5c-abcb-41a6-b48b-3791ac2d6052",
+    "started_at": "2026-11-11T10:22:53Z",
+    "updated_at": "2026-12-28T19:19:05.258000Z",
+    "finished_at": "2026-12-28T19:19:05.258000Z",
+    "n_total_trials": 30,
+    "stats": {
+        "n_completed_trials": 30,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "claude-code__claude-opus-5-5[1m]__adhoc": {
+                "n_trials": 30,
+                "n_errors": 0,
+                "metrics": [],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1": [
+                            "orion-02-services-services-revenue__run-1",
+                            "orion-02-services-services-revenue__run-3",
+                            "orion-07-add-on-app-add-on__run-2",
+                            "orion-07-add-on-app-add-on__run-3",
+                            "orion-08-revenue-rewire-cohort-retention__run-1",
+                            "orion-08-revenue-rewire-cohort-retention__run-2",
+                            "orion-08-revenue-rewire-enterprise-jv__run-2",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-2",
+                            "kestrel-01-new-target-two-tiers__run-2",
+                            "kestrel-02-services-retainer-book__run-2",
+                            "kestrel-02-services-retainer-book__run-3",
+                            "kestrel-05-consumer-recipes-app__run-3",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-1",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-2",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-3",
+                            "quotient-01-plan-change-creator-channel__run-2",
+                            "quotient-01-plan-change-creator-channel__run-3"
+                        ],
+                        "0": [
+                            "orion-02-services-services-revenue__run-2",
+                            "orion-07-add-on-app-add-on__run-1",
+                            "orion-08-revenue-rewire-cohort-retention__run-3",
+                            "orion-08-revenue-rewire-enterprise-jv__run-1",
+                            "orion-08-revenue-rewire-enterprise-jv__run-3",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-1",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-3",
+                            "kestrel-01-new-target-two-tiers__run-1",
+                            "kestrel-01-new-target-two-tiers__run-3",
+                            "kestrel-02-services-retainer-book__run-1",
+                            "kestrel-05-consumer-recipes-app__run-1",
+                            "kestrel-05-consumer-recipes-app__run-2",
+                            "quotient-01-plan-change-creator-channel__run-1"
+                        ]
+                    },
+                    "score": {
+                        "91.8": [
+                            "orion-02-services-services-revenue__run-1"
+                        ],
+                        "67.6": [
+                            "orion-02-services-services-revenue__run-2"
+                        ],
+                        "87.6": [
+                            "orion-02-services-services-revenue__run-3"
+                        ],
+                        "94.0": [
+                            "orion-07-add-on-app-add-on__run-1"
+                        ],
+                        "95.5": [
+                            "orion-07-add-on-app-add-on__run-2"
+                        ],
+                        "85.5": [
+                            "orion-07-add-on-app-add-on__run-3"
+                        ],
+                        "69.6": [
+                            "orion-08-revenue-rewire-cohort-retention__run-1"
+                        ],
+                        "93.2": [
+                            "orion-08-revenue-rewire-cohort-retention__run-2"
+                        ],
+                        "47.9": [
+                            "orion-08-revenue-rewire-cohort-retention__run-3"
+                        ],
+                        "90.0": [
+                            "orion-08-revenue-rewire-enterprise-jv__run-1"
+                        ],
+                        "96.4": [
+                            "orion-08-revenue-rewire-enterprise-jv__run-2"
+                        ],
+                        "70.8": [
+                            "orion-08-revenue-rewire-enterprise-jv__run-3"
+                        ],
+                        "44.1": [
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-1"
+                        ],
+                        "80.2": [
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-2"
+                        ],
+                        "48.0": [
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-3"
+                        ],
+                        "75.3": [
+                            "kestrel-01-new-target-two-tiers__run-1"
+                        ],
+                        "71.4": [
+                            "kestrel-01-new-target-two-tiers__run-2"
+                        ],
+                        "80.4": [
+                            "kestrel-01-new-target-two-tiers__run-3"
+                        ],
+                        "90.9": [
+                            "kestrel-02-services-retainer-book__run-1"
+                        ],
+                        "88.4": [
+                            "kestrel-02-services-retainer-book__run-2"
+                        ],
+                        "74.9": [
+                            "kestrel-02-services-retainer-book__run-3"
+                        ],
+                        "44.2": [
+                            "kestrel-05-consumer-recipes-app__run-1"
+                        ],
+                        "51.7": [
+                            "kestrel-05-consumer-recipes-app__run-2"
+                        ],
+                        "96.1": [
+                            "kestrel-05-consumer-recipes-app__run-3"
+                        ],
+                        "70.2": [
+                            "proton-02-revenue-rebuild-revenue-by-office__run-1"
+                        ],
+                        "80.8": [
+                            "proton-02-revenue-rebuild-revenue-by-office__run-2"
+                        ],
+                        "85.2": [
+                            "proton-02-revenue-rebuild-revenue-by-office__run-3"
+                        ],
+                        "71.1": [
+                            "quotient-01-plan-change-creator-channel__run-1"
+                        ],
+                        "97.3": [
+                            "quotient-01-plan-change-creator-channel__run-2",
+                            "quotient-01-plan-change-creator-channel__run-3"
+                        ]
+                    },
+                    "outputs": {
+                        "25.0": [
+                            "orion-02-services-services-revenue__run-1",
+                            "orion-02-services-services-revenue__run-2",
+                            "orion-02-services-services-revenue__run-3"
+                        ],
+                        "30.0": [
+                            "orion-07-add-on-app-add-on__run-1",
+                            "orion-07-add-on-app-add-on__run-2",
+                            "orion-07-add-on-app-add-on__run-3",
+                            "orion-08-revenue-rewire-cohort-retention__run-1",
+                            "orion-08-revenue-rewire-cohort-retention__run-2",
+                            "orion-08-revenue-rewire-enterprise-jv__run-2",
+                            "orion-08-revenue-rewire-enterprise-jv__run-3",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-2",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-3",
+                            "kestrel-01-new-target-two-tiers__run-2",
+                            "kestrel-02-services-retainer-book__run-2",
+                            "kestrel-02-services-retainer-book__run-3",
+                            "kestrel-05-consumer-recipes-app__run-3",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-1",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-2",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-3",
+                            "quotient-01-plan-change-creator-channel__run-1",
+                            "quotient-01-plan-change-creator-channel__run-2",
+                            "quotient-01-plan-change-creator-channel__run-3"
+                        ],
+                        "29.347826086956523": [
+                            "orion-08-revenue-rewire-cohort-retention__run-3"
+                        ],
+                        "26.85185185185185": [
+                            "orion-08-revenue-rewire-enterprise-jv__run-1"
+                        ],
+                        "27.551020408163264": [
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-1"
+                        ],
+                        "16.065573770491806": [
+                            "kestrel-01-new-target-two-tiers__run-1"
+                        ],
+                        "27.049180327868854": [
+                            "kestrel-01-new-target-two-tiers__run-3"
+                        ],
+                        "25.71428571428571": [
+                            "kestrel-02-services-retainer-book__run-1"
+                        ],
+                        "26.752136752136753": [
+                            "kestrel-05-consumer-recipes-app__run-1"
+                        ],
+                        "27.692307692307693": [
+                            "kestrel-05-consumer-recipes-app__run-2"
+                        ]
+                    },
+                    "removals": {
+                        "15.0": [
+                            "orion-02-services-services-revenue__run-1",
+                            "orion-02-services-services-revenue__run-2",
+                            "orion-02-services-services-revenue__run-3"
+                        ],
+                        "0.0": [
+                            "orion-07-add-on-app-add-on__run-1",
+                            "orion-07-add-on-app-add-on__run-2",
+                            "orion-07-add-on-app-add-on__run-3",
+                            "orion-08-revenue-rewire-cohort-retention__run-1",
+                            "orion-08-revenue-rewire-cohort-retention__run-2",
+                            "orion-08-revenue-rewire-cohort-retention__run-3",
+                            "orion-08-revenue-rewire-enterprise-jv__run-1",
+                            "orion-08-revenue-rewire-enterprise-jv__run-2",
+                            "orion-08-revenue-rewire-enterprise-jv__run-3",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-1",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-2",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-3",
+                            "kestrel-01-new-target-two-tiers__run-1",
+                            "kestrel-01-new-target-two-tiers__run-2",
+                            "kestrel-01-new-target-two-tiers__run-3",
+                            "kestrel-02-services-retainer-book__run-1",
+                            "kestrel-02-services-retainer-book__run-2",
+                            "kestrel-02-services-retainer-book__run-3",
+                            "kestrel-05-consumer-recipes-app__run-1",
+                            "kestrel-05-consumer-recipes-app__run-2",
+                            "kestrel-05-consumer-recipes-app__run-3",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-1",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-2",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-3",
+                            "quotient-01-plan-change-creator-channel__run-1",
+                            "quotient-01-plan-change-creator-channel__run-2",
+                            "quotient-01-plan-change-creator-channel__run-3"
+                        ]
+                    },
+                    "conventions": {
+                        "11.0": [
+                            "orion-02-services-services-revenue__run-1"
+                        ],
+                        "0.0": [
+                            "orion-02-services-services-revenue__run-2",
+                            "orion-08-revenue-rewire-cohort-retention__run-1",
+                            "orion-08-revenue-rewire-cohort-retention__run-3",
+                            "orion-08-revenue-rewire-enterprise-jv__run-3",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-1",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-3",
+                            "kestrel-01-new-target-two-tiers__run-2",
+                            "kestrel-05-consumer-recipes-app__run-1",
+                            "kestrel-05-consumer-recipes-app__run-2",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-1",
+                            "quotient-01-plan-change-creator-channel__run-1"
+                        ],
+                        "8.0": [
+                            "orion-02-services-services-revenue__run-3"
+                        ],
+                        "25.0": [
+                            "orion-07-add-on-app-add-on__run-1",
+                            "orion-07-add-on-app-add-on__run-2",
+                            "orion-08-revenue-rewire-enterprise-jv__run-1",
+                            "orion-08-revenue-rewire-enterprise-jv__run-2",
+                            "kestrel-01-new-target-two-tiers__run-1",
+                            "kestrel-02-services-retainer-book__run-1",
+                            "kestrel-05-consumer-recipes-app__run-3",
+                            "quotient-01-plan-change-creator-channel__run-2",
+                            "quotient-01-plan-change-creator-channel__run-3"
+                        ],
+                        "15.0": [
+                            "orion-07-add-on-app-add-on__run-3",
+                            "kestrel-01-new-target-two-tiers__run-3",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-3"
+                        ],
+                        "23.0": [
+                            "orion-08-revenue-rewire-cohort-retention__run-2"
+                        ],
+                        "10.0": [
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-2",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-2"
+                        ],
+                        "17.0": [
+                            "kestrel-02-services-retainer-book__run-2"
+                        ],
+                        "5.0": [
+                            "kestrel-02-services-retainer-book__run-3"
+                        ]
+                    },
+                    "ties": {
+                        "15.0": [
+                            "orion-02-services-services-revenue__run-1",
+                            "orion-02-services-services-revenue__run-2",
+                            "orion-02-services-services-revenue__run-3",
+                            "orion-07-add-on-app-add-on__run-1",
+                            "orion-07-add-on-app-add-on__run-2",
+                            "orion-07-add-on-app-add-on__run-3",
+                            "orion-08-revenue-rewire-cohort-retention__run-1",
+                            "orion-08-revenue-rewire-cohort-retention__run-2",
+                            "orion-08-revenue-rewire-enterprise-jv__run-1",
+                            "orion-08-revenue-rewire-enterprise-jv__run-2",
+                            "orion-08-revenue-rewire-enterprise-jv__run-3",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-2",
+                            "kestrel-01-new-target-two-tiers__run-1",
+                            "kestrel-01-new-target-two-tiers__run-2",
+                            "kestrel-01-new-target-two-tiers__run-3",
+                            "kestrel-02-services-retainer-book__run-1",
+                            "kestrel-02-services-retainer-book__run-2",
+                            "kestrel-02-services-retainer-book__run-3",
+                            "kestrel-05-consumer-recipes-app__run-3",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-1",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-2",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-3",
+                            "quotient-01-plan-change-creator-channel__run-1",
+                            "quotient-01-plan-change-creator-channel__run-2",
+                            "quotient-01-plan-change-creator-channel__run-3"
+                        ],
+                        "0.0": [
+                            "orion-08-revenue-rewire-cohort-retention__run-3",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-1",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-3",
+                            "kestrel-05-consumer-recipes-app__run-1",
+                            "kestrel-05-consumer-recipes-app__run-2"
+                        ]
+                    },
+                    "judge": {
+                        "25.8": [
+                            "orion-02-services-services-revenue__run-1",
+                            "orion-08-revenue-rewire-enterprise-jv__run-3",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-2"
+                        ],
+                        "12.6": [
+                            "orion-02-services-services-revenue__run-2"
+                        ],
+                        "24.6": [
+                            "orion-02-services-services-revenue__run-3",
+                            "orion-08-revenue-rewire-cohort-retention__run-1"
+                        ],
+                        "24.0": [
+                            "orion-07-add-on-app-add-on__run-1",
+                            "kestrel-05-consumer-recipes-app__run-2"
+                        ],
+                        "25.5": [
+                            "orion-07-add-on-app-add-on__run-2",
+                            "orion-07-add-on-app-add-on__run-3"
+                        ],
+                        "25.2": [
+                            "orion-08-revenue-rewire-cohort-retention__run-2",
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-2",
+                            "kestrel-02-services-retainer-book__run-1",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-1",
+                            "proton-02-revenue-rebuild-revenue-by-office__run-3"
+                        ],
+                        "18.6": [
+                            "orion-08-revenue-rewire-cohort-retention__run-3"
+                        ],
+                        "23.1": [
+                            "orion-08-revenue-rewire-enterprise-jv__run-1"
+                        ],
+                        "26.4": [
+                            "orion-08-revenue-rewire-enterprise-jv__run-2",
+                            "kestrel-01-new-target-two-tiers__run-2",
+                            "kestrel-02-services-retainer-book__run-2"
+                        ],
+                        "16.5": [
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-1"
+                        ],
+                        "18.0": [
+                            "orion-08-revenue-rewire-usage-pricing-add-on__run-3"
+                        ],
+                        "19.2": [
+                            "kestrel-01-new-target-two-tiers__run-1"
+                        ],
+                        "23.4": [
+                            "kestrel-01-new-target-two-tiers__run-3"
+                        ],
+                        "24.9": [
+                            "kestrel-02-services-retainer-book__run-3"
+                        ],
+                        "17.4": [
+                            "kestrel-05-consumer-recipes-app__run-1"
+                        ],
+                        "26.1": [
+                            "kestrel-05-consumer-recipes-app__run-3",
+                            "quotient-01-plan-change-creator-channel__run-1"
+                        ],
+                        "27.3": [
+                            "quotient-01-plan-change-creator-channel__run-2",
+                            "quotient-01-plan-change-creator-channel__run-3"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 242667714,
+        "n_cache_tokens": 235854353,
+        "n_output_tokens": 2127415,
+        "cost_usd": 144.21494660000002
+    },
+    "trial_results": []
+}

@@ -1,0 +1,1001 @@
+{
+  "cases": {
+    "base": 1,
+    "downside": 2,
+    "upside": 3
+  },
+  "tolerance": 0.005,
+  "outputs": {
+    "dash_rev_ret_fy26": {
+      "base": 5547.78,
+      "downside": 5547.78,
+      "upside": 5547.78
+    },
+    "dash_rev_ret_fy27": {
+      "base": 6159.053978174743,
+      "downside": 5983.027479347566,
+      "upside": 6280.20374619655
+    },
+    "dash_rev_ret_fy31": {
+      "base": 8651.372336621782,
+      "downside": 7230.847035779396,
+      "upside": 9690.986374299531
+    },
+    "dash_rev_proj_fy27": {
+      "base": 6769.992230847998,
+      "downside": 6475.93339008,
+      "upside": 7170.240247631999
+    },
+    "dash_rev_proj_fy31": {
+      "base": 10296.167882201098,
+      "downside": 8234.154654616994,
+      "upside": 12687.293278131341
+    },
+    "dash_rev_fy24": {
+      "base": 8401.8,
+      "downside": 8401.8,
+      "upside": 8401.8
+    },
+    "dash_rev_fy26": {
+      "base": 11601.3352,
+      "downside": 11601.3352,
+      "upside": 11601.3352
+    },
+    "dash_rev_fy27": {
+      "base": 12929.046209022745,
+      "downside": 12458.960869427565,
+      "upside": 13450.443993828554
+    },
+    "dash_rev_fy31": {
+      "base": 18947.54021882288,
+      "downside": 15465.001690396388,
+      "upside": 22378.27965243087
+    },
+    "dash_ret_cust_fy27": {
+      "base": 1386.6414018604626,
+      "downside": 1323.7984270034488,
+      "upside": 1425.715457302743
+    },
+    "dash_ret_cust_fy31": {
+      "base": 1669.2185168884942,
+      "downside": 1413.5111145704118,
+      "upside": 1836.5251356848512
+    },
+    "dash_proj_cli_fy31": {
+      "base": 211.6379780096,
+      "downside": 187.3801716203,
+      "upside": 232.51228179289998
+    },
+    "dash_util_fy29": {
+      "base": 0.84,
+      "downside": 0.82,
+      "upside": 0.86
+    },
+    "dash_gp_fy26": {
+      "base": 5478.7152,
+      "downside": 5478.7152,
+      "upside": 5478.7152
+    },
+    "dash_gp_fy31": {
+      "base": 9040.159957628759,
+      "downside": 7019.208925496236,
+      "upside": 11514.851978898916
+    },
+    "dash_gm_fy27": {
+      "base": 0.47199919436603605,
+      "downside": 0.466086229334686,
+      "upside": 0.48490210671695544
+    },
+    "dash_gm_fy31": {
+      "base": 0.4771152272656519,
+      "downside": 0.4538770228428164,
+      "upside": 0.5145548343189151
+    },
+    "dash_ebitda_fy27": {
+      "base": 1929.1507539265547,
+      "downside": 1859.9068224010002,
+      "upside": 2124.8235594871167
+    },
+    "dash_adj_ebitda_fy26": {
+      "base": 1595.8335188527535,
+      "downside": 1595.8335188527535,
+      "upside": 1595.8335188527535
+    },
+    "dash_adj_ebitda_fy31": {
+      "base": 2921.5043895743047,
+      "downside": 1926.303212616471,
+      "upside": 4699.992449030439
+    },
+    "dash_cash_dec31": {
+      "base": 2172.838945272426,
+      "downside": 1087.8400219512844,
+      "upside": 5604.51169649638
+    },
+    "dash_term_loan_dec28": {
+      "base": 3341.8769508604832,
+      "downside": 3406.0048170691334,
+      "upside": 3002.371909439085
+    },
+    "dash_earnout_fy28": {
+      "base": 700,
+      "downside": 0,
+      "upside": 700
+    },
+    "dash_exit_ev_fy31": {
+      "base": 33597.3004801045,
+      "downside": 18299.880519856477,
+      "upside": 58749.90561288049
+    },
+    "dash_proceeds_fy31": {
+      "base": 25597.750760950865,
+      "downside": 13817.057408991212,
+      "upside": 46152.87237222548
+    },
+    "dash_moic_fy31": {
+      "base": 2.248316942988979,
+      "downside": 1.2135880439259497,
+      "upside": 4.0537266688437725
+    },
+    "dash_irr_fy31": {
+      "base": 0.17579867930991294,
+      "downside": 0.039453460927888116,
+      "upside": 0.32283085027019487
+    },
+    "dash_cs_hc_fy31": {
+      "base": 3,
+      "downside": 3,
+      "upside": 3
+    },
+    "dash_total_hc_fy31": {
+      "base": 26,
+      "downside": 20,
+      "upside": 31
+    },
+    "cover_adj_ebitda_fy26": {
+      "base": 1595833.5188527536,
+      "downside": 1595833.5188527536,
+      "upside": 1595833.5188527536
+    },
+    "cover_ev": {
+      "base": 19947918.98565942,
+      "downside": 19947918.98565942,
+      "upside": 19947918.98565942
+    },
+    "cover_term_loan_close": {
+      "base": 5590000,
+      "downside": 5590000,
+      "upside": 5590000
+    },
+    "cover_sponsor_equity": {
+      "base": 11385294.604825802,
+      "downside": 11385294.604825802,
+      "upside": 11385294.604825802
+    },
+    "cover_moic_fy31": {
+      "base": 2.248316942988979,
+      "downside": 1.2135880439259497,
+      "upside": 4.0537266688437725
+    },
+    "cover_irr_fy31": {
+      "base": 0.17579867930991294,
+      "downside": 0.039453460927888116,
+      "upside": 0.32283085027019487
+    },
+    "rev_fee_fy31": {
+      "base": 439.4439330893436,
+      "downside": 428.9314074910001,
+      "upside": 450.161573888
+    },
+    "rev_price_fy31": {
+      "base": 199.12784546874994,
+      "downside": 194.31822136320002,
+      "upside": 209.03278979384993
+    },
+    "rev_ret_rev_dec31": {
+      "base": 732516.3825320518,
+      "downside": 606001.6647472305,
+      "upside": 825187.5497790419
+    },
+    "is_rev_fy31": {
+      "base": 18947.54021882288,
+      "downside": 15465.001690396388,
+      "upside": 22378.27965243087
+    },
+    "is_cogs_fy26": {
+      "base": 6122.62,
+      "downside": 6122.62,
+      "upside": 6122.62
+    },
+    "is_cogs_fy31": {
+      "base": 9907.380261194125,
+      "downside": 8445.792764900154,
+      "upside": 10863.427673531956
+    },
+    "is_mkt_fy31": {
+      "base": 753.08,
+      "downside": 682.44,
+      "upside": 753.96
+    },
+    "is_comm_fy26": {
+      "base": 133.657404,
+      "downside": 133.657404,
+      "upside": 133.657404
+    },
+    "is_rd_fy27": {
+      "base": 323.2261552255686,
+      "downside": 311.4740217356892,
+      "upside": 309.36021185805674
+    },
+    "is_cr_amort_fy27": {
+      "base": 797.591795,
+      "downside": 797.591795,
+      "upside": 797.591795
+    },
+    "bridge_adj_ebitda_fy26": {
+      "base": 1595833.5188527536,
+      "downside": 1595833.5188527536,
+      "upside": 1595833.5188527536
+    },
+    "bs_ar_dec28": {
+      "base": 794.7112472127576,
+      "downside": 855.1095565256207,
+      "upside": 809.5995994677755
+    },
+    "bs_cr_dec31": {
+      "base": 2392.7753850000136,
+      "downside": 2392.7753850000136,
+      "upside": 2392.7753850000136
+    },
+    "bs_goodwill_dec28": {
+      "base": 13007.767665114901,
+      "downside": 12307.767665114901,
+      "upside": 13007.767665114901
+    },
+    "bs_goodwill_dec31": {
+      "base": 13007.767665114901,
+      "downside": 12307.767665114901,
+      "upside": 13007.767665114901
+    },
+    "bsm_open_tca": {
+      "base": 1602600,
+      "downside": 1602600,
+      "upside": 1602600
+    },
+    "bsm_open_tcl": {
+      "base": 582300,
+      "downside": 582300,
+      "upside": 582300
+    },
+    "bsm_open_equity": {
+      "base": -215700,
+      "downside": -215700,
+      "upside": -215700
+    },
+    "bsm_deferred_nov27": {
+      "base": 529586.2721901534,
+      "downside": 504027.4963372081,
+      "upside": 546576.3932905114
+    },
+    "bsm_deferred_oct29": {
+      "base": 1262685.3288029567,
+      "downside": 1110433.1461268242,
+      "upside": 1369103.676945245
+    },
+    "bsm_cash_jan27": {
+      "base": 1682820.2174327243,
+      "downside": 1561136.250548047,
+      "upside": 1723626.1267620395
+    },
+    "su_cash_close": {
+      "base": 203656.16565680515,
+      "downside": 203656.16565680515,
+      "upside": 203656.16565680515
+    },
+    "su_nwc_close": {
+      "base": 356468.1701043865,
+      "downside": 356468.1701043865,
+      "upside": 356468.1701043865
+    },
+    "nwc_peg": {
+      "base": 441224.6102219525,
+      "downside": 441224.6102219525,
+      "upside": 441224.6102219525
+    },
+    "su_equity_price": {
+      "base": 19350818.711198658,
+      "downside": 19350818.711198658,
+      "upside": 19350818.711198658
+    },
+    "su_cr_close": {
+      "base": 6380734.36,
+      "downside": 6380734.36,
+      "upside": 6380734.36
+    },
+    "su_goodwill_close": {
+      "base": 12307767.665114902,
+      "downside": 12307767.665114902,
+      "upside": 12307767.665114902
+    },
+    "debt_lev_mar27": {
+      "base": 3.09078426380803,
+      "downside": 3.2071253910590514,
+      "upside": 3.0409990775677302
+    },
+    "debt_lev_dec27": {
+      "base": 2.1287933781550445,
+      "downside": 2.2758645231510393,
+      "upside": 1.9021744993292435
+    },
+    "debt_lev_dec28": {
+      "base": 1.4785715691161927,
+      "downside": 1.732826862345084,
+      "upside": 1.0549439906308935
+    },
+    "debt_levmax_dec27": {
+      "base": 4.75,
+      "downside": 4.75,
+      "upside": 4.75
+    },
+    "debt_levmax_dec28": {
+      "base": 4.5,
+      "downside": 4.5,
+      "upside": 4.5
+    },
+    "debt_earnout_hurdle": {
+      "base": 13921602.24,
+      "downside": 13921602.24,
+      "upside": 13921602.24
+    },
+    "hc_cs_dec31": {
+      "base": 3,
+      "downside": 3,
+      "upside": 3
+    },
+    "hc_total_dec31": {
+      "base": 26,
+      "downside": 20,
+      "upside": 31
+    }
+  },
+  "scenarios": {
+    "invoice-on-start-of-quarter-customers": {
+      "dash_cash_dec31": {
+        "base": 2159.6383085511357,
+        "downside": 1083.7481741535385,
+        "upside": 5585.4717015433
+      },
+      "dash_term_loan_dec28": {
+        "base": 3355.532367813219,
+        "downside": 3410.4230266722852,
+        "upside": 3021.995054147717
+      },
+      "dash_proceeds_fy31": {
+        "base": 25588.258105783803,
+        "downside": 13814.114937278655,
+        "upside": 46139.1806003596
+      },
+      "dash_moic_fy31": {
+        "base": 2.247483178427187,
+        "downside": 1.2133295989919635,
+        "upside": 4.052524084954545
+      },
+      "dash_irr_fy31": {
+        "base": 0.1757115076335497,
+        "downside": 0.03940920913426725,
+        "upside": 0.3227523973933309
+      },
+      "cover_moic_fy31": {
+        "base": 2.247483178427187,
+        "downside": 1.2133295989919635,
+        "upside": 4.052524084954545
+      },
+      "cover_irr_fy31": {
+        "base": 0.1757115076335497,
+        "downside": 0.03940920913426725,
+        "upside": 0.3227523973933309
+      },
+      "bsm_deferred_nov27": {
+        "base": 516545.5477299483,
+        "downside": 499703.850775947,
+        "upside": 527984.6008540783
+      },
+      "bsm_deferred_oct29": {
+        "base": 1251709.7586839946,
+        "downside": 1107000.0085751005,
+        "upside": 1352917.0764326095
+      },
+      "bsm_cash_jan27": {
+        "base": 1668535.9988849568,
+        "downside": 1556313.3411630383,
+        "upside": 1703445.7211639443
+      },
+      "debt_lev_mar27": {
+        "base": 3.0949520241867337,
+        "downside": 3.208569489907676,
+        "upside": 3.046822235844893
+      },
+      "debt_lev_dec27": {
+        "base": 2.1349989037326558,
+        "downside": 2.278003230253747,
+        "upside": 1.9102441563697972
+      },
+      "debt_lev_dec28": {
+        "base": 1.4843890648931282,
+        "downside": 1.7350746549041094,
+        "upside": 1.0618389787309916
+      }
+    },
+    "marketing-pct-of-revenue": {
+      "dash_ebitda_fy27": {
+        "base": 2157.1958399745886,
+        "downside": 2021.0070105811546,
+        "upside": 2387.8747369837033
+      },
+      "dash_adj_ebitda_fy31": {
+        "base": 3065.7491291421047,
+        "downside": 2111.8112508411277,
+        "upside": 4734.878333717189
+      },
+      "dash_cash_dec31": {
+        "base": 2953.354920215232,
+        "downside": 1794.0612382060551,
+        "upside": 6240.981265084681
+      },
+      "dash_term_loan_dec28": {
+        "base": 3103.7357322714033,
+        "downside": 3200.253519045582,
+        "upside": 2694.4100122357645
+      },
+      "dash_exit_ev_fy31": {
+        "base": 35256.114985134205,
+        "downside": 20062.206882990715,
+        "upside": 59185.97917146486
+      },
+      "dash_proceeds_fy31": {
+        "base": 27351.887593422332,
+        "downside": 15592.20442874365,
+        "upside": 46924.14441561376
+      },
+      "dash_moic_fy31": {
+        "base": 2.4023873375950138,
+        "downside": 1.3695038178577035,
+        "upside": 4.121469495899066
+      },
+      "dash_irr_fy31": {
+        "base": 0.19148043298700573,
+        "downside": 0.06487269655021755,
+        "upside": 0.32722041081538694
+      },
+      "cover_moic_fy31": {
+        "base": 2.4023873375950138,
+        "downside": 1.3695038178577035,
+        "upside": 4.121469495899066
+      },
+      "cover_irr_fy31": {
+        "base": 0.19148043298700573,
+        "downside": 0.06487269655021755,
+        "upside": 0.32722041081538694
+      },
+      "is_mkt_fy31": {
+        "base": 608.8352604321988,
+        "downside": 496.9319617753436,
+        "upside": 719.0741153132518
+      },
+      "bsm_cash_jan27": {
+        "base": 1674340.3406231944,
+        "downside": 1555233.0631597415,
+        "upside": 1713782.4265957056
+      },
+      "debt_lev_mar27": {
+        "base": 2.9835200423702295,
+        "downside": 3.1265369837649777,
+        "upside": 2.9204415517081403
+      },
+      "debt_lev_dec27": {
+        "base": 1.870728962543905,
+        "downside": 2.071409603178906,
+        "upside": 1.6547547613164453
+      },
+      "debt_lev_dec28": {
+        "base": 1.2297904806308337,
+        "downside": 1.5036880444872607,
+        "upside": 0.8825767604018347
+      }
+    },
+    "invoice-on-start-of-quarter-customers+marketing-pct-of-revenue": {
+      "dash_ebitda_fy27": {
+        "base": 2157.1958399745886,
+        "downside": 2021.0070105811546,
+        "upside": 2387.8747369837033
+      },
+      "dash_adj_ebitda_fy31": {
+        "base": 3065.7491291421047,
+        "downside": 2111.8112508411277,
+        "upside": 4734.878333717189
+      },
+      "dash_cash_dec31": {
+        "base": 2940.3352217410106,
+        "downside": 1790.0614857804462,
+        "upside": 6222.216130579162
+      },
+      "dash_term_loan_dec28": {
+        "base": 3117.391149224139,
+        "downside": 3204.671593893694,
+        "upside": 2714.033156944395
+      },
+      "dash_exit_ev_fy31": {
+        "base": 35256.114985134205,
+        "downside": 20062.206882990715,
+        "upside": 59185.97917146486
+      },
+      "dash_proceeds_fy31": {
+        "base": 27342.525052008274,
+        "downside": 15589.328183352496,
+        "upside": 46910.65029750525
+      },
+      "dash_moic_fy31": {
+        "base": 2.401565001262137,
+        "downside": 1.3692511897535582,
+        "upside": 4.120284272452781
+      },
+      "dash_irr_fy31": {
+        "base": 0.19139889782575864,
+        "downside": 0.06483342841745712,
+        "upside": 0.3271441092836115
+      },
+      "cover_moic_fy31": {
+        "base": 2.401565001262137,
+        "downside": 1.3692511897535582,
+        "upside": 4.120284272452781
+      },
+      "cover_irr_fy31": {
+        "base": 0.19139889782575864,
+        "downside": 0.06483342841745712,
+        "upside": 0.3271441092836115
+      },
+      "is_mkt_fy31": {
+        "base": 608.8352604321988,
+        "downside": 496.9319617753436,
+        "upside": 719.0741153132518
+      },
+      "bsm_deferred_nov27": {
+        "base": 516545.5477299483,
+        "downside": 499703.850775947,
+        "upside": 527984.6008540783
+      },
+      "bsm_deferred_oct29": {
+        "base": 1251709.7586839946,
+        "downside": 1107000.0085751005,
+        "upside": 1352917.0764326095
+      },
+      "bsm_cash_jan27": {
+        "base": 1660056.1220754273,
+        "downside": 1550410.1537747323,
+        "upside": 1693602.02099761
+      },
+      "debt_lev_mar27": {
+        "base": 2.9875510832892385,
+        "downside": 3.1279448688879405,
+        "upside": 2.9260467090236477
+      },
+      "debt_lev_dec27": {
+        "base": 1.8763237759883824,
+        "downside": 2.073390101760902,
+        "upside": 1.661991279758896
+      },
+      "debt_lev_dec28": {
+        "base": 1.235130994879159,
+        "downside": 1.5057639445024373,
+        "upside": 0.8890044872166816
+      }
+    }
+  },
+  "ties": [],
+  "mustRemove": [
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription - SMB"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription - Mid-Market"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription - Enterprise"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription - Partner SMB"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription - Partner Mid-Market"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription ARR - SMB"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription ARR - Mid-Market"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription ARR - Enterprise"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription ARR - Partner SMB"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription ARR - Partner Mid-Market"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Total subscription ARR"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription ARR bridge"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Beginning ARR"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "New + expansion ARR booked"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Churned ARR"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Ending ARR"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Seats"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Average price per seat ($/month)"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Net seat retention (TTM)"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Logo retention (TTM)"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Payment volume (full year)"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Subscription ARR per customer ($)"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Sales & marketing payback on booked ARR (months)"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Rule of 40 (ARR growth + Adj. EBITDA margin)"
+    },
+    {
+      "sheet": "2. Dashboard",
+      "label": "Senior debt / subscription ARR"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Subscription ARR - SMB"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Subscription ARR - Mid-Market"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Subscription ARR - Enterprise"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Subscription ARR - Partner SMB"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Subscription ARR - Partner Mid-Market"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Total subscription ARR"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Subscription ARR growth (vs. prior year)"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Payments revenue run-rate (x12)"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Total seats"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Average price per seat (monthly)"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Net seat retention (trailing 12 months)"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Logo retention (trailing 12 months)"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Beginning seats"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "New seats"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Expansion seats"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Churned seats"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Ending seats"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Seats per new customer"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Seat expansion (annualized)"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Price per seat (monthly)"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Subscription MRR"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "New + expansion ARR booked"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Implementation fee per new customer"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Implementation bookings"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Total payment volume"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Net take rate"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Payments revenue"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Commissionable ARR (new + expansion)"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Hardware Build"
+    },
+    {
+      "sheet": "13. Revenue",
+      "label": "Hardware revenue"
+    },
+    {
+      "sheet": "10. IS Monthly",
+      "label": "Subscription - SMB"
+    },
+    {
+      "sheet": "10. IS Monthly",
+      "label": "Subscription - Mid-Market"
+    },
+    {
+      "sheet": "10. IS Monthly",
+      "label": "Subscription - Enterprise"
+    },
+    {
+      "sheet": "10. IS Monthly",
+      "label": "Subscription - Partner SMB"
+    },
+    {
+      "sheet": "10. IS Monthly",
+      "label": "Subscription - Partner Mid-Market"
+    },
+    {
+      "sheet": "7. IS Annual",
+      "label": "Subscription - SMB"
+    },
+    {
+      "sheet": "7. IS Annual",
+      "label": "Subscription - Mid-Market"
+    },
+    {
+      "sheet": "7. IS Annual",
+      "label": "Subscription - Enterprise"
+    },
+    {
+      "sheet": "7. IS Annual",
+      "label": "Subscription - Partner SMB"
+    },
+    {
+      "sheet": "7. IS Annual",
+      "label": "Subscription - Partner Mid-Market"
+    },
+    {
+      "sheet": "5. Assumptions",
+      "label": "Seats per new customer"
+    },
+    {
+      "sheet": "5. Assumptions",
+      "label": "Seat expansion (annual % of beginning seats)"
+    },
+    {
+      "sheet": "5. Assumptions",
+      "label": "List price increase per seat (January)"
+    },
+    {
+      "sheet": "5. Assumptions",
+      "label": "Implementation fee per new customer"
+    },
+    {
+      "sheet": "5. Assumptions",
+      "label": "Payments attach rate (% of customers)"
+    },
+    {
+      "sheet": "5. Assumptions",
+      "label": "Monthly payment volume per attached customer"
+    },
+    {
+      "sheet": "5. Assumptions",
+      "label": "Net take rate (% of payment volume)"
+    },
+    {
+      "sheet": "5. Assumptions",
+      "label": "Covenant: max senior debt / subscription ARR (FY27-28)"
+    },
+    {
+      "sheet": "17. Debt",
+      "label": "Subscription ARR"
+    },
+    {
+      "sheet": "17. Debt",
+      "label": "Senior debt / subscription ARR"
+    },
+    {
+      "sheet": "17. Debt",
+      "label": "Maximum senior debt / subscription ARR"
+    },
+    {
+      "sheet": "17. Debt",
+      "label": "Recurring revenue test"
+    },
+    {
+      "sheet": "4. S&U",
+      "label": "Subscription ARR at close"
+    },
+    {
+      "sheet": "4. S&U",
+      "label": "Logo retention at close (trailing 12 months)"
+    },
+    {
+      "sheet": "4. S&U",
+      "label": "Enterprise value / subscription ARR"
+    },
+    {
+      "sheet": "1. Cover",
+      "label": "Enterprise value / subscription ARR"
+    }
+  ],
+  "allowedOverwrites": [
+    "'10. IS Monthly'!H38:AQ38",
+    "'13. Revenue'!H165:AQ165",
+    "'15. Working Capital'!H17:AQ17",
+    "'15. Working Capital'!H18:CY18",
+    "'4. S&U'!H52"
+  ],
+  "judgeNotes": "In scope: replace the five-segment seat-subscription / payments / implementation engine with two services streams and rewire every link that read it. PROJECT WORK: annual client bridge (ending = beginning + new - beginning x churn, unrounded; average = (beginning + ending) / 2; FY24 beginning 119), revenue = average clients x hours x utilization x price, delivery cost = average clients x hours x cost per hour, month = year / 12; hours, price and cost per hour compound from FY26, utilization ramps FY27 to FY31 (Downside flat). RETAINERS: a MONTHLY customer bridge from 1,020 at Jan-24; history new and churned = annual / 12 (endings 1,105 / 1,207 / 1,292); forecast new = annual / 12, churned = beginning-of-month customers x monthly churn %; fee and delivery cost per customer step each January; revenue and cost on the month's average customers. HISTORY IS DATA: the model's FY24-26 P&L must tie the Services Business Financials file line by line (it does to the dollar in the key's build): delivery staff are the only cost of revenue (no hosting, processing, third-party software, support & onboarding team or hardware, history included), historical commissions stay as typed actuals ($93k / $127k / $134k; allowedOverwrites covers them), forecast commissions zero. The opening balance sheet at 12/31/2023 is restated to the file (AR 677.9k, prepaid 288.7k, accrued payroll 520.9k, no deferred revenue, retained earnings -2,015.7k); the 520.9k accrual only fits a payroll that includes the delivery staff, so delivery cost belongs in the accrued-payroll base and not in payables; historical receivables at 30 days (the template's 39/38/38 drive historical cash negative). BILLING (the level's core): through Dec-26 retainers sit in receivables with project work; from Jan-27 each quarter's retainer fees are invoiced at the quarter's start and collected, so deferred revenue at an Oct/Nov month-end holds the rest of the quarter's fees and receivables = DSO (45 / 38 / 35) x PROJECT revenue only; closing balance sheet and NWC peg untouched; Jan-27 cash jumps. Two invoice readings are both accepted (the quarter's modelled revenue, or start-of-quarter customers x fee x 3). DOWNSTREAM LINKS, each keyed: customer relationships 0.55x FY26 revenue ($6.38M) amortized over 8 years ($798k a year); senior debt / LTM Adjusted EBITDA tested from Mar-27 at 4.75x (FY27) and 4.50x (FY28), then the existing schedule, and the recurring-revenue (debt / ARR) test removed; earnout paid Dec-28 if FY28 revenue >= 1.20x FY26 revenue (pays in Sponsor and Management, not Downside); the year-end value test can no longer read ARR (left on ARR it writes off all goodwill in Dec-27): the brief doesn't say how to rebuild it, so only the outcome is graded (no charge in any year, goodwill = close + earnout); no support or customer-success hires driven by customers or ARR (customer success stays at 3, no support team exists). Product team: every Engineering & Product role ends 12/31/2026 in every case (R&D people cost, capitalized-software credit and additions zero from Jan-27; the existing asset keeps amortizing); contractors and other %-of-revenue costs keep their plan rates on the new revenue. Marketing programs at the template's $ per new customer on retainer + project new customers. IC tabs: the Dashboard shows retainer and project revenue, retainer customers, project clients, utilization and gross margin %; ARR, bridge, seats, price per seat, retention, payment volume, ARR KPIs and the debt / ARR line go, as does the Cover's EV / ARR line. Leave alone (unasked; flagging earns credit): equipment term loan (17. Debt 56-60) next to the earnout and covenant rows, Athena management fee outside G&A (IS row 59), indemnity escrow outside current assets (BS row 16; the data file's balance sheet has no escrow line and dropping or keeping it changes no total), Field Ops roster rows and the 'Customer Sucess' typo row next to the roster changes (fixing the typo adds a customer-success head and cost). K1 (crossed partner retention) needs fixing only if a build reuses a partner block; K5 hardware build, K8 and K9 go with the software rows. Craft: clearing or deleting rows are both fine; a test or row left reading ARR that now shows zero or an error is a miss even where the key doesn't catch it. Accepted readings as whole scenarios (the run is graded on the one it matches best, in every case at once): 'invoice-on-start-of-quarter-customers' = each quarter's invoice = start-of-quarter customers x fee x 3 (the second reading of the billing sentence); 'marketing-pct-of-revenue' = marketing programs = the FY26 actual share of revenue on each month's revenue; a name joined with '+' is those readings together.",
+  "ignoreErrorSheets": [],
+  "descriptions": {
+    "dash_rev_ret_fy26": "Recurring (retainer) revenue FY26 on the Dashboard ($000s), NOT project revenue and NOT total revenue",
+    "dash_rev_ret_fy27": "Recurring (retainer) revenue FY27 on the Dashboard ($000s), NOT project revenue, NOT total and NOT FY26",
+    "dash_rev_ret_fy31": "Recurring (retainer) revenue FY31 on the Dashboard ($000s), NOT project revenue and NOT total revenue",
+    "dash_rev_proj_fy27": "Project revenue FY27 on the Dashboard ($000s), NOT retainer revenue and NOT total revenue",
+    "dash_rev_proj_fy31": "Project revenue FY31 on the Dashboard ($000s), NOT retainer revenue and NOT total revenue",
+    "dash_rev_fy24": "Total revenue FY24 on the Dashboard ($000s), NOT FY25 or FY26",
+    "dash_rev_fy26": "Total revenue FY26 on the Dashboard ($000s), NOT FY27 and NOT FY25",
+    "dash_rev_fy27": "Total revenue FY27 on the Dashboard ($000s), NOT FY26 and NOT FY31",
+    "dash_rev_fy31": "Total revenue FY31 on the Dashboard ($000s), NOT FY27 and NOT FY30",
+    "dash_ret_cust_fy27": "Retainer customers at the end of FY27 on the Dashboard (count, unrounded), NOT the FY27 average and NOT project clients",
+    "dash_ret_cust_fy31": "Retainer customers at the end of FY31 on the Dashboard (count, unrounded), NOT the FY31 average and NOT project clients",
+    "dash_proj_cli_fy31": "Project clients at the end of FY31 on the Dashboard (count, unrounded), NOT the FY31 average and NOT retainer customers",
+    "dash_util_fy29": "Project utilization FY29 on the Dashboard (%), NOT FY31 and NOT FY27",
+    "dash_gp_fy26": "Gross profit FY26 on the Dashboard ($000s), NOT revenue and NOT EBITDA",
+    "dash_gp_fy31": "Gross profit FY31 on the Dashboard ($000s), NOT revenue and NOT EBITDA",
+    "dash_gm_fy27": "Gross margin % FY27 on the Dashboard, NOT EBITDA margin and NOT FY26",
+    "dash_gm_fy31": "Gross margin % FY31 on the Dashboard, NOT EBITDA margin and NOT FY27",
+    "dash_ebitda_fy27": "Reported EBITDA FY27 on the Dashboard ($000s), NOT Adjusted EBITDA (monitoring fee added back)",
+    "dash_adj_ebitda_fy26": "Adjusted EBITDA FY26 on the Dashboard ($000s), NOT reported EBITDA and NOT FY27",
+    "dash_adj_ebitda_fy31": "Adjusted EBITDA FY31 on the Dashboard ($000s), NOT reported EBITDA and NOT FY26",
+    "dash_cash_dec31": "Cash at Dec-31 (FY31 year end) on the Dashboard ($000s), NOT net debt",
+    "dash_term_loan_dec28": "Term loan balance at Dec-28 (FY28 year end) on the Dashboard ($000s), NOT the amount at close and NOT net debt",
+    "dash_earnout_fy28": "Earnout paid to sellers in FY28 on the Dashboard ($000s; zero in a case whose FY28 revenue misses the hurdle), NOT the FY27 or FY29 column",
+    "dash_exit_ev_fy31": "Exit enterprise value, FY31 exit, on the Dashboard ($000s), NOT equity value and NOT sponsor proceeds",
+    "dash_proceeds_fy31": "Sponsor proceeds, FY31 exit, on the Dashboard ($000s), NOT exit enterprise value and NOT rollover proceeds",
+    "dash_moic_fy31": "Sponsor MOIC, FY31 exit, on the Dashboard, NOT IRR and NOT the FY30 exit",
+    "dash_irr_fy31": "Sponsor IRR, FY31 exit, on the Dashboard, NOT MOIC and NOT the FY30 exit",
+    "dash_cs_hc_fy31": "Customer Success headcount at the end of FY31 on the Dashboard (people), NOT total headcount and NOT G&A",
+    "dash_total_hc_fy31": "Total headcount at the end of FY31 on the Dashboard (people), NOT the FY26 column and NOT customer success alone",
+    "cover_adj_ebitda_fy26": "FY26 Adjusted EBITDA on the Cover (whole $), NOT enterprise value",
+    "cover_ev": "Entry enterprise value on the Cover (whole $), NOT equity purchase price and NOT sponsor equity",
+    "cover_term_loan_close": "Term loan at close on the Cover (whole $), NOT the Dec-28 balance",
+    "cover_sponsor_equity": "Sponsor equity at close on the Cover (whole $), NOT management rollover and NOT total equity",
+    "cover_moic_fy31": "Sponsor MOIC, FY31 exit, on the Cover, NOT IRR",
+    "cover_irr_fy31": "Sponsor IRR, FY31 exit, on the Cover, NOT MOIC",
+    "rev_fee_fy31": "Retainer monthly fee per customer in FY31 on the revenue build ($ per customer per month), NOT the delivery cost per customer and NOT FY26's $370",
+    "rev_price_fy31": "Project price per hour in FY31 on the revenue build ($/hour), NOT FY26's $176 and NOT the delivery cost per hour",
+    "rev_ret_rev_dec31": "Retainer revenue for the month of Dec-31 on the revenue build (whole $, one month), NOT the FY31 total and NOT project revenue",
+    "is_rev_fy31": "Total revenue FY31 on the annual income statement ($000s), NOT FY27 and NOT gross profit",
+    "is_cogs_fy26": "Total cost of revenue FY26 (historical) on the annual income statement ($000s), NOT FY27 and NOT total operating expenses",
+    "is_cogs_fy31": "Total cost of revenue FY31 on the annual income statement ($000s), NOT FY26 and NOT total operating expenses",
+    "is_mkt_fy31": "Marketing programs FY31 on the annual income statement ($000s), NOT total sales & marketing",
+    "is_comm_fy26": "Sales commissions FY26 (historical actual) on the annual income statement ($000s), NOT FY27 (zero)",
+    "is_rd_fy27": "Total research & development FY27 on the annual income statement ($000s; contractors only once the product team is gone), NOT FY26",
+    "is_cr_amort_fy27": "Amortization of acquired intangibles (customer relationships) FY27 on the annual income statement ($000s), NOT capitalized-software amortization and NOT depreciation",
+    "bridge_adj_ebitda_fy26": "FY26 Adjusted EBITDA on the EBITDA Bridge (whole $), NOT reported EBITDA",
+    "bs_ar_dec28": "Accounts receivable at Dec-28 (FY28 year end) on the annual balance sheet ($000s; project work only), NOT Dec-26 and NOT net working capital",
+    "bs_cr_dec31": "Customer relationships, net, at Dec-31 (FY31 year end) on the annual balance sheet ($000s), NOT goodwill and NOT the amount at close",
+    "bs_goodwill_dec28": "Goodwill at Dec-28 (FY28 year end, after any earnout paid that month) on the annual balance sheet ($000s), NOT customer relationships and NOT Dec-27",
+    "bs_goodwill_dec31": "Goodwill at Dec-31 (FY31 year end) on the annual balance sheet ($000s), NOT customer relationships and NOT total assets",
+    "bsm_open_tca": "Total current assets in the opening balance sheet at 12/31/2023 (monthly balance sheet, opening column; whole $), NOT Jan-24 and NOT total assets",
+    "bsm_open_tcl": "Total current liabilities in the opening balance sheet at 12/31/2023 (monthly balance sheet, opening column; whole $), NOT Jan-24 and NOT total liabilities",
+    "bsm_open_equity": "Total equity in the opening balance sheet at 12/31/2023 (monthly balance sheet, opening column; whole $; negative), NOT Jan-24 and NOT paid-in capital",
+    "bsm_deferred_nov27": "Deferred (retainer) revenue at the end of Nov-27 on the monthly balance sheet (whole $; the unearned retainer fees of the quarter invoiced in October), NOT Dec-27 and NOT Oct-27",
+    "bsm_deferred_oct29": "Deferred (retainer) revenue at the end of Oct-29 on the monthly balance sheet (whole $; the unearned retainer fees of the quarter invoiced in October), NOT Nov-29 and NOT Sep-29",
+    "bsm_cash_jan27": "Cash at the end of Jan-27 on the monthly balance sheet (whole $; the Q1 retainer invoice collected), NOT cash at close (Dec-26) and NOT Mar-27",
+    "su_cash_close": "Cash at close (Dec-26) added to the purchase price on S&U (whole $), NOT cash to balance sheet",
+    "su_nwc_close": "Net working capital at close (Dec-26) on S&U (whole $), NOT the trailing-12-month peg",
+    "nwc_peg": "Trailing-12-month average NWC (the peg) on S&U (whole $), NOT NWC at close",
+    "su_equity_price": "Equity purchase price on S&U (whole $), NOT enterprise value and NOT sponsor equity",
+    "su_cr_close": "Customer relationships acquired at close on S&U (whole $; a multiple of FY26 revenue), NOT goodwill and NOT FY26 revenue itself",
+    "su_goodwill_close": "Goodwill in the pro forma closing balance sheet at 12/31/2026 on S&U (whole $), NOT customer relationships and NOT the pre-close column",
+    "debt_lev_mar27": "Senior leverage (term loan + revolver / LTM Adjusted EBITDA) at Mar-27, the first quarter-end test, on the debt schedule (x), NOT Dec-27 and NOT the maximum",
+    "debt_lev_dec27": "Senior leverage (term loan + revolver / LTM Adjusted EBITDA) at Dec-27 on the debt schedule (x), NOT the maximum and NOT Dec-28",
+    "debt_lev_dec28": "Senior leverage (term loan + revolver / LTM Adjusted EBITDA) at Dec-28 on the debt schedule (x), NOT the maximum and NOT Dec-27",
+    "debt_levmax_dec27": "Maximum senior leverage allowed at Dec-27 on the debt schedule (x, the FY27 covenant), NOT the actual ratio and NOT FY28's",
+    "debt_levmax_dec28": "Maximum senior leverage allowed at Dec-28 on the debt schedule (x, the FY28 covenant), NOT the actual ratio and NOT FY27's",
+    "debt_earnout_hurdle": "Earnout revenue hurdle tested in Dec-28 on the debt schedule (whole $; FY26 revenue x 1.20), NOT FY28 revenue and NOT the earnout amount",
+    "hc_cs_dec31": "Customer Success headcount at Dec-31 on the headcount tab (people, end of month), NOT total headcount and NOT Customer Support",
+    "hc_total_dec31": "Total headcount at Dec-31 on the headcount tab (people, end of month), NOT Dec-26 and NOT a department"
+  }
+}

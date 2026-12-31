@@ -1,0 +1,773 @@
+{
+  "cases": {
+    "base": 1,
+    "downside": 2,
+    "upside": 3
+  },
+  "tolerance": 0.005,
+  "weights": {
+    "inputs": 15,
+    "removals": 15,
+    "outputs": 25,
+    "judge": 30,
+    "conventions": 15
+  },
+  "outputs": {
+    "revenue_2025": {
+      "downside": 2601.145872,
+      "upside": 2601.145872,
+      "base": 2601.145872
+    },
+    "revenue_2030": {
+      "downside": 2980.578508988272,
+      "upside": 3439.774473828759,
+      "base": 3233.4440467127697
+    },
+    "ebitda_2030": {
+      "downside": 813.8712092531654,
+      "upside": 1166.8900464204578,
+      "base": 971.37314187688
+    },
+    "exit_enterprise_value": {
+      "downside": 6917.905278651906,
+      "upside": 13419.235533835265,
+      "base": 9713.7314187688
+    },
+    "moic": {
+      "downside": 1.524269852478698,
+      "upside": 2.854294812947972,
+      "base": 2.0587411094131323
+    },
+    "irr": {
+      "downside": 0.11105137467384338,
+      "upside": 0.2995612800121308,
+      "base": 0.19769647717475897
+    }
+  },
+  "inputs": {
+    "price_growth": {
+      "downside": [
+        0.015,
+        0.015,
+        0.015,
+        0.015,
+        0.015
+      ],
+      "base": [
+        0.02,
+        0.02,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "upside": [
+        0.025,
+        0.025,
+        0.025,
+        0.025,
+        0.025
+      ]
+    },
+    "volume_growth": {
+      "downside": [
+        0.016,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "base": [
+        0.024,
+        0.024,
+        0.024,
+        0.024,
+        0.024
+      ],
+      "upside": [
+        0.03,
+        0.03,
+        0.03,
+        0.03,
+        0.03
+      ]
+    },
+    "utilization": {
+      "downside": [
+        0.955,
+        0.955,
+        0.955,
+        0.955,
+        0.955
+      ],
+      "base": [
+        0.972,
+        0.972,
+        0.972,
+        0.972,
+        0.972
+      ],
+      "upside": [
+        0.98,
+        0.98,
+        0.98,
+        0.98,
+        0.98
+      ]
+    },
+    "historical_price": [
+      2.05,
+      2.07,
+      2.12
+    ],
+    "historical_volume": [
+      1152000,
+      1203000,
+      1262300
+    ],
+    "historical_utilization": [
+      0.97,
+      0.96,
+      0.972
+    ]
+  },
+  "mustRemove": [
+    {
+      "sheet": "ACV",
+      "label": "ARR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Enterprise"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Mid-Market"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Channel Partner - Enterprise"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Channel Partner - Mid-Market"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Total ARR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "ARR % YoY Growth "
+    },
+    {
+      "sheet": "ACV",
+      "label": "Beginning ARR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "New ARR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Expansion ARR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Contraction ARR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Churned ARR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Ending ARR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Retention Metrics"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Customer Logo Retention"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Gross Dollar Retention (Churn Only)"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Gross Dollar Retention (Churn + Contraction)"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Net Dollar Retention"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Avg. New ARR per Account (ARPNA)"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Avg. ARR per Account (ARPA)"
+    },
+    {
+      "sheet": "ACV",
+      "label": "MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Total Software MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Logos"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Beginning Logos"
+    },
+    {
+      "sheet": "ACV",
+      "label": "New Logos"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Churned Logos"
+    },
+    {
+      "sheet": "ACV",
+      "label": "(+/-) Inactive Customers"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Ending Active Customers"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Monthly Logo Retention"
+    },
+    {
+      "sheet": "ACV",
+      "label": "TTM Logo Retention"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Customers Build"
+    },
+    {
+      "sheet": "ACV",
+      "label": "New Enterprise clients"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Avg. new MRR per Enterprise client"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Enterprise new MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "New Mid-Market clients"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Avg. new MRR per Mid-Market client"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Mid-Market new MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Total direct new MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Channel Partner Customers Build"
+    },
+    {
+      "sheet": "ACV",
+      "label": "New Channel Partner - Enterprise clients"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Avg. new MRR per Channel Partner - Enterprise client"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Channel Partner - Enterprise new MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "New Channel Partner - Mid-Market clients"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Avg. new MRR per Channel Partner - Mid-Market client"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Channel Partner - Mid-Market new MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Total channel partner new MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Enterprise YoY Assumptions"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Expansion %"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Contraction %"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Churn %"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Beginning MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "New MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Expansion MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Contraction MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Churned MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Ending MRR"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Beginning Customers"
+    },
+    {
+      "sheet": "ACV",
+      "label": "New Customers"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Churned Customers"
+    },
+    {
+      "sheet": "ACV",
+      "label": "YoY Retention Metrics (YoY Metrics)"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Logo Retention"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Gross Dollar Retention (Lost Only)"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Gross Dollar Retention (Lost + Contraction)"
+    },
+    {
+      "sheet": "ACV",
+      "label": "New MRR Average Revenue per Account (\"ARPA\")"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Average Revenue per Account (\"ARPA\")"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Annual Retention Metrics"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Mid-Market Monthly Assumptions"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Monthly Retention Metrics"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Channel Partner - Enterprise Monthly Assumptions"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Channel Partner - Mid-Market Monthly Assumptions"
+    },
+    {
+      "sheet": "ACV",
+      "label": "SaaS Commissions"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Total New Bookings (ARR)"
+    },
+    {
+      "sheet": "ACV",
+      "label": "Commission %"
+    },
+    {
+      "sheet": "ACV",
+      "label": "SaaS Bookings Commissions"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "ARR Leverage"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Enterprise"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Mid-Market"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Channel Partner - Mid-Market"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Channel Partner - Enterprise"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Expansion %"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Contraction %"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Churn %"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Outside Reps"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Annual Quota per Rep"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Quota Achievement"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Inside Reps"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "SaaS Commission Structure"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Rep Commission"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "VP of SaaS Sales Commission"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "CRO Commission"
+    },
+    {
+      "sheet": "Assumptions",
+      "label": "Total Commission %"
+    },
+    {
+      "sheet": "Summary",
+      "label": "ARR Summary"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Beginning ARR"
+    },
+    {
+      "sheet": "Summary",
+      "label": "New ARR"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Expansion ARR"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Contraction ARR"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Churned ARR"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Ending Booked ARR"
+    },
+    {
+      "sheet": "Summary",
+      "label": "ARR Growth"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Enterprise ARR"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Mid-Market ARR"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Channel Partner - Enterprise ARR"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Channel Partner - Mid-Market ARR"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Total ARR"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Beginning Logos"
+    },
+    {
+      "sheet": "Summary",
+      "label": "New Logos"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Churned Logos"
+    },
+    {
+      "sheet": "Summary",
+      "label": "(+/-) Inactive Customers"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Ending Logos"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Enterprise Logos"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Mid-Market Logos"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Channel Partner - Enterprise Logos"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Channel Partner - Mid-Market Logos"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Other Logos"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Retention Metrics Summary (MoM)"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Gross Revenue Retention (Churn)"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Gross Revenue Retention (Downsell + Churn)"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Net Revenue Retention"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Logo Retention"
+    },
+    {
+      "sheet": "Summary",
+      "label": "ARR per Account"
+    },
+    {
+      "sheet": "Summary",
+      "label": "New ARR per Account"
+    },
+    {
+      "sheet": "Summary",
+      "label": "Other ARR per Account"
+    },
+    {
+      "sheet": "Summary",
+      "label": "New ARR / Sales Member"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Beginning ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "New ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Expansion ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Contraction ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Churned ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Ending ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "ARR Growth"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Enterprise ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Mid-Market ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Channel Partner - Enterprise ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Channel Partner - Mid-Market ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Total ARR"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Beginning Logos"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "New Logos"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Churned Logos"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "(+/-) Inactive Customers"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Ending Logos"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Group Logos"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Individual Logos"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Other Logos"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Gross Revenue Retention (Churn)"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Gross Revenue Retention (Downsell + Churn)"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Net Revenue Retention (Downsell + Churn + Upsell)"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Logo Retention"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "ARR per Account"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "New ARR per Account"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Group ARR per Account"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Individual ARR per Account"
+    },
+    {
+      "sheet": "Model_Output",
+      "label": "Other ARR per Account"
+    },
+    {
+      "sheet": "IRR",
+      "label": "ARR as of 6/30/25"
+    },
+    {
+      "sheet": "IRR",
+      "label": "ARR Multiple Paid"
+    },
+    {
+      "sheet": "IRR",
+      "label": "ARR"
+    }
+  ],
+  "descriptions": {
+    "revenue_2025": "total revenue, FY2025",
+    "revenue_2030": "total revenue, FY2030",
+    "ebitda_2030": "EBITDA, FY2030",
+    "exit_enterprise_value": "exit enterprise value that the returns calculation uses for the 2030 exit (on the IRR / returns tab). If a summary tab displays a different EV, use the returns tab's.",
+    "moic": "sponsor MOIC at the 2030 exit",
+    "irr": "sponsor IRR at the 2030 exit",
+    "price_growth": "price growth inputs, 2026-2030, per case",
+    "volume_growth": "volume growth inputs, 2026-2030, per case",
+    "utilization": "utilization inputs, 2026-2030, per case",
+    "historical_price": "price actuals 2023-2025",
+    "historical_volume": "volume actuals 2023-2025",
+    "historical_utilization": "utilization actuals 2023-2025"
+  }
+}

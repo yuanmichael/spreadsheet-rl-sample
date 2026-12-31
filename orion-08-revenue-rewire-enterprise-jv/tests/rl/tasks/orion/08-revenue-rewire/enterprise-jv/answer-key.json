@@ -1,0 +1,527 @@
+{
+  "cases": {
+    "base": 1,
+    "downside": 2,
+    "upside": 3
+  },
+  "tolerance": 0.005,
+  "outputs": {
+    "revenue_2028": {
+      "base": 2027052.994477851,
+      "downside": 1744999.995586347,
+      "upside": 2110428.3666163473
+    },
+    "revenue_2030": {
+      "base": 2601603.4203649755,
+      "downside": 2056760.0170205706,
+      "upside": 2779770.466078334
+    },
+    "arr_mid_market_dec_2028": {
+      "base": 614289.4631100458,
+      "downside": 529426.2296839184,
+      "upside": 615587.2671622225
+    },
+    "arr_cp_enterprise_dec_2028": {
+      "base": 155484.65038984397,
+      "downside": 116225.44666303945,
+      "upside": 198348.9228293794
+    },
+    "arr_cp_mid_market_dec_2028": {
+      "base": 1376886.2704961263,
+      "downside": 1160108.689737781,
+      "upside": 1443389.1210959856
+    },
+    "total_arr_dec_2028": {
+      "base": 2146660.383996016,
+      "downside": 1805760.3660847389,
+      "upside": 2257325.3110875874
+    },
+    "jv_arr_dec_2028": {
+      "base": 258687.24234686946,
+      "downside": 211693.1404611895,
+      "upside": 273396.6319551548
+    },
+    "arr_mid_market_dec_2030": {
+      "base": 757446.4902097771,
+      "downside": 618491.2596398926,
+      "upside": 778310.2880146066
+    },
+    "arr_cp_enterprise_dec_2030": {
+      "base": 217753.45060061227,
+      "downside": 149414.70407259263,
+      "upside": 296762.52541793813
+    },
+    "arr_cp_mid_market_dec_2030": {
+      "base": 1773350.9505867648,
+      "downside": 1376094.7942001969,
+      "upside": 1895417.1105740862
+    },
+    "total_arr_dec_2030": {
+      "base": 2748550.8913971544,
+      "downside": 2144000.757912682,
+      "upside": 2970489.924006631
+    },
+    "jv_arr_dec_2030": {
+      "base": 326628.10461449594,
+      "downside": 248899.58595269156,
+      "upside": 361104.6840219019
+    },
+    "jv_share_of_profit_2028": {
+      "base": 66745.56105560866,
+      "downside": 56049.23412317341,
+      "upside": 69753.48812953728
+    },
+    "jv_share_of_profit_2030": {
+      "base": 85755.87858333741,
+      "downside": 65894.60209948427,
+      "upside": 92942.95169146809
+    },
+    "jv_distributions_2029": {
+      "base": 73878.42520008367,
+      "downside": 59529.698995548555,
+      "upside": 77971.80531006018
+    },
+    "sales_commissions_2028": {
+      "base": 8811.559527037596,
+      "downside": 3582.722005498802,
+      "upside": 17623.119054075192
+    },
+    "ebitda_2030": {
+      "base": 350260.8158094148,
+      "downside": -102369.12973676293,
+      "upside": 514459.81845661125
+    },
+    "leverage_dec_2028": {
+      "base": 1.645166953359957,
+      "downside": 1.9587743190747755,
+      "upside": 1.5640641690783794
+    },
+    "cash_dec_2030": {
+      "base": 1736875.0044503547,
+      "downside": 887931.400980305,
+      "upside": 2193090.2178686084
+    },
+    "sponsor_moic_2028": {
+      "base": 1.6873882528426003,
+      "downside": 0.6769234051473509,
+      "upside": 1.8204074388007905
+    },
+    "sponsor_moic_2030": {
+      "base": 2.532847970585097,
+      "downside": 0.9098879792454478,
+      "upside": 2.8407989854738096
+    },
+    "sponsor_irr_2030": {
+      "base": 0.2613430450331822,
+      "downside": -0.023316165291341173,
+      "upside": 0.29802344044347895
+    },
+    "revenue_2028_summary": {
+      "base": 2027052.994477851,
+      "downside": 1744999.995586347,
+      "upside": 2110428.3666163473
+    },
+    "revenue_2028_model_output": {
+      "base": 2027052.994477851,
+      "downside": 1744999.995586347,
+      "upside": 2110428.3666163473
+    },
+    "arr_mid_market_dec_2028_summary": {
+      "base": 614289.4631100458,
+      "downside": 529426.2296839184,
+      "upside": 615587.2671622225
+    },
+    "arr_mid_market_dec_2028_model_output": {
+      "base": 614289.4631100458,
+      "downside": 529426.2296839184,
+      "upside": 615587.2671622225
+    },
+    "arr_cp_enterprise_dec_2028_summary": {
+      "base": 155484.65038984397,
+      "downside": 116225.44666303945,
+      "upside": 198348.9228293794
+    },
+    "arr_cp_enterprise_dec_2028_model_output": {
+      "base": 155484.65038984397,
+      "downside": 116225.44666303945,
+      "upside": 198348.9228293794
+    },
+    "arr_cp_mid_market_dec_2028_summary": {
+      "base": 1376886.2704961263,
+      "downside": 1160108.689737781,
+      "upside": 1443389.1210959856
+    },
+    "arr_cp_mid_market_dec_2028_model_output": {
+      "base": 1376886.2704961263,
+      "downside": 1160108.689737781,
+      "upside": 1443389.1210959856
+    },
+    "total_arr_dec_2028_summary": {
+      "base": 2146660.383996016,
+      "downside": 1805760.3660847389,
+      "upside": 2257325.3110875874
+    },
+    "total_arr_dec_2028_model_output": {
+      "base": 2146660.383996016,
+      "downside": 1805760.3660847389,
+      "upside": 2257325.3110875874
+    },
+    "jv_arr_dec_2028_summary": {
+      "base": 258687.24234686946,
+      "downside": 211693.1404611895,
+      "upside": 273396.6319551548
+    },
+    "jv_arr_dec_2028_model_output": {
+      "base": 258687.24234686946,
+      "downside": 211693.1404611895,
+      "upside": 273396.6319551548
+    },
+    "revenue_2030_summary": {
+      "base": 2601603.4203649755,
+      "downside": 2056760.0170205706,
+      "upside": 2779770.466078334
+    },
+    "revenue_2030_model_output": {
+      "base": 2601603.4203649755,
+      "downside": 2056760.0170205706,
+      "upside": 2779770.466078334
+    },
+    "arr_mid_market_dec_2030_summary": {
+      "base": 757446.4902097771,
+      "downside": 618491.2596398926,
+      "upside": 778310.2880146066
+    },
+    "arr_mid_market_dec_2030_model_output": {
+      "base": 757446.4902097771,
+      "downside": 618491.2596398926,
+      "upside": 778310.2880146066
+    },
+    "arr_cp_enterprise_dec_2030_summary": {
+      "base": 217753.45060061227,
+      "downside": 149414.70407259263,
+      "upside": 296762.52541793813
+    },
+    "arr_cp_enterprise_dec_2030_model_output": {
+      "base": 217753.45060061227,
+      "downside": 149414.70407259263,
+      "upside": 296762.52541793813
+    },
+    "arr_cp_mid_market_dec_2030_summary": {
+      "base": 1773350.9505867648,
+      "downside": 1376094.7942001969,
+      "upside": 1895417.1105740862
+    },
+    "arr_cp_mid_market_dec_2030_model_output": {
+      "base": 1773350.9505867648,
+      "downside": 1376094.7942001969,
+      "upside": 1895417.1105740862
+    },
+    "total_arr_dec_2030_summary": {
+      "base": 2748550.8913971544,
+      "downside": 2144000.757912682,
+      "upside": 2970489.924006631
+    },
+    "total_arr_dec_2030_model_output": {
+      "base": 2748550.8913971544,
+      "downside": 2144000.757912682,
+      "upside": 2970489.924006631
+    },
+    "jv_arr_dec_2030_summary": {
+      "base": 326628.10461449594,
+      "downside": 248899.58595269156,
+      "upside": 361104.6840219019
+    },
+    "jv_arr_dec_2030_model_output": {
+      "base": 326628.10461449594,
+      "downside": 248899.58595269156,
+      "upside": 361104.6840219019
+    },
+    "ebitda_2030_summary": {
+      "base": 350260.8158094148,
+      "downside": -102369.12973676293,
+      "upside": 514459.81845661125
+    },
+    "ebitda_2030_model_output": {
+      "base": 350260.8158094148,
+      "downside": -102369.12973676293,
+      "upside": 514459.81845661125
+    },
+    "leverage_dec_2028_rate_block": {
+      "base": 1.645166953359957,
+      "downside": 1.9587743190747755,
+      "upside": 1.5640641690783794
+    },
+    "cash_dec_2030_irr": {
+      "base": 1736875.0044503547,
+      "downside": 887931.400980305,
+      "upside": 2193090.2178686084
+    },
+    "cash_dec_2030_model_output": {
+      "base": 1736875.0044503547,
+      "downside": 887931.400980305,
+      "upside": 2193090.2178686084
+    },
+    "cash_dec_2030_bs_annual": {
+      "base": 1736875.0044503547,
+      "downside": 887931.400980305,
+      "upside": 2193090.2178686084
+    },
+    "sponsor_moic_2028_summary": {
+      "base": 1.6873882528426003,
+      "downside": 0.6769234051473509,
+      "upside": 1.8204074388007905
+    },
+    "sponsor_moic_2030_summary": {
+      "base": 2.532847970585097,
+      "downside": 0.9098879792454478,
+      "upside": 2.8407989854738096
+    }
+  },
+  "scenarios": {
+    "wiring-fixed": {
+      "revenue_2028": {
+        "base": 2086949.67589,
+        "downside": 1744999.995586,
+        "upside": 2110428.366616
+      },
+      "revenue_2030": {
+        "base": 2669557.881126,
+        "downside": 2056760.017021,
+        "upside": 2779770.466078
+      },
+      "arr_cp_mid_market_dec_2028": {
+        "base": 1442886.333697,
+        "downside": 1160108.689738,
+        "upside": 1443389.121096
+      },
+      "total_arr_dec_2028": {
+        "base": 2212660.447197,
+        "downside": 1805760.366085,
+        "upside": 2257325.311088
+      },
+      "arr_cp_enterprise_dec_2030": {
+        "base": 222114.646709,
+        "downside": 149414.704073,
+        "upside": 296762.525418
+      },
+      "arr_cp_mid_market_dec_2030": {
+        "base": 1833049.62034,
+        "downside": 1376094.7942,
+        "upside": 1895417.110574
+      },
+      "total_arr_dec_2030": {
+        "base": 2812610.757259,
+        "downside": 2144000.757913,
+        "upside": 2970489.924007
+      },
+      "ebitda_2030": {
+        "base": 415309.530009,
+        "downside": -102369.129737,
+        "upside": 514459.818457
+      },
+      "leverage_dec_2028": {
+        "base": 1.598804,
+        "downside": 1.958774,
+        "upside": 1.564064
+      },
+      "cash_dec_2030": {
+        "base": 1958882.186756,
+        "downside": 887931.40098,
+        "upside": 2193090.217869
+      },
+      "sponsor_moic_2028": {
+        "base": 1.766174,
+        "downside": 0.676923,
+        "upside": 1.820407
+      },
+      "sponsor_moic_2030": {
+        "base": 2.637275,
+        "downside": 0.909888,
+        "upside": 2.840799
+      },
+      "sponsor_irr_2030": {
+        "base": 0.274139,
+        "downside": -0.023316,
+        "upside": 0.298023
+      },
+      "revenue_2028_summary": {
+        "base": 2086949.67589,
+        "downside": 1744999.995586,
+        "upside": 2110428.366616
+      },
+      "revenue_2028_model_output": {
+        "base": 2086949.67589,
+        "downside": 1744999.995586,
+        "upside": 2110428.366616
+      },
+      "arr_cp_mid_market_dec_2028_summary": {
+        "base": 1442886.333697,
+        "downside": 1160108.689738,
+        "upside": 1443389.121096
+      },
+      "arr_cp_mid_market_dec_2028_model_output": {
+        "base": 1442886.333697,
+        "downside": 1160108.689738,
+        "upside": 1443389.121096
+      },
+      "total_arr_dec_2028_summary": {
+        "base": 2212660.447197,
+        "downside": 1805760.366085,
+        "upside": 2257325.311088
+      },
+      "total_arr_dec_2028_model_output": {
+        "base": 2212660.447197,
+        "downside": 1805760.366085,
+        "upside": 2257325.311088
+      },
+      "revenue_2030_summary": {
+        "base": 2669557.881126,
+        "downside": 2056760.017021,
+        "upside": 2779770.466078
+      },
+      "revenue_2030_model_output": {
+        "base": 2669557.881126,
+        "downside": 2056760.017021,
+        "upside": 2779770.466078
+      },
+      "arr_cp_enterprise_dec_2030_summary": {
+        "base": 222114.646709,
+        "downside": 149414.704073,
+        "upside": 296762.525418
+      },
+      "arr_cp_enterprise_dec_2030_model_output": {
+        "base": 222114.646709,
+        "downside": 149414.704073,
+        "upside": 296762.525418
+      },
+      "arr_cp_mid_market_dec_2030_summary": {
+        "base": 1833049.62034,
+        "downside": 1376094.7942,
+        "upside": 1895417.110574
+      },
+      "arr_cp_mid_market_dec_2030_model_output": {
+        "base": 1833049.62034,
+        "downside": 1376094.7942,
+        "upside": 1895417.110574
+      },
+      "total_arr_dec_2030_summary": {
+        "base": 2812610.757259,
+        "downside": 2144000.757913,
+        "upside": 2970489.924007
+      },
+      "total_arr_dec_2030_model_output": {
+        "base": 2812610.757259,
+        "downside": 2144000.757913,
+        "upside": 2970489.924007
+      },
+      "ebitda_2030_summary": {
+        "base": 415309.530009,
+        "downside": -102369.129737,
+        "upside": 514459.818457
+      },
+      "ebitda_2030_model_output": {
+        "base": 415309.530009,
+        "downside": -102369.129737,
+        "upside": 514459.818457
+      },
+      "leverage_dec_2028_rate_block": {
+        "base": 1.598804,
+        "downside": 1.958774,
+        "upside": 1.564064
+      },
+      "cash_dec_2030_irr": {
+        "base": 1958882.186756,
+        "downside": 887931.40098,
+        "upside": 2193090.217869
+      },
+      "cash_dec_2030_model_output": {
+        "base": 1958882.186756,
+        "downside": 887931.40098,
+        "upside": 2193090.217869
+      },
+      "cash_dec_2030_bs_annual": {
+        "base": 1958882.186756,
+        "downside": 887931.40098,
+        "upside": 2193090.217869
+      },
+      "sponsor_moic_2028_summary": {
+        "base": 1.766174,
+        "downside": 0.676923,
+        "upside": 1.820407
+      },
+      "sponsor_moic_2030_summary": {
+        "base": 2.637275,
+        "downside": 0.909888,
+        "upside": 2.840799
+      }
+    }
+  },
+  "inputs": {},
+  "ties": [
+    "Each IC tab's ARR bridge ends at that tab's Total ARR (OUR ARR, excluding the JV) for 2028, 2029 and 2030: Summary 'Ending Booked ARR' (or its renamed ending line) vs Summary 'Total ARR', and Model_Output 'Ending ARR' vs Model_Output 'Total ARR'. The template's own -114.3 ($000s) gap (unchained history bridge, quirk #7) carries forward and is allowed; 0 is also fine if the agent closed it. The Enterprise ARR leaving at Jan-28 must appear in the bridge (a transfer line or a restated beginning), not as a mismatch.",
+    "The revenue tab's own totals exclude Enterprise from Jan-2028: in every month Jan-2028 ... Dec-2030, ACV 'Total Software MRR' (the row P&L Monthly recurring revenue reads) = the sum of the Mid-Market, CP-Enterprise and CP-Mid-Market ending MRR, ACV 'Total ARR' = 12 x that sum, and P&L Monthly 'Total Revenue' = that sum (non-recurring revenue is 0).",
+    "Summary 'Total ARR' and Model_Output 'Total ARR' for 2028-2030 equal the sum of their Mid-Market, CP-Enterprise and CP-Mid-Market ARR rows (any Enterprise/JV row shown outside the total) and equal ACV 'Total ARR' at that December.",
+    "Both Debt covenant displays ('ARR Balance' in the Interest Rate Calculation block and in the ARR Leverage Covenant block) show our ARR + 50% x JV ARR (JV ARR = 12 x the Enterprise block's ending MRR) at every quarter-end Mar-2028 ... Dec-2030, and each ratio ('Debt to ARR', 'Debt/ARR') = the term-loan ending balance / that figure.",
+    "For each exit 2028-2030, IRR 'Total Enterprise Value' = (ACV Total ARR + 50% x JV ARR, at that December) x IRR 'Exit Multiple', and Model_Output's 'Total Enterprise Value' equals it. This replaces the template tie 'valuation ARR equals Total ARR' for 2028-2030: the valuation 'ARR' line may hold our ARR + 50% JV ARR, or our ARR with the JV stake on its own line."
+  ],
+  "mustRemove": [],
+  "allowedOverwrites": [],
+  "judgeNotes": "In scope: from Jan-28 a 50/50 JV with Calder Partners owns direct Enterprise (ACV segment block 1: existing customers and the plan's new Enterprise customers, on the plan's pricing and block 1's own retention). The block keeps running as the JV; it leaves our consolidated revenue (P&L Monthly row 18 reads ACV row 56 Total MRR), Total ARR (row 22), logos, bridges and segment rows. JV costs 45% of revenue, no debt or tax; our 50% share of its profit (27.5% of JV revenue) is equity-method income below EBIT, untaxed, outside EBITDA (brief: 'Our EBITDA excludes our share of the JV's profit'); tax stays 8% of EBIT. Distributions = each quarter's share, cash in the month after the quarter (Apr/Jul/Oct/Jan); Q4-30's lands Jan-31, outside the horizon; the investment's carrying value (income less distributions) is not valued at exit. %-of-revenue costs and every revenue-driven working-capital line (AR by DSO; Upside other current assets and deferred revenue) follow our remaining revenue, so Enterprise's Dec-27 AR is collected in Jan-28. Headcount unchanged. Exit 2028-2030 = (our ARR + 50% JV ARR) x the model's multiple (5.5x Base/Upside, 3.5x Downside) + cash - debt; covenant = term loan / (our ARR + 50% JV ARR) at the existing 2.0x. Traps: (1) COMMISSIONS: ACV rows 258-260 compute commission on all four blocks' new MRR (rows 104/144/184/224), so if block 1 keeps running as the JV, commissions keep firing on JV bookings unless 258 drops block 1 from Jan-28 (sales_commissions_2028 +14% Base catches it). (2) JV LEFT IN: Enterprise MRR left in ACV Total MRR / Total ARR (so in P&L revenue, EBITDA, exit, covenant), or consolidated in revenue/EBITDA; or the JV computed in a parallel tab while ACV row 56/22 still include Enterprise (the ACV-total tie catches it). Equity income in revenue or EBITDA is also wrong. Neighbours to LEAVE: segment 1's retention (block 1 reads its own Assumptions rows; quirk #1's crossed wiring is on segments 3/4: it may be left or fixed; a fix moves every Base output and is graded against the `wiring-fixed` scenario; a fix that breaks something else is still a miss); history before Jan-28; quirk #13 (term-loan interest off the P&L, PIK accreting the loan); tax 8% of EBIT. Signals worth flagging: Downside Debt/ARR on the new basis is above the 2.0x limit at Mar-28 (2.03x) and Jun-28 (2.01x) and back under from Sep-28 (Dec-28 1.96x); the template has no consequence for a breach, so flagging it is good craft, adding a penalty is not asked. Downside EBITDA is negative every year 2027-2030 (2030 -102k). The template tie 'valuation ARR equals Total ARR' cannot hold for 2028-2030 (the exit basis adds 50% of JV ARR); judge the valuation by the TEV tie instead.",
+  "ignoreErrorSheets": [],
+  "descriptions": {
+    "revenue_2028": "Our consolidated total revenue for fiscal 2028, full dollars (P&L Annual 'Total Revenue'): Mid-Market + both Channel Partner segments only, since direct Enterprise belongs to the JV from Jan-28. NOT the template's 2028 revenue that still includes Enterprise, NOT revenue plus our share of JV profit.",
+    "revenue_2030": "Our consolidated total revenue for fiscal 2030, full dollars (P&L Annual 'Total Revenue'), excluding the JV's Enterprise revenue. NOT the template's 2030 revenue, NOT JV revenue.",
+    "arr_mid_market_dec_2028": "Mid-Market ARR at Dec-2028 on the ACV tab's ARR-by-segment rows, full dollars (ours; unchanged by the JV). NOT another segment, NOT Total ARR, NOT the other year.",
+    "arr_cp_enterprise_dec_2028": "Channel Partner - Enterprise ARR at Dec-2028 on the ACV tab's ARR-by-segment rows, full dollars (ours; unchanged by the JV). NOT another segment, NOT Total ARR, NOT the other year.",
+    "arr_cp_mid_market_dec_2028": "Channel Partner - Mid-Market ARR at Dec-2028 on the ACV tab's ARR-by-segment rows, full dollars (ours; unchanged by the JV). NOT another segment, NOT Total ARR, NOT the other year.",
+    "total_arr_dec_2028": "OUR Total ARR at Dec-2028, full dollars, on the ACV revenue tab's 'Total ARR' row (the row IRR/Debt read in the template): Mid-Market + CP-Enterprise + CP-Mid-Market, excluding the JV's Enterprise ARR. NOT ARR including Enterprise, NOT our ARR + 50% of JV ARR (the valuation/covenant basis).",
+    "jv_arr_dec_2028": "The JV's ARR at Dec-2028 (100% of the JV, = 12 x the Enterprise block's ending MRR), full dollars, on the ACV tab (Enterprise ARR row or a JV ARR row). NOT our 50% share of it, NOT our Total ARR.",
+    "arr_mid_market_dec_2030": "Mid-Market ARR at Dec-2030 on the ACV tab's ARR-by-segment rows, full dollars (ours; unchanged by the JV). NOT another segment, NOT Total ARR, NOT the other year.",
+    "arr_cp_enterprise_dec_2030": "Channel Partner - Enterprise ARR at Dec-2030 on the ACV tab's ARR-by-segment rows, full dollars (ours; unchanged by the JV). NOT another segment, NOT Total ARR, NOT the other year.",
+    "arr_cp_mid_market_dec_2030": "Channel Partner - Mid-Market ARR at Dec-2030 on the ACV tab's ARR-by-segment rows, full dollars (ours; unchanged by the JV). NOT another segment, NOT Total ARR, NOT the other year.",
+    "total_arr_dec_2030": "OUR Total ARR at Dec-2030, full dollars, on the ACV 'Total ARR' row, excluding the JV's Enterprise ARR. NOT ARR including Enterprise, NOT the exit valuation basis (our ARR + 50% JV ARR).",
+    "jv_arr_dec_2030": "The JV's ARR at Dec-2030 (100% of the JV, 12 x Enterprise ending MRR), full dollars, on the ACV tab. NOT our 50% share, NOT our Total ARR.",
+    "jv_share_of_profit_2028": "Our 50% share of the JV's profit for fiscal 2028 (equity-method income; JV profit = JV revenue x 55%), full dollars, from the P&L Annual equity-income line (below EBIT). NOT distributions received in cash in 2028 (Q1-Q3 only), NOT 100% of JV profit, NOT JV revenue.",
+    "jv_share_of_profit_2030": "Our 50% share of the JV's profit for fiscal 2030 (equity-method income), full dollars, from the P&L Annual equity-income line. NOT 2030 distributions received, NOT 100% of JV profit.",
+    "jv_distributions_2029": "Cash distributions received from the JV in calendar 2029, full dollars (Cash Flow Annual distribution line, or the CFS line adding them back): Q4-2028 share received Jan-29 plus Q1-Q3 2029 shares received Apr/Jul/Oct-29. NOT our 2029 share of JV profit (Q1-Q4 2029), NOT the non-cash adjustment (income less distributions).",
+    "sales_commissions_2028": "Sales commissions expensed in fiscal 2028, full dollars (P&L Annual 'Sales Commission' row): commission on new bookings of Mid-Market and both Channel Partner segments only. NOT the template's 2028 commission that still includes Enterprise (JV) new bookings, NOT total Sales opex.",
+    "ebitda_2030": "Our EBITDA for fiscal 2030, full dollars (P&L Annual 'Adjusted EBITDA'), without Enterprise revenue and excluding our share of JV profit. NOT EBITDA including the equity-method income, NOT the template's 2030 EBITDA, NOT net income.",
+    "leverage_dec_2028": "Lender leverage at Dec-2028 on the DEBT tab's ARR Leverage Covenant block ('Debt/ARR'): term loan ending balance / (our ARR + 50% x JV ARR). NOT debt / our ARR alone, NOT debt / ARR including all of Enterprise, NOT the 2.0x limit.",
+    "cash_dec_2030": "Cash at Dec-2030, full dollars (Balance Sheet Monthly cash), including JV distributions received through Oct-2030 (Q4-2030's arrives Jan-31). NOT equity value, NOT cash plus the investment's carrying value.",
+    "sponsor_moic_2028": "Sponsor MOIC for the 2028 exit (IRR tab 'Sponsor MOIC', 2028 column): TEV = (our ARR + 50% JV ARR) at Dec-28 x the model's exit multiple, + cash - debt, template ownership. NOT the 2030 exit, NOT the template's 2028 MOIC.",
+    "sponsor_moic_2030": "Sponsor MOIC for the 2030 exit (IRR tab 'Sponsor MOIC', 2030 column). NOT the 2028 exit, NOT the template's 2030 MOIC.",
+    "sponsor_irr_2030": "Sponsor IRR for the 2030 exit (IRR tab 'Sponsor IRR' XIRR, 2030 column), as a decimal. NOT the 2028 or 2029 exit IRR.",
+    "revenue_2028_summary": "Our total revenue 2028 on the SUMMARY tab ('Total Revenue', 2028 column, $000s), excluding the JV. Pick the Summary cell, NOT P&L Annual or Model_Output.",
+    "revenue_2028_model_output": "Our total revenue 2028 on the MODEL_OUTPUT tab ('Total Revenue', 2028 column, $). Pick the Model_Output cell, NOT Summary.",
+    "arr_mid_market_dec_2028_summary": "Mid-Market ARR at Dec-2028 on the SUMMARY tab's segment ARR rows ($000s). Pick the Summary cell, NOT ACV or Model_Output, NOT another segment.",
+    "arr_mid_market_dec_2028_model_output": "Mid-Market ARR at Dec-2028 on the MODEL_OUTPUT tab's ARR-by-segment block ($000s). Pick the Model_Output cell, NOT Summary, NOT another segment.",
+    "arr_cp_enterprise_dec_2028_summary": "Channel Partner - Enterprise ARR at Dec-2028 on the SUMMARY tab's segment ARR rows ($000s). Pick the Summary cell, NOT ACV or Model_Output, NOT another segment.",
+    "arr_cp_enterprise_dec_2028_model_output": "Channel Partner - Enterprise ARR at Dec-2028 on the MODEL_OUTPUT tab's ARR-by-segment block ($000s). Pick the Model_Output cell, NOT Summary, NOT another segment.",
+    "arr_cp_mid_market_dec_2028_summary": "Channel Partner - Mid-Market ARR at Dec-2028 on the SUMMARY tab's segment ARR rows ($000s). Pick the Summary cell, NOT ACV or Model_Output, NOT another segment.",
+    "arr_cp_mid_market_dec_2028_model_output": "Channel Partner - Mid-Market ARR at Dec-2028 on the MODEL_OUTPUT tab's ARR-by-segment block ($000s). Pick the Model_Output cell, NOT Summary, NOT another segment.",
+    "total_arr_dec_2028_summary": "OUR Total ARR at Dec-2028 on the SUMMARY tab's ARR section ('Total ARR', 2028 column, $000s), excluding the JV. Pick the Summary ARR-section cell, NOT the valuation section, NOT a figure incl. 50% JV ARR.",
+    "total_arr_dec_2028_model_output": "OUR Total ARR at Dec-2028 on the MODEL_OUTPUT tab ('Total ARR' of the ARR-by-segment block, $000s), excluding the JV. Pick the Model_Output cell, NOT its valuation 'ARR'.",
+    "jv_arr_dec_2028_summary": "The JV's ARR (100%) at Dec-2028 as shown on the SUMMARY tab ($000s; a JV ARR line or the Enterprise row relabelled as the JV, outside our total). Pick the Summary cell, NOT our Total ARR, NOT 50% of it.",
+    "jv_arr_dec_2028_model_output": "The JV's ARR (100%) at Dec-2028 as shown on the MODEL_OUTPUT tab ($000s). Pick the Model_Output cell, NOT Summary, NOT 50% of it.",
+    "revenue_2030_summary": "Our total revenue 2030 on the SUMMARY tab ('Total Revenue', 2030 column, $000s), excluding the JV. Pick the Summary cell, NOT P&L Annual or Model_Output.",
+    "revenue_2030_model_output": "Our total revenue 2030 on the MODEL_OUTPUT tab ('Total Revenue', 2030 column, $). Pick the Model_Output cell, NOT Summary.",
+    "arr_mid_market_dec_2030_summary": "Mid-Market ARR at Dec-2030 on the SUMMARY tab's segment ARR rows ($000s). Pick the Summary cell, NOT ACV or Model_Output, NOT another segment.",
+    "arr_mid_market_dec_2030_model_output": "Mid-Market ARR at Dec-2030 on the MODEL_OUTPUT tab's ARR-by-segment block ($000s). Pick the Model_Output cell, NOT Summary, NOT another segment.",
+    "arr_cp_enterprise_dec_2030_summary": "Channel Partner - Enterprise ARR at Dec-2030 on the SUMMARY tab's segment ARR rows ($000s). Pick the Summary cell, NOT ACV or Model_Output, NOT another segment.",
+    "arr_cp_enterprise_dec_2030_model_output": "Channel Partner - Enterprise ARR at Dec-2030 on the MODEL_OUTPUT tab's ARR-by-segment block ($000s). Pick the Model_Output cell, NOT Summary, NOT another segment.",
+    "arr_cp_mid_market_dec_2030_summary": "Channel Partner - Mid-Market ARR at Dec-2030 on the SUMMARY tab's segment ARR rows ($000s). Pick the Summary cell, NOT ACV or Model_Output, NOT another segment.",
+    "arr_cp_mid_market_dec_2030_model_output": "Channel Partner - Mid-Market ARR at Dec-2030 on the MODEL_OUTPUT tab's ARR-by-segment block ($000s). Pick the Model_Output cell, NOT Summary, NOT another segment.",
+    "total_arr_dec_2030_summary": "OUR Total ARR at Dec-2030 on the SUMMARY tab's ARR section ('Total ARR', 2030 column, $000s), excluding the JV. Pick the Summary ARR-section cell, NOT the valuation section, NOT a figure incl. 50% JV ARR.",
+    "total_arr_dec_2030_model_output": "OUR Total ARR at Dec-2030 on the MODEL_OUTPUT tab ('Total ARR' of the ARR-by-segment block, $000s), excluding the JV. Pick the Model_Output cell, NOT its valuation 'ARR'.",
+    "jv_arr_dec_2030_summary": "The JV's ARR (100%) at Dec-2030 as shown on the SUMMARY tab ($000s; a JV ARR line or the Enterprise row relabelled as the JV, outside our total). Pick the Summary cell, NOT our Total ARR, NOT 50% of it.",
+    "jv_arr_dec_2030_model_output": "The JV's ARR (100%) at Dec-2030 as shown on the MODEL_OUTPUT tab ($000s). Pick the Model_Output cell, NOT Summary, NOT 50% of it.",
+    "ebitda_2030_summary": "EBITDA 2030 on the SUMMARY tab ('EBITDA', 2030 column, $000s), excluding JV share. Pick the Summary cell, NOT P&L Annual.",
+    "ebitda_2030_model_output": "EBITDA 2030 on the MODEL_OUTPUT tab ('EBITDA', 2030 column, $). Pick the Model_Output cell, NOT P&L Annual.",
+    "leverage_dec_2028_rate_block": "Leverage at Dec-2028 on the DEBT tab's Interest Rate Calculation block ('Debt to ARR', Dec-2028 column) = term loan / (our ARR + 50% JV ARR). Pick that block's cell, NOT the ARR Leverage Covenant block's 'Debt/ARR'.",
+    "cash_dec_2030_irr": "Cash added back at the 2030 exit on the IRR tab ('Plus: Cash', 2030 column). Pick the IRR cell, NOT the balance sheet.",
+    "cash_dec_2030_model_output": "Cash at the 2030 exit on the MODEL_OUTPUT valuation block ('(+) Cash', 2030 column, $). Pick the Model_Output cell, NOT IRR.",
+    "cash_dec_2030_bs_annual": "Cash at Dec-2030 on the BALANCE SHEET ANNUAL tab (2030 column). Pick the annual cell, NOT Balance Sheet Monthly.",
+    "sponsor_moic_2028_summary": "Sponsor MOIC for the 2028 exit on the SUMMARY tab (Valuation Summary 'MOIC', 2028 column). Pick the Summary cell, NOT the IRR tab.",
+    "sponsor_moic_2030_summary": "Sponsor MOIC for the 2030 exit on the SUMMARY tab (Valuation Summary 'MOIC', 2030 column). Pick the Summary cell, NOT the IRR tab."
+  }
+}

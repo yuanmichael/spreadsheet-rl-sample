@@ -1,0 +1,132 @@
+{
+    "schema_version": 1,
+    "id": "ace9c3a8-e1d7-485d-b246-ce07cc9dd577",
+    "task_name": "orion-08-revenue-rewire-usage-pricing-add-on",
+    "trial_name": "orion-08-revenue-rewire-usage-pricing-add-on__run-3",
+    "trial_uri": "file:///harbor/_jobs/past-runs/orion-08-revenue-rewire-usage-pricing-add-on__run-3",
+    "task_id": {
+        "path": "harbor/orion-08-revenue-rewire-usage-pricing-add-on"
+    },
+    "source": null,
+    "task_checksum": "7a05d310f66204765a85c149963b8c574266b6f799e2e8707281c7bae0a3d035",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "harbor/orion-08-revenue-rewire-usage-pricing-add-on",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "orion-08-revenue-rewire-usage-pricing-add-on__run-3",
+        "trials_dir": "harbor/_jobs/past-runs",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/claude-opus-5-5[1m]",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "reasoning_effort": "medium"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "f9509e5c-abcb-41a6-b48b-3791ac2d6052",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.337",
+        "model_info": {
+            "name": "claude-opus-5-5[1m]",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 8782536,
+        "n_cache_tokens": 8534258,
+        "n_output_tokens": 86979,
+        "cost_usd": 5.4322796,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": {
+            "source": "orion/08-revenue-rewire/usage-pricing-add-on/run-3",
+            "turns": 48,
+            "stop_reason": "success"
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0,
+            "score": 48.0,
+            "outputs": 30.0,
+            "removals": 0.0,
+            "conventions": 0.0,
+            "ties": 0.0,
+            "judge": 18.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-05T12:08:10Z",
+    "finished_at": "2026-12-05T12:33:11.300000Z",
+    "environment_setup": null,
+    "agent_setup": null,
+    "agent_execution": {
+        "started_at": "2026-12-05T12:08:10Z",
+        "finished_at": "2026-12-05T12:33:11.300000Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

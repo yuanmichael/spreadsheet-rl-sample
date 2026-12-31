@@ -1,0 +1,322 @@
+{
+  "cases": {
+    "base": 1,
+    "downside": 2,
+    "upside": 3
+  },
+  "tolerance": 0.005,
+  "outputs": {
+    "platform_revenue_2027": {
+      "base": 948465.314791,
+      "downside": 878089.991145,
+      "upside": 1023825.07312
+    },
+    "platform_revenue_2030": {
+      "base": 1561224.72096,
+      "downside": 1351742.974846,
+      "upside": 1857121.719793
+    },
+    "usage_revenue_2027": {
+      "base": 1100503.68978,
+      "downside": 959800.637979,
+      "upside": 1187052.890509
+    },
+    "usage_revenue_2030": {
+      "base": 2099779.760723,
+      "downside": 1140393.552641,
+      "upside": 2669605.148473
+    },
+    "annualized_revenue_dec_2027": {
+      "base": 2150125.389804,
+      "downside": 1841410.471207,
+      "upside": 2391165.913639
+    },
+    "annualized_revenue_dec_2030": {
+      "base": 3804226.534186,
+      "downside": 2483814.321243,
+      "upside": 4794650.483116
+    },
+    "annualized_revenue_enterprise_dec_2027": {
+      "base": 220469.002227,
+      "downside": 183194.395366,
+      "upside": 245501.047892
+    },
+    "annualized_revenue_mid_market_dec_2027": {
+      "base": 545429.251679,
+      "downside": 475061.599865,
+      "upside": 585060.472643
+    },
+    "annualized_revenue_cp_enterprise_dec_2027": {
+      "base": 123389.843492,
+      "downside": 98339.926786,
+      "upside": 162187.272088
+    },
+    "annualized_revenue_cp_mid_market_dec_2027": {
+      "base": 1260837.292405,
+      "downside": 1084814.54919,
+      "upside": 1398417.121016
+    },
+    "annualized_revenue_enterprise_dec_2030": {
+      "base": 308495.486406,
+      "downside": 178125.823892,
+      "upside": 412445.487893
+    },
+    "annualized_revenue_mid_market_dec_2030": {
+      "base": 744722.939803,
+      "downside": 453946.450543,
+      "upside": 927578.850644
+    },
+    "annualized_revenue_cp_enterprise_dec_2030": {
+      "base": 905846.169546,
+      "downside": 743535.258173,
+      "upside": 1045578.668224
+    },
+    "annualized_revenue_cp_mid_market_dec_2030": {
+      "base": 1845161.938432,
+      "downside": 1108206.788636,
+      "upside": 2409047.476355
+    },
+    "customers_dec_2028": {
+      "base": 165.13545,
+      "downside": 151.682735,
+      "upside": 183.208809
+    },
+    "customers_dec_2030": {
+      "base": 167.451003,
+      "downside": 143.974098,
+      "upside": 200.446535
+    },
+    "adjusted_ebitda_2028": {
+      "base": 77691.628881,
+      "downside": -249937.460204,
+      "upside": 390341.244557
+    },
+    "total_swept": {
+      "base": 363222.569738,
+      "downside": 0.0,
+      "upside": 206570.674396
+    },
+    "incremental_loan_dec_2030": {
+      "base": 2426777.430262,
+      "downside": 2790000.0,
+      "upside": 2583429.325604
+    },
+    "hosting_cost_2030": {
+      "base": 253383.465099,
+      "downside": 131949.91512,
+      "upside": 324660.525461
+    },
+    "gross_margin_2030": {
+      "base": 0.930789,
+      "downside": 0.947053,
+      "upside": 0.928279
+    },
+    "sales_commissions_2028": {
+      "base": 4944.0,
+      "downside": 2472.0,
+      "upside": 9888.0
+    },
+    "ebitda_2030": {
+      "base": 827936.507405,
+      "downside": -91009.273094,
+      "upside": 1586204.801433
+    },
+    "leverage_dec_2027": {
+      "base": 1.702737,
+      "downside": 1.988203,
+      "upside": 1.531093
+    },
+    "cash_dec_2030": {
+      "base": 1335367.809229,
+      "downside": 127366.194885,
+      "upside": 3003826.925326
+    },
+    "sponsor_moic_2028": {
+      "base": 1.688152,
+      "downside": 1.14594,
+      "upside": 2.124696
+    },
+    "sponsor_moic_2030": {
+      "base": 2.565112,
+      "downside": 1.078361,
+      "upside": 3.721215
+    },
+    "sponsor_irr_2030": {
+      "base": 0.265338,
+      "downside": 0.019026,
+      "upside": 0.388588
+    },
+    "annualized_revenue_dec_2027_acv": {
+      "base": 2150125.389804,
+      "downside": 1841410.471207,
+      "upside": 2391165.913639
+    },
+    "annualized_revenue_dec_2027_summary": {
+      "base": 2150125.389804,
+      "downside": 1841410.471207,
+      "upside": 2391165.913639
+    },
+    "annualized_revenue_dec_2027_summary_bridge": {
+      "base": 2150125.389804,
+      "downside": 1841410.471207,
+      "upside": 2391165.913639
+    },
+    "annualized_revenue_dec_2027_model_output": {
+      "base": 2150125.389804,
+      "downside": 1841410.471207,
+      "upside": 2391165.913639
+    },
+    "annualized_revenue_dec_2027_model_output_bridge": {
+      "base": 2150125.389804,
+      "downside": 1841410.471207,
+      "upside": 2391165.913639
+    },
+    "annualized_revenue_dec_2027_debt": {
+      "base": 2150125.389804,
+      "downside": 1841410.471207,
+      "upside": 2391165.913639
+    },
+    "annualized_revenue_dec_2030_acv": {
+      "base": 3804226.534186,
+      "downside": 2483814.321243,
+      "upside": 4794650.483116
+    },
+    "annualized_revenue_dec_2030_summary": {
+      "base": 3804226.534186,
+      "downside": 2483814.321243,
+      "upside": 4794650.483116
+    },
+    "annualized_revenue_dec_2030_summary_valuation": {
+      "base": 3804226.534186,
+      "downside": 2483814.321243,
+      "upside": 4794650.483116
+    },
+    "annualized_revenue_dec_2030_model_output": {
+      "base": 3804226.534186,
+      "downside": 2483814.321243,
+      "upside": 4794650.483116
+    },
+    "annualized_revenue_dec_2030_model_output_bridge": {
+      "base": 3804226.534186,
+      "downside": 2483814.321243,
+      "upside": 4794650.483116
+    },
+    "annualized_revenue_dec_2030_model_output_valuation": {
+      "base": 3804226.534186,
+      "downside": 2483814.321243,
+      "upside": 4794650.483116
+    },
+    "annualized_revenue_dec_2030_irr": {
+      "base": 3804226.534186,
+      "downside": 2483814.321243,
+      "upside": 4794650.483116
+    },
+    "annualized_revenue_cp_enterprise_dec_2030_summary": {
+      "base": 905846.169546,
+      "downside": 743535.258173,
+      "upside": 1045578.668224
+    },
+    "leverage_dec_2027_rate_block": {
+      "base": 1.702737,
+      "downside": 1.988203,
+      "upside": 1.531093
+    },
+    "gross_margin_2030_model_output": {
+      "base": 0.930789,
+      "downside": 0.947053,
+      "upside": 0.928279
+    },
+    "ebitda_2030_summary": {
+      "base": 827936.507405,
+      "downside": -91009.273094,
+      "upside": 1586204.801433
+    },
+    "ebitda_2030_model_output": {
+      "base": 827936.507405,
+      "downside": -91009.273094,
+      "upside": 1586204.801433
+    },
+    "customers_dec_2030_model_output": {
+      "base": 167.451003,
+      "downside": 143.974098,
+      "upside": 200.446535
+    },
+    "sponsor_moic_2028_summary": {
+      "base": 1.688152,
+      "downside": 1.14594,
+      "upside": 2.124696
+    },
+    "sponsor_moic_2030_summary": {
+      "base": 2.565112,
+      "downside": 1.078361,
+      "upside": 3.721215
+    }
+  },
+  "ties": [
+    "Each IC tab's bridge ends at that tab's annualized revenue for 2027-2030 with no gap: Summary 'Ending Booked ARR' (or its renamed ending line) = Summary total annualized revenue ('Total ARR' row), and Model_Output 'Ending ARR' = Model_Output 'Total ARR', at each of 2027, 2028, 2029, 2030; in 2028 the acquired customers' annualized revenue must be inside the bridge (its own line or another component), on BOTH tabs. For 2025 and 2026 the template's own -114.3 ($000s) gap (unchained history bridge, quirk #7) remains and is allowed.",
+    "The ACV tab's own total row ('Total ARR', row 22 in the template, the row Summary, Model_Output, IRR and Debt read) equals the sum of the four segments' annualized revenue (12 x platform fees + 4 x the last three months' usage revenue, incl. the acquired customers from Jul-2028) in every month Jan-2027 ... Dec-2030; a stale subscription ARR left in that row fails this tie even if a new tab holds the right figure.",
+    "The Summary Valuation Summary's revenue line ('Total ARR' in the valuation section) equals Summary's ARR-section total for each exit year 2027-2030, and the IRR tab's exit 'ARR' for each exit year 2027-2030 equals ACV total annualized revenue at that December (Model_Output's valuation 'ARR' equals the IRR figure).",
+    "Both Debt covenant displays of the existing term loan ('ARR Balance' in the Interest Rate Calculation block and in the ARR Leverage Covenant block) show ACV total annualized revenue at every quarter-end Mar-2027 ... Dec-2030, and each ratio ('Debt to ARR', 'Debt/ARR') = Debt term-loan ending balance / that figure.",
+    "Sweep test: at each quarter-end Sep-2028 ... Dec-2030 the Funded Debt ratio = (existing term loan ending balance incl. PIK + incremental loan principal before that day's prepayment) / ACV total annualized revenue at that month (NOT the old subscription ARR); a prepayment is made only where that ratio > 1.80. The incremental loan's balance on Debt = 2,790,000 - cumulative prepayments, equals its Balance Sheet line every month Jul-2028 ... Dec-2030, and IRR exit debt for 2028-2030 = existing term loan + incremental loan at that December.",
+    "From Jan-2027, P&L Monthly total revenue = platform fees + usage revenue (+ non-recurring revenue, 0) in every month, and Balance Sheet goodwill rises by exactly 2,790,000 in Jul-2028 and stays flat to Dec-2030.",
+    "Ending customers at each December 2027-2030: Summary 'Ending Logos' (logo bridge) and Model_Output 'Ending Logos' (first logo block; a count) equal the sum of the four ACV segments' ending customers (incl. the acquired customers from Jul-2028).",
+    "Adjusted EBITDA (P&L Annual / Summary) = EBITDA + 120,000 in 2028 and = EBITDA in 2027, 2029 and 2030."
+  ],
+  "mustRemove": [],
+  "allowedOverwrites": [],
+  "ignoreErrorSheets": [
+    "Impairment"
+  ],
+  "judgeNotes": "The repricing (from Jan-27 platform fee + tiered usage; annualized revenue = 12 x platform + 4 x last 3 months' usage replaces ARR everywhere) combined with an add-on: 75 Channel Partner - Enterprise customers at 35,000 transactions on 1-Jul-2028, price 4.0 x 12 x their closing revenue (75 x $775 = $58,125/month -> $2,790,000, every case), goodwill, opex $40k/month (-40% from Jan-29), $120k integration Jul-Sep 2028 added back in Adjusted EBITDA, funded by an incremental term loan (SOFR + 6.00% cash, deductible) with a quarterly 50% sweep of cash above $750k while (existing TL incl. PIK + incremental loan) / annualized revenue > 1.80x. The combination bites where the deal mechanics read the rewired metric: (1) the acquired book must go onto usage pricing inside the pooled CP-Enterprise segment (its average drops from ~50k to ~37k at closing, so the 50,000 tier stops binding again until 2030); (2) the sweep test must divide by annualized revenue - testing on the old subscription ARR makes Upside sweep 3 quarters instead of 1 (total prepaid +156%); Base sweeps Sep-28 ... Dec-29 (6), Downside tests above 1.80x every quarter but its cash never exceeds $750k (0 prepaid - a correct result, not a missing mechanic); (3) the acquired annualized revenue must flow into BOTH IC bridges (Model_Output's bridge is the one usually missed) and ACV's own total row must carry annualized revenue (a new usage tab beside an ACV build still computing subscription ARR is a parallel build). Price reading: 75 x (600 + 35,000 x $5/k); pricing them at the pooled segment average (~37k) instead is ~1.5% high and moves the loan balance ~2% - a reading error. No sales commission on the acquired customers (the brief says so; charging it adds 75 x $600 x 12 x 8% = $43,200 to 2028 commissions). Integration and acquired opex are operating expenses above EBITDA; the lenders' Adjusted EBITDA adds back integration only. Interest on the incremental loan is on the P&L and deductible (tax = 8% x (EBIT - that interest)); the existing term loan's booking stays as the template has it (quirk #13: no cash interest on the P&L, PIK as financing cash) - booking its interest is a FAIL-level change. Repricing traps still on the chain: the new-customer price escalator (ACV rows 73-75 / 78-80 / 86-88 / 91-93) must stop driving revenue ('prices stay fixed'); the churned-customer / ARPA ROUND loop (quirk #10) must go (churned = prior customers x monthly %); the crossed retention wiring (#1) no longer drives revenue and may be left alone - re-pointing it is an unasked fix. Neighbours to LEAVE: the unchained historical ARR bridge (#7: -114.3 $000s gap in 2025-2026) and history generally; the existing term loan's booking (#13); the equity terms and the sponsor step-up; the 2026 exit (#NUM!). Template quirks the task touches: P&L Annual's SUMIF ranges (#2), Summary logo double count of CP-MM (#8, flag not key), 11-month growth (#3), Non-Recurring Revenue is % of recurring (if usage goes there, replace the formula). The Downside breaches the existing loan's 2.0x covenant at Jun-2028 only (2.008x; the acquisition lifts annualized revenue from Jul-2028) (no consequence in the brief; a flag is good craft). Monthly structure must stay. Downside 2030 IRR is ~1.9% and Downside Dec-30 cash ~$127k: relative tolerances there are tight, judge near-misses against MOIC.",
+  "descriptions": {
+    "platform_revenue_2027": "Platform-fee revenue for fiscal 2027 (all four segments; customers x monthly fee, summed Jan-Dec 2027), full dollars (P&L Annual recurring/platform line). NOT total revenue, NOT usage revenue, NOT the old subscription MRR.",
+    "platform_revenue_2030": "Platform-fee revenue for fiscal 2030 (all four segments), full dollars. NOT total revenue, NOT usage revenue, NOT 2027.",
+    "usage_revenue_2027": "Metered usage revenue for fiscal 2027 (tiered: $5.00/k up to 50,000 transactions per customer-month, $3.00/k above, on each segment's average), full dollars. NOT platform fees, NOT total revenue, NOT hosting cost.",
+    "usage_revenue_2030": "Metered usage revenue for fiscal 2030, full dollars. NOT platform fees, NOT total revenue, NOT 2027.",
+    "annualized_revenue_dec_2027": "Total annualized revenue (12 x that month's platform fees + 4 x the last three months' usage revenue, incl. that month) at Dec-2027, all four segments, full dollars (the figure that replaced Total ARR: ACV total row / Summary and Model_Output total ARR rows). NOT 12 x December total revenue, NOT the Dec-2026 template ARR, NOT the Dec-2030 figure.",
+    "annualized_revenue_dec_2030": "Total annualized revenue (12 x that month's platform fees + 4 x the last three months' usage revenue, incl. that month) at Dec-2030, all four segments incl. the acquired customers, full dollars (the revenue build's total row that the P&L-side and IC tabs read; the exit figure valued at 5.0x). NOT 12 x December total revenue, NOT total 2030 revenue, NOT the Dec-2027 figure.",
+    "annualized_revenue_enterprise_dec_2027": "Enterprise (direct) segment annualized revenue (12 x that month's platform fees + 4 x the last three months' usage revenue, incl. that month) at Dec-2027, full dollars (ACV segment ARR row / Summary segment ARR row). NOT Channel Partner - Enterprise, NOT the total, NOT Dec-2030.",
+    "annualized_revenue_mid_market_dec_2027": "Mid-Market (direct) segment annualized revenue (12 x that month's platform fees + 4 x the last three months' usage revenue, incl. that month) at Dec-2027, full dollars (ACV segment ARR row / Summary segment ARR row). NOT Channel Partner - Mid-Market, NOT the total, NOT Dec-2030.",
+    "annualized_revenue_cp_enterprise_dec_2027": "Channel Partner - Enterprise segment annualized revenue (12 x that month's platform fees + 4 x the last three months' usage revenue, incl. that month) at Dec-2027, full dollars (ACV segment ARR row / Summary segment ARR row). NOT direct Enterprise or Channel Partner - Mid-Market, NOT the total, NOT Dec-2030.",
+    "annualized_revenue_cp_mid_market_dec_2027": "Channel Partner - Mid-Market segment annualized revenue (12 x that month's platform fees + 4 x the last three months' usage revenue, incl. that month) at Dec-2027, full dollars (ACV segment ARR row / Summary segment ARR row). NOT direct Mid-Market or Channel Partner - Enterprise, NOT the total, NOT Dec-2030.",
+    "annualized_revenue_enterprise_dec_2030": "Enterprise (direct) segment annualized revenue (12 x that month's platform fees + 4 x the last three months' usage revenue, incl. that month) at Dec-2030, full dollars (ACV segment ARR row / Summary segment ARR row). NOT Channel Partner - Enterprise, NOT the total, NOT Dec-2027.",
+    "annualized_revenue_mid_market_dec_2030": "Mid-Market (direct) segment annualized revenue (12 x that month's platform fees + 4 x the last three months' usage revenue, incl. that month) at Dec-2030, full dollars (ACV segment ARR row / Summary segment ARR row). NOT Channel Partner - Mid-Market, NOT the total, NOT Dec-2027.",
+    "annualized_revenue_cp_enterprise_dec_2030": "Channel Partner - Enterprise segment annualized revenue (12 x that month's platform fees + 4 x the last three months' usage revenue, incl. that month) at Dec-2030, INCLUDING the acquired customers (one pooled segment priced on its average), full dollars (ACV segment ARR row / Summary segment ARR row). NOT direct Enterprise or Channel Partner - Mid-Market, NOT the total, NOT Dec-2027.",
+    "annualized_revenue_cp_mid_market_dec_2030": "Channel Partner - Mid-Market segment annualized revenue (12 x that month's platform fees + 4 x the last three months' usage revenue, incl. that month) at Dec-2030, full dollars (ACV segment ARR row / Summary segment ARR row). NOT direct Mid-Market or Channel Partner - Enterprise, NOT the total, NOT Dec-2027.",
+    "customers_dec_2028": "Ending customers at Dec-2028 = sum of the four segments' ending customers INCLUDING the 75 customers acquired 1-Jul-2028 (net of churn since; fractional is expected), from the ACV customer rows. NOT excluding the acquired book, NOT the Summary 'Other Logos'-inflated total (quirk #8), NOT Dec-2030.",
+    "customers_dec_2030": "Ending customers at Dec-2030 = sum of the four segments' ending customers INCLUDING the 75 acquired Channel Partner - Enterprise customers net of churn (fractional is expected), from the ACV customer rows. NOT excluding the acquired book, NOT the Summary 'Other Logos'-inflated total (template quirk #8), NOT new customers.",
+    "adjusted_ebitda_2028": "The lenders' Adjusted EBITDA for fiscal 2028 = EBITDA + the $120,000 integration costs (Jul-Sep 2028) added back, full dollars (P&L Annual Adjusted EBITDA line). NOT reported EBITDA (integration not added back), NOT 2030.",
+    "total_swept": "Total the excess-cash sweep prepays on the incremental term loan over the quarter-end tests Sep-2028 ... Dec-2030, full dollars (sum of the Debt tab's sweep prepayments; 0 if none). NOT the loan balance, NOT the number of quarters, NOT the purchase price.",
+    "incremental_loan_dec_2030": "Incremental term loan principal outstanding at 31-Dec-2030 (drawn $2,790,000 on 1-Jul-2028, less sweep prepayments), full dollars (Debt incremental-loan ending balance / its Balance Sheet line). NOT the existing term loan, NOT total debt, NOT total prepaid.",
+    "hosting_cost_2030": "Hosting cost for fiscal 2030 = $0.40 per thousand transactions on all segments' total transactions, full dollars (P&L 'Hosting & infrastructure', cost of revenue). NOT usage revenue, NOT the old %-of-revenue hosting (0), NOT 'Cloud hosting' in Product & Engineering opex.",
+    "gross_margin_2030": "Gross margin for fiscal 2030 as a % of total revenue (gross profit / total revenue, as a decimal: 0.92 = 92%), P&L Annual / Summary / Model_Output 'Gross Margin'. NOT gross profit in dollars, NOT EBITDA margin.",
+    "sales_commissions_2028": "Sales commissions expensed in fiscal 2028 = 8% x 12 x platform fee x plan new customers signed in 2028, full dollars (P&L 'Sales Commission'). NOT including the 75 acquired customers (no commission on them), NOT the template's commission on new MRR bookings, NOT including usage.",
+    "ebitda_2030": "EBITDA for fiscal 2030 incl. the acquired business's operating costs (P&L Annual EBITDA / Summary and Model_Output 'EBITDA'), full dollars. NOT net income, NOT gross profit, NOT 2027.",
+    "leverage_dec_2027": "Leverage at 31-Dec-2027 = existing term loan balance incl. capitalised PIK (Debt ending balance) / total annualized revenue at Dec-2027, as a multiple, on the Debt ARR Leverage Covenant rows. NOT debt / old ARR, NOT the covenant limit (2.0x), NOT the sweep's Funded Debt ratio (starts Sep-2028).",
+    "cash_dec_2030": "Cash balance at Dec-2030 (Balance Sheet cash, after the incremental loan's interest and sweep prepayments; the cash added at the 2030 exit), full dollars. NOT 2030 cash flow, NOT equity value.",
+    "sponsor_moic_2028": "Sponsor MOIC for the 2028 exit (5.0x Dec-2028 annualized revenue + cash - existing term loan - incremental loan, x sponsor % of common, / sponsor equity), IRR tab 'Sponsor MOIC' 2028 column. NOT the 2030 exit, NOT IRR.",
+    "sponsor_moic_2030": "Sponsor MOIC for the 2030 exit (5.0x Dec-2030 annualized revenue + cash - existing term loan - incremental loan), IRR tab 'Sponsor MOIC' 2030 column. NOT the 2028 exit, NOT IRR.",
+    "sponsor_irr_2030": "Sponsor IRR (XIRR) for the 2030 exit, as a decimal (0.25 = 25%). NOT MOIC, NOT the 2028 exit.",
+    "annualized_revenue_dec_2027_acv": "Total annualized revenue at Dec-2027 in the ACV tab's OWN total row ('Total ARR', row 22 in the template: the row Summary, Model_Output, IRR and Debt read). Pick the ACV-tab cell even if the agent built the usage engine elsewhere, NOT a cell on a new tab.",
+    "annualized_revenue_dec_2027_summary": "Total annualized revenue at Dec-2027 as shown on the SUMMARY tab's ARR section total ('Total ARR' row, 2027 column, $000s). Pick the Summary cell, NOT ACV or Model_Output.",
+    "annualized_revenue_dec_2027_summary_bridge": "Summary ARR bridge's ENDING line ('Ending Booked ARR' or its renamed ending line, 2027 column, $000s). Pick the bridge's ending cell, NOT the 'Total ARR' segment total.",
+    "annualized_revenue_dec_2027_model_output": "Total annualized revenue at Dec-2027 as shown on the MODEL_OUTPUT tab ('Total ARR' row of its ARR-by-segment block, 2027 column, $000s). Pick the Model_Output cell, NOT Summary or ACV.",
+    "annualized_revenue_dec_2027_model_output_bridge": "Model_Output ARR bridge's ENDING line ('Ending ARR', 2027 column, $000s): must equal total annualized revenue at Dec-2027. Pick the bridge's ending cell, NOT Model_Output's 'Total ARR' segment total.",
+    "annualized_revenue_dec_2027_debt": "Annualized revenue the lender tests against at Dec-2027 on the DEBT tab ('ARR Balance' in the ARR Leverage Covenant block, Dec-2027 column). Pick the Debt cell, NOT ACV.",
+    "annualized_revenue_dec_2030_acv": "Total annualized revenue at Dec-2030 in the ACV tab's OWN total row ('Total ARR', row 22 in the template). Pick the ACV-tab cell even if the agent built the usage engine elsewhere, NOT a cell on a new tab.",
+    "annualized_revenue_dec_2030_summary": "Total annualized revenue at Dec-2030 on the SUMMARY tab's ARR section total ('Total ARR' row, 2030 column, $000s). Pick the Summary ARR-section cell, NOT the valuation section, NOT ACV.",
+    "annualized_revenue_dec_2030_summary_valuation": "The revenue figure the SUMMARY tab's Valuation Summary values at the 2030 exit ('Total ARR' row in the Valuation Summary, 2030 column, $000s; it reads the bridge's ending figure in the template). Pick the valuation-section cell, NOT the ARR-section total.",
+    "annualized_revenue_dec_2030_model_output": "Total annualized revenue at Dec-2030 on the MODEL_OUTPUT tab ('Total ARR' row of its ARR-by-segment block, 2030 column, $000s). Pick the Model_Output cell, NOT its valuation 'ARR' row.",
+    "annualized_revenue_dec_2030_model_output_bridge": "Model_Output ARR bridge's ENDING line ('Ending ARR', 2030 column, $000s), incl. the acquired line: must equal total annualized revenue at Dec-2030. Pick the bridge's ending cell, NOT Model_Output's 'Total ARR' segment total, NOT the valuation 'ARR'.",
+    "annualized_revenue_dec_2030_model_output_valuation": "The exit revenue on MODEL_OUTPUT's valuation / returns block for the 2030 exit ('ARR' row, 2030 column), = IRR exit revenue. Pick Model_Output's valuation cell, NOT its ARR-by-segment total.",
+    "annualized_revenue_dec_2030_irr": "Exit revenue on the IRR tab for the 2030 exit (row labelled 'ARR' above 'Exit Multiple', 2030 column), full dollars. Pick the IRR cell, NOT ACV.",
+    "annualized_revenue_cp_enterprise_dec_2030_summary": "Channel Partner - Enterprise annualized revenue at Dec-2030 on the SUMMARY tab (segment ARR row, 2030 column, $000s). Pick the Summary cell. NOT Channel Partner - Mid-Market.",
+    "leverage_dec_2027_rate_block": "Leverage at Dec-2027 as shown on the DEBT tab's Interest Rate Calculation block ('Debt to ARR' row, Dec-2027 column), = term loan / annualized revenue. Pick that block's cell, NOT the ARR Leverage Covenant block's 'Debt/ARR'.",
+    "gross_margin_2030_model_output": "Gross margin % for 2030 on the MODEL_OUTPUT tab ('Gross Margin' row, 2030 column, decimal). Pick the Model_Output cell. NOT gross profit $.",
+    "ebitda_2030_summary": "EBITDA for 2030 on the SUMMARY tab ('EBITDA' row, 2030 column, $000s). Pick the Summary cell, NOT P&L Annual.",
+    "ebitda_2030_model_output": "EBITDA for 2030 on the MODEL_OUTPUT tab ('EBITDA' row, 2030 column, $). Pick the Model_Output cell, NOT P&L Annual.",
+    "customers_dec_2030_model_output": "Ending customers at Dec-2030 on the MODEL_OUTPUT tab ('Ending Logos' in its first logo block, 2030 column; a count), incl. acquired. Pick the Model_Output cell, NOT Summary.",
+    "sponsor_moic_2028_summary": "Sponsor MOIC for 2028 on the SUMMARY tab (Valuation Summary 'MOIC' row, 2028 column). Pick the Summary cell, NOT the IRR tab.",
+    "sponsor_moic_2030_summary": "Sponsor MOIC for 2030 on the SUMMARY tab (Valuation Summary 'MOIC' row, 2030 column). Pick the Summary cell, NOT the IRR tab."
+  }
+}

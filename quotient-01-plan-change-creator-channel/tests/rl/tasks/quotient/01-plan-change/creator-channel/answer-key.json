@@ -1,0 +1,357 @@
+{
+  "cases": {
+    "base": 1,
+    "downside": 2,
+    "upside": 3
+  },
+  "tolerance": 0.005,
+  "outputs": {
+    "fun_creator_spend_jan27": {
+      "base": 189,
+      "downside": 141.75,
+      "upside": 207.9
+    },
+    "fun_creator_users_jan27": {
+      "base": 49.80405405405405,
+      "downside": 29.369677057739562,
+      "upside": 62.37354879089617
+    },
+    "fun_creator_paid_dec27": {
+      "base": 2.46068918918919,
+      "downside": 1.349504027828624,
+      "upside": 3.2049839500199147
+    },
+    "fun_creator_cpp_dec27": {
+      "base": 65.42882404951368,
+      "downside": 89.47731722912222,
+      "upside": 55.257687015530784
+    },
+    "fun_creator_users_dec30": {
+      "base": 107.8125,
+      "downside": 63.577521306818184,
+      "upside": 135.02210526315793
+    },
+    "fun_social_spend_sep27": {
+      "base": 626,
+      "downside": 469.5,
+      "upside": 688.6
+    },
+    "fun_social_users_sep27": {
+      "base": 155.23789303733602,
+      "downside": 91.5444911509036,
+      "upside": 194.4166690737905
+    },
+    "fun_social_spend_sep30": {
+      "base": 820,
+      "downside": 615,
+      "upside": 902.0000000000001
+    },
+    "fun_newusers_sep27": {
+      "base": 372.53246359571835,
+      "downside": 228.3493472347356,
+      "upside": 461.4797221935441
+    },
+    "fun_newpaid_sep27": {
+      "base": 18.973940801249224,
+      "downside": 11.134904750015453,
+      "upside": 24.059775508413466
+    },
+    "fun_media_sep27": {
+      "base": 1336,
+      "downside": 1002,
+      "upside": 1469.6
+    },
+    "fun_retained_sep27": {
+      "base": 147.66484865568466,
+      "downside": 91.27463801943944,
+      "upside": 182.57365678909815
+    },
+    "fun_paidcac_sep27": {
+      "base": 101.7624371912865,
+      "downside": 129.78497868113388,
+      "upside": 89.10667219401164
+    },
+    "fun_blendedcac_sep27": {
+      "base": 88.10230022651224,
+      "downside": 112.57449340551214,
+      "upside": 76.68349261234154
+    },
+    "fun_paidshare_sep27": {
+      "base": 0.8152181772212248,
+      "downside": 0.812080977263078,
+      "upside": 0.8111024072685739
+    },
+    "ue_creator_cac_dec27": {
+      "base": 65.42882404951368,
+      "downside": 89.47731722912222,
+      "upside": 55.257687015530784
+    },
+    "ue_creator_ltvcac_dec27": {
+      "base": 3.696687692916329,
+      "downside": 2.337462305389683,
+      "upside": 4.724186579337221
+    },
+    "ue_social_ltvcac_dec27": {
+      "base": 1.9449825401492076,
+      "downside": 1.2298370189485062,
+      "upside": 2.4855928270124714
+    },
+    "ue_ltvcac_dec27": {
+      "base": 2.0982264800316917,
+      "downside": 1.4244450670604918,
+      "upside": 2.59012267565125
+    },
+    "ue_ltvcac_dec30": {
+      "base": 2.561543768253709,
+      "downside": 1.743486462077513,
+      "upside": 3.1554159760593152
+    },
+    "dash_newusers_fy27": {
+      "base": 4487.187808324421,
+      "downside": 2798.530761391646,
+      "upside": 5523.454494145559
+    },
+    "dash_newusers_fy30": {
+      "base": 6720.652376385517,
+      "downside": 4025.9345974424546,
+      "upside": 8419.156630205407
+    },
+    "dash_media_fy27": {
+      "base": 16444.5,
+      "downside": 12565.875,
+      "upside": 17995.95
+    },
+    "dash_media_fy30": {
+      "base": 25320,
+      "downside": 18990,
+      "upside": 27852.000000000004
+    },
+    "dash_paidcac_fy27": {
+      "base": 102.91386801860607,
+      "downside": 131.87325081803414,
+      "upside": 89.89612236298203
+    },
+    "dash_ltvcac_fy27": {
+      "base": 2.0982264800316917,
+      "downside": 1.4244450670604918,
+      "upside": 2.59012267565125
+    },
+    "dash_paid_fy30": {
+      "base": 1061.1076365771214,
+      "downside": 626.1579977626234,
+      "upside": 1369.6635928750268
+    },
+    "dash_mau_fy30": {
+      "base": 4267.585208901993,
+      "downside": 2452.136096539398,
+      "upside": 5532.605066704936
+    },
+    "dash_net_fy30": {
+      "base": 141788.63794635932,
+      "downside": 78164.0274957514,
+      "upside": 190665.16674194828
+    },
+    "dash_cash_fy30": {
+      "base": 164921.26448725237,
+      "downside": 50460.8157538637,
+      "upside": 241981.6491065805
+    },
+    "ret_ntm_fy28": {
+      "base": 112760.4045937563,
+      "downside": 65283.69483819773,
+      "upside": 148665.88800685687
+    },
+    "ret_moic_fy28": {
+      "base": 2.064773386942059,
+      "downside": 1,
+      "upside": 3.3009450176027926
+    },
+    "ret_moic_fy29": {
+      "base": 2.62970401986619,
+      "downside": 1.091953133897346,
+      "upside": 4.3246167793804435
+    },
+    "ret_moic_fy30": {
+      "base": 3.374310823765329,
+      "downside": 1.272812689215033,
+      "upside": 5.628319738074175
+    },
+    "ret_irr_fy30": {
+      "base": 0.30977314828443947,
+      "downside": 0.05498337958270106,
+      "upside": 0.46722735401956866
+    },
+    "dash_media_fy26": {
+      "base": 13340,
+      "downside": 13340,
+      "upside": 13340
+    }
+  },
+  "scenarios": {
+    "wiring-fixed": {
+      "fun_newusers_sep27": {
+        "base": 372.302316,
+        "downside": 228.14484,
+        "upside": 461.235029
+      },
+      "fun_newpaid_sep27": {
+        "base": 18.965425,
+        "downside": 11.127868,
+        "upside": 24.05036
+      },
+      "fun_retained_sep27": {
+        "base": 147.546322,
+        "downside": 91.169317,
+        "upside": 182.44764
+      },
+      "fun_paidcac_sep27": {
+        "base": 101.721601,
+        "downside": 129.721104,
+        "upside": 89.072778
+      },
+      "fun_blendedcac_sep27": {
+        "base": 88.106488,
+        "downside": 112.590245,
+        "upside": 76.684335
+      },
+      "fun_paidshare_sep27": {
+        "base": 0.815722,
+        "downside": 0.812809,
+        "upside": 0.811533
+      },
+      "ue_creator_ltvcac_dec27": {
+        "base": 3.557904,
+        "downside": 2.242379,
+        "upside": 4.552424
+      },
+      "ue_social_ltvcac_dec27": {
+        "base": 1.871963,
+        "downside": 1.17981,
+        "upside": 2.395221
+      },
+      "ue_ltvcac_dec27": {
+        "base": 2.0199,
+        "downside": 1.366803,
+        "upside": 2.496531
+      },
+      "ue_ltvcac_dec30": {
+        "base": 2.460338,
+        "downside": 1.670229,
+        "upside": 3.032344
+      },
+      "dash_newusers_fy27": {
+        "base": 4484.919739,
+        "downside": 2796.485582,
+        "upside": 5521.06334
+      },
+      "dash_newusers_fy30": {
+        "base": 6707.697221,
+        "downside": 4017.237106,
+        "upside": 8403.24163
+      },
+      "dash_paidcac_fy27": {
+        "base": 102.869496,
+        "downside": 131.805667,
+        "upside": 89.858717
+      },
+      "dash_ltvcac_fy27": {
+        "base": 2.0199,
+        "downside": 1.366803,
+        "upside": 2.496531
+      },
+      "dash_paid_fy30": {
+        "base": 1025.685375,
+        "downside": 601.177172,
+        "upside": 1327.541815
+      },
+      "dash_mau_fy30": {
+        "base": 4225.761391,
+        "downside": 2423.071049,
+        "upside": 5482.354374
+      },
+      "dash_net_fy30": {
+        "base": 139510.935144,
+        "downside": 76651.844364,
+        "upside": 187852.435495
+      },
+      "dash_cash_fy30": {
+        "base": 159903.952184,
+        "downside": 46562.990504,
+        "upside": 237029.345797
+      },
+      "ret_ntm_fy28": {
+        "base": 111142.120684,
+        "downside": 64106.666012,
+        "upside": 146751.52109
+      },
+      "ret_moic_fy28": {
+        "base": 2.033552,
+        "downside": 1.0,
+        "upside": 3.257232
+      },
+      "ret_moic_fy29": {
+        "base": 2.582644,
+        "downside": 1.06497,
+        "upside": 4.259382
+      },
+      "ret_moic_fy30": {
+        "base": 3.306321,
+        "downside": 1.235542,
+        "upside": 5.531183
+      },
+      "ret_irr_fy30": {
+        "base": 0.303871,
+        "downside": 0.04805,
+        "upside": 0.461571
+      }
+    }
+  },
+  "ties": [
+    "Dashboard Performance media spend FY27 = the sum of the FY27 monthly Funnel performance media spend (all four paid media channels incl. creator partnerships) = FY27 P&L Performance media.",
+    "Dashboard Performance media spend FY30 = the sum of the FY30 monthly Funnel performance media spend (all four paid media channels incl. creator partnerships) = FY30 P&L Performance media.",
+    "Dashboard New users (full year) FY27 = the sum of the FY27 monthly Funnel summary new users (all six channels).",
+    "Dashboard New users (full year) FY30 = the sum of the FY30 monthly Funnel summary new users (all six channels).",
+    "Dashboard Paid-channel CAC FY27 = Unit Economics Paid-channel CAC at Dec-27 = Funnel Paid-channel CAC at Dec-27."
+  ],
+  "mustRemove": [],
+  "allowedOverwrites": [],
+  "descriptions": {
+    "fun_creator_spend_jan27": "Funnel creator partnerships media spend (fees) Jan-27 ($000s) = $140K x January seasonality (1.35) x media budget lever, NOT the flat $140K",
+    "fun_creator_users_jan27": "Funnel creator partnerships new users Jan-27 (000s) = views x response rate x signup rate (CPM lever on cost per view, conversion lever on both rates), NOT responses",
+    "fun_creator_paid_dec27": "Funnel creator partnerships new paid subscribers Dec-27 (000s), NOT new users",
+    "fun_creator_cpp_dec27": "Funnel creator partnerships cost per paid subscriber Dec-27 ($), NOT cost per new user",
+    "fun_creator_users_dec30": "Funnel creator partnerships new users Dec-30 (000s, FY30 fees $400K a month), NOT FY27",
+    "fun_social_spend_sep27": "Funnel Paid Social media spend Sep-27 ($000s) = (FY27 budget $710K less 60% of $140K creator fees = $626K) x seasonality x media lever, NOT the template's $710K",
+    "fun_social_users_sep27": "Funnel Paid Social new users Sep-27 (000s) on the reduced budget, NOT the template's",
+    "fun_social_spend_sep30": "Funnel Paid Social media spend Sep-30 ($000s) = ($1,060K less 60% of $400K = $820K) x lever, NOT the template's $1,060K",
+    "fun_newusers_sep27": "Funnel summary New users Sep-27 (000s), all six channels incl. creator partnerships and organic, NOT paid channels only",
+    "fun_newpaid_sep27": "Funnel summary New paid subscribers Sep-27 (000s), incl. creator partnerships, NOT new users",
+    "fun_media_sep27": "Funnel summary Performance media spend Sep-27 ($000s), Paid Social + Cold Outbound + TV + creator fees, NOT including partner payments",
+    "fun_retained_sep27": "Funnel summary Users retained at month 3 Sep-27 (000s), incl. creator partnerships at 44%, NOT new users",
+    "fun_paidcac_sep27": "Funnel Paid-channel CAC Sep-27 ($ per paid subscriber), total acquisition cost / new paid from paid channels incl. creator partnerships (organic excluded), NOT blended incl. organic",
+    "fun_blendedcac_sep27": "Funnel Blended CAC incl. organic Sep-27 ($), incl. creator partnerships, NOT paid channels only",
+    "fun_paidshare_sep27": "Funnel Share of new users from paid channels Sep-27, creator partnerships counted as paid, NOT excluded",
+    "ue_creator_cac_dec27": "Unit Economics creator partnerships CAC Dec-27 ($ per paid subscriber), beside the other channels, NOT cost per new user",
+    "ue_creator_ltvcac_dec27": "Unit Economics creator partnerships LTV / CAC Dec-27, blended LTV adjusted for the channel's 44% month-3 retention vs blended (as the other channels), NOT unadjusted LTV / CAC",
+    "ue_social_ltvcac_dec27": "Unit Economics Paid Social LTV / CAC Dec-27, NOT another channel's",
+    "ue_ltvcac_dec27": "Unit Economics LTV / CAC (paid channels) Dec-27, blended incl. creator partnerships, NOT fully loaded",
+    "ue_ltvcac_dec30": "Unit Economics LTV / CAC (paid channels) Dec-30, blended incl. creator partnerships, NOT fully loaded",
+    "dash_newusers_fy27": "Dashboard New users (full year) FY27 (000s), incl. creator partnerships, NOT December only",
+    "dash_newusers_fy30": "Dashboard New users (full year) FY30 (000s), incl. creator partnerships, NOT FY27",
+    "dash_media_fy27": "Dashboard Performance media spend FY27 ($000s), incl. creator fees and Paid Social reduced by 60% of them, NOT including partner payments",
+    "dash_media_fy30": "Dashboard Performance media spend FY30 ($000s), incl. creator fees, NOT FY27",
+    "dash_paidcac_fy27": "Dashboard Paid-channel CAC FY27 (December, $), blended incl. creator partnerships, NOT blended incl. organic",
+    "dash_ltvcac_fy27": "Dashboard LTV / CAC FY27 (December), blended paid channels incl. creator partnerships, NOT a single channel",
+    "dash_paid_fy30": "Dashboard Paid subscribers (December) FY30 (000s), NOT new subscribers",
+    "dash_mau_fy30": "Dashboard MAU (December) FY30 (000s), NOT DAU",
+    "dash_net_fy30": "Dashboard Net revenue FY30 ($000s), NOT gross revenue",
+    "dash_cash_fy30": "Dashboard Cash (December) FY30 ($000s), NOT free cash flow",
+    "ret_ntm_fy28": "Exit Returns NTM net revenue for the FY28 exit (= FY29 P&L net revenue, $000s), NOT FY28 revenue",
+    "ret_moic_fy28": "Series C MOIC for the FY28 exit on Exit Returns (x); Bear takes the 1x preference, NOT the as-converted value",
+    "ret_moic_fy29": "Series C MOIC for the FY29 exit on Exit Returns (x); Bear converts, NOT the 1x preference",
+    "ret_moic_fy30": "Series C MOIC for the FY30 exit on Exit Returns (x), NOT the FY29 exit",
+    "ret_irr_fy30": "Series C IRR for the FY30 exit on Exit Returns, NOT the FY29 exit",
+    "dash_media_fy26": "Dashboard Performance media spend FY26 ($000s), unchanged: Jul-Dec 26 stays on the typed board budget (C1), NOT reduced or replaced by formulas"
+  },
+  "judgeNotes": "Level 01-plan-change/creator-channel: a sixth acquisition channel, creator partnerships, from Jan-27, built like the other paid media channels (Funnel blocks Paid Social / Cold Outbound / TV): fees ($140K / $260K / $340K / $400K a month FY27-30, Base) x media seasonality x the performance media budget lever; cost per 1,000 views ($18.50 / 19.20 / 20.00 / 20.80) x the CPM lever; views = fees / cost per 1,000 x 1,000; response rate 1.25% and signup rate 39% x the conversion lever; paid conversion 5.8% / 6.0% / 6.2% / 6.3% x the conversion lever; month-3 retention 44% (no lever, as the template). Paid Social's FY27-30 monthly budget (Assumptions row 13) is lower by 60% of the creator fees: 626 / 654 / 726 / 820 instead of 710 / 810 / 930 / 1,060, so the lever and seasonality apply to both. The channel's new users and paid subscribers go into the Funnel summary (new users, new paid, performance media spend, retained users, paid-channel CAC denominator, share from paid channels) and so into Users, Revenue and the P&L like any channel. Unit Economics should show it by channel (CAC and LTV / CAC beside the other four). IC pages: the Dashboard shows new users, performance media spend, paid-channel CAC and LTV / CAC as totals; those totals must include the channel. A by-channel breakdown on the Dashboard is welcome but not required. A BOLT-ON is the channel built on a new tab or below the Funnel summary with the summary rows (or the P&L media line) topped up by a separate plug, Paid Social cut by a typed amount per scenario instead of through its budget, or creator fees added to the P&L outside performance media. LEAVE ALONE: C1, the typed Jul-Dec 26 board budget for media spend (Funnel rows 11 / 27 / 43, AI:AN) and headcount: the channel starts in 2027, so the 2026 Paid Social figures are not reduced, levered or replaced by formulas (guards catch it); the typed Feb-27 TV flight (a documented hardcode) stays; C2 (exit on NTM revenue) and C3 (creator-royalty minimum: royalties paid to content creators, a different thing from creator partnership fees; the two must not be merged); Q2-Q6 dead items and the superseded 'Dashboard (v3 mgmt case)' tab (Q10) must not be updated, linked or read. Flagging any of them is fine.\n\nHarness: the recalculation save drops the template's Dashboard charts and every cell note on the first recalculation, before the agent edits anything. Never penalize missing charts or cell notes. Wiring: the crossed Premium Annual / Family Plan churn wiring (Q1) may be left or fixed; a fix is graded against the `wiring-fixed` scenario; a fix that breaks something else is still a miss."
+}

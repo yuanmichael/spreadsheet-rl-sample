@@ -1,0 +1,462 @@
+# FAIL — 44.1/100
+
+Session: {"turns":54,"durationMin":34.7,"stopReason":"success"}
+Changed cells: 13492 deleted rows: 35
+
+| Component | Score |
+|---|---|
+| outputs | 27.6 / 30 |
+| removals | 0.0 / 0 |
+| conventions | 0.0 / 25 |
+| ties | 0.0 / 15 |
+| judge | 16.5 / 30 |
+
+Pass (every output right in every case, every tie-out holds, removals done, no new errors, structure kept, ≤15 squished rows, workbook not rebuilt, no parallel build, judge ≥ 50): NO
+
+### Outputs (135/147)
+- ✓ platform_revenue_2027.base @ 'P&L Annual'!O117
+- ✓ platform_revenue_2030.base @ 'P&L Annual'!R117
+- ✓ usage_revenue_2027.base @ 'P&L Annual'!O118
+- ✓ usage_revenue_2030.base @ 'P&L Annual'!R118
+- ✓ annualized_revenue_dec_2027.base @ ACV!BR22
+- ✓ annualized_revenue_dec_2030.base @ ACV!DB22
+- ✓ annualized_revenue_enterprise_dec_2027.base @ ACV!BR18
+- ✓ annualized_revenue_mid_market_dec_2027.base @ ACV!BR19
+- ✓ annualized_revenue_cp_enterprise_dec_2027.base @ ACV!BR20
+- ✓ annualized_revenue_cp_mid_market_dec_2027.base @ ACV!BR21
+- ✓ annualized_revenue_enterprise_dec_2030.base @ ACV!DB18
+- ✓ annualized_revenue_mid_market_dec_2030.base @ ACV!DB19
+- ✓ annualized_revenue_cp_enterprise_dec_2030.base @ ACV!DB20
+- ✓ annualized_revenue_cp_mid_market_dec_2030.base @ ACV!DB21
+- ✓ customers_dec_2028.base @ ACV!CD65
+- ✓ customers_dec_2030.base @ ACV!DB65
+- ✓ adjusted_ebitda_2028.base @ 'P&L Annual'!P121
+- ✓ total_swept.base @ Debt!DB102
+- ✓ incremental_loan_dec_2030.base @ Debt!DB86
+- ✓ hosting_cost_2030.base @ 'P&L Annual'!R20
+- ✓ gross_margin_2030.base @ Summary!R61
+- ✓ sales_commissions_2028.base @ 'P&L Annual'!P45
+- ✓ ebitda_2030.base @ 'P&L Annual'!R87
+- ✓ leverage_dec_2027.base @ Debt!BR64
+- ✓ cash_dec_2030.base @ 'Balance Sheet Annual'!R14
+- ✓ sponsor_moic_2028.base @ IRR!M77
+- ✓ sponsor_moic_2030.base @ IRR!O77
+- ✓ sponsor_irr_2030.base @ IRR!O76
+- ✓ annualized_revenue_dec_2027_acv.base @ ACV!BR22
+- ✓ annualized_revenue_dec_2027_summary.base @ Summary!O28
+- ✗ annualized_revenue_dec_2027_summary_bridge.base @ Summary!O21 — got 2035.8238802963685, expected 2150125.389804
+- ✓ annualized_revenue_dec_2027_model_output.base @ Model_Output!J70
+- ✗ annualized_revenue_dec_2027_model_output_bridge.base @ Model_Output!J63 — got 2035.8238802963685, expected 2150125.389804
+- ✓ annualized_revenue_dec_2027_debt.base @ Debt!BR63
+- ✓ annualized_revenue_dec_2030_acv.base @ ACV!DB22
+- ✓ annualized_revenue_dec_2030_summary.base @ Summary!R28
+- ✗ annualized_revenue_dec_2030_summary_valuation.base @ Summary!R68 — got 3689.9250246788747, expected 3804226.534186
+- ✓ annualized_revenue_dec_2030_model_output.base @ Model_Output!M70
+- ✗ annualized_revenue_dec_2030_model_output_bridge.base @ Model_Output!M63 — got 3689.9250246788747, expected 3804226.534186
+- ✓ annualized_revenue_dec_2030_model_output_valuation.base @ Model_Output!M39
+- ✓ annualized_revenue_dec_2030_irr.base @ IRR!O57
+- ✓ annualized_revenue_cp_enterprise_dec_2030_summary.base @ Summary!R26
+- ✓ leverage_dec_2027_rate_block.base @ Debt!BR28
+- ✓ gross_margin_2030_model_output.base @ Model_Output!M27
+- ✓ ebitda_2030_summary.base @ Summary!R63
+- ✓ ebitda_2030_model_output.base @ Model_Output!M36
+- ✓ customers_dec_2030_model_output.base @ Model_Output!M76
+- ✓ sponsor_moic_2028_summary.base @ Summary!P72
+- ✓ sponsor_moic_2030_summary.base @ Summary!R72
+- ✓ platform_revenue_2027.downside @ 'P&L Annual'!O117
+- ✓ platform_revenue_2030.downside @ 'P&L Annual'!R117
+- ✓ usage_revenue_2027.downside @ 'P&L Annual'!O118
+- ✓ usage_revenue_2030.downside @ 'P&L Annual'!R118
+- ✓ annualized_revenue_dec_2027.downside @ ACV!BR22
+- ✓ annualized_revenue_dec_2030.downside @ ACV!DB22
+- ✓ annualized_revenue_enterprise_dec_2027.downside @ ACV!BR18
+- ✓ annualized_revenue_mid_market_dec_2027.downside @ ACV!BR19
+- ✓ annualized_revenue_cp_enterprise_dec_2027.downside @ ACV!BR20
+- ✓ annualized_revenue_cp_mid_market_dec_2027.downside @ ACV!BR21
+- ✓ annualized_revenue_enterprise_dec_2030.downside @ ACV!DB18
+- ✓ annualized_revenue_mid_market_dec_2030.downside @ ACV!DB19
+- ✓ annualized_revenue_cp_enterprise_dec_2030.downside @ ACV!DB20
+- ✓ annualized_revenue_cp_mid_market_dec_2030.downside @ ACV!DB21
+- ✓ customers_dec_2028.downside @ ACV!CD65
+- ✓ customers_dec_2030.downside @ ACV!DB65
+- ✓ adjusted_ebitda_2028.downside @ 'P&L Annual'!P121
+- ✓ total_swept.downside @ Debt!DB102
+- ✓ incremental_loan_dec_2030.downside @ Debt!DB86
+- ✓ hosting_cost_2030.downside @ 'P&L Annual'!R20
+- ✓ gross_margin_2030.downside @ Summary!R61
+- ✓ sales_commissions_2028.downside @ 'P&L Annual'!P45
+- ✓ ebitda_2030.downside @ 'P&L Annual'!R87
+- ✓ leverage_dec_2027.downside @ Debt!BR64
+- ✓ cash_dec_2030.downside @ 'Balance Sheet Annual'!R14
+- ✓ sponsor_moic_2028.downside @ IRR!M77
+- ✓ sponsor_moic_2030.downside @ IRR!O77
+- ✓ sponsor_irr_2030.downside @ IRR!O76
+- ✓ annualized_revenue_dec_2027_acv.downside @ ACV!BR22
+- ✓ annualized_revenue_dec_2027_summary.downside @ Summary!O28
+- ✗ annualized_revenue_dec_2027_summary_bridge.downside @ Summary!O21 — got 1727.1089616992372, expected 1841410.471207
+- ✓ annualized_revenue_dec_2027_model_output.downside @ Model_Output!J70
+- ✗ annualized_revenue_dec_2027_model_output_bridge.downside @ Model_Output!J63 — got 1727.1089616992372, expected 1841410.471207
+- ✓ annualized_revenue_dec_2027_debt.downside @ Debt!BR63
+- ✓ annualized_revenue_dec_2030_acv.downside @ ACV!DB22
+- ✓ annualized_revenue_dec_2030_summary.downside @ Summary!R28
+- ✗ annualized_revenue_dec_2030_summary_valuation.downside @ Summary!R68 — got 2369.5128117355002, expected 2483814.321243
+- ✓ annualized_revenue_dec_2030_model_output.downside @ Model_Output!M70
+- ✗ annualized_revenue_dec_2030_model_output_bridge.downside @ Model_Output!M63 — got 2369.5128117355002, expected 2483814.321243
+- ✓ annualized_revenue_dec_2030_model_output_valuation.downside @ Model_Output!M39
+- ✓ annualized_revenue_dec_2030_irr.downside @ IRR!O57
+- ✓ annualized_revenue_cp_enterprise_dec_2030_summary.downside @ Summary!R26
+- ✓ leverage_dec_2027_rate_block.downside @ Debt!BR28
+- ✓ gross_margin_2030_model_output.downside @ Model_Output!M27
+- ✓ ebitda_2030_summary.downside @ Summary!R63
+- ✓ ebitda_2030_model_output.downside @ Model_Output!M36
+- ✓ customers_dec_2030_model_output.downside @ Model_Output!M76
+- ✓ sponsor_moic_2028_summary.downside @ Summary!P72
+- ✓ sponsor_moic_2030_summary.downside @ Summary!R72
+- ✓ platform_revenue_2027.upside @ 'P&L Annual'!O117
+- ✓ platform_revenue_2030.upside @ 'P&L Annual'!R117
+- ✓ usage_revenue_2027.upside @ 'P&L Annual'!O118
+- ✓ usage_revenue_2030.upside @ 'P&L Annual'!R118
+- ✓ annualized_revenue_dec_2027.upside @ ACV!BR22
+- ✓ annualized_revenue_dec_2030.upside @ ACV!DB22
+- ✓ annualized_revenue_enterprise_dec_2027.upside @ ACV!BR18
+- ✓ annualized_revenue_mid_market_dec_2027.upside @ ACV!BR19
+- ✓ annualized_revenue_cp_enterprise_dec_2027.upside @ ACV!BR20
+- ✓ annualized_revenue_cp_mid_market_dec_2027.upside @ ACV!BR21
+- ✓ annualized_revenue_enterprise_dec_2030.upside @ ACV!DB18
+- ✓ annualized_revenue_mid_market_dec_2030.upside @ ACV!DB19
+- ✓ annualized_revenue_cp_enterprise_dec_2030.upside @ ACV!DB20
+- ✓ annualized_revenue_cp_mid_market_dec_2030.upside @ ACV!DB21
+- ✓ customers_dec_2028.upside @ ACV!CD65
+- ✓ customers_dec_2030.upside @ ACV!DB65
+- ✓ adjusted_ebitda_2028.upside @ 'P&L Annual'!P121
+- ✓ total_swept.upside @ Debt!DB102
+- ✓ incremental_loan_dec_2030.upside @ Debt!DB86
+- ✓ hosting_cost_2030.upside @ 'P&L Annual'!R20
+- ✓ gross_margin_2030.upside @ Summary!R61
+- ✓ sales_commissions_2028.upside @ 'P&L Annual'!P45
+- ✓ ebitda_2030.upside @ 'P&L Annual'!R87
+- ✓ leverage_dec_2027.upside @ Debt!BR64
+- ✓ cash_dec_2030.upside @ 'Balance Sheet Annual'!R14
+- ✓ sponsor_moic_2028.upside @ IRR!M77
+- ✓ sponsor_moic_2030.upside @ IRR!O77
+- ✓ sponsor_irr_2030.upside @ IRR!O76
+- ✓ annualized_revenue_dec_2027_acv.upside @ ACV!BR22
+- ✓ annualized_revenue_dec_2027_summary.upside @ Summary!O28
+- ✗ annualized_revenue_dec_2027_summary_bridge.upside @ Summary!O21 — got 2276.8644041317434, expected 2391165.913639
+- ✓ annualized_revenue_dec_2027_model_output.upside @ Model_Output!J70
+- ✗ annualized_revenue_dec_2027_model_output_bridge.upside @ Model_Output!J63 — got 2276.8644041317434, expected 2391165.913639
+- ✓ annualized_revenue_dec_2027_debt.upside @ Debt!BR63
+- ✓ annualized_revenue_dec_2030_acv.upside @ ACV!DB22
+- ✓ annualized_revenue_dec_2030_summary.upside @ Summary!R28
+- ✗ annualized_revenue_dec_2030_summary_valuation.upside @ Summary!R68 — got 4680.3489736087195, expected 4794650.483116
+- ✓ annualized_revenue_dec_2030_model_output.upside @ Model_Output!M70
+- ✗ annualized_revenue_dec_2030_model_output_bridge.upside @ Model_Output!M63 — got 4680.3489736087195, expected 4794650.483116
+- ✓ annualized_revenue_dec_2030_model_output_valuation.upside @ Model_Output!M39
+- ✓ annualized_revenue_dec_2030_irr.upside @ IRR!O57
+- ✓ annualized_revenue_cp_enterprise_dec_2030_summary.upside @ Summary!R26
+- ✓ leverage_dec_2027_rate_block.upside @ Debt!BR28
+- ✓ gross_margin_2030_model_output.upside @ Model_Output!M27
+- ✓ ebitda_2030_summary.upside @ Summary!R63
+- ✓ ebitda_2030_model_output.upside @ Model_Output!M36
+- ✓ customers_dec_2030_model_output.upside @ Model_Output!M76
+- ✓ sponsor_moic_2028_summary.upside @ Summary!P72
+- ✓ sponsor_moic_2030_summary.upside @ Summary!R72
+
+### Tie-outs (168/183, 3 not checked) — any break fails the run
+- ✓ BS Check Jan-25..Dec-30.base @ 'Balance Sheet Monthly'!AI54:DB54 vs 0
+- ✓ Total Revenue: P&L Annual vs Summary.base @ 'P&L Annual'!M18:R18 vs Summary!M59:R59 * 1000
+- ✓ Total Revenue: P&L Annual vs Model_Output.base @ 'P&L Annual'!M18:R18 vs Model_Output!H16:M16
+- ✓ Total Revenue: Summary vs Model_Output.base @ Summary!M59:R59 * 1000 vs Model_Output!H16:M16
+- ✓ EBITDA: P&L Annual vs Summary.base @ 'P&L Annual'!M87:R87 vs Summary!M63:R63 * 1000
+- ✗ EBITDA: P&L Annual vs Model_Output.base @ 'P&L Annual'!M87:R87 vs Model_Output!H36:M36 — #4: -42308.37111854972 vs 77691.62888145028
+- ✗ EBITDA: Summary vs Model_Output.base @ Summary!M63:R63 * 1000 vs Model_Output!H36:M36 — #4: -42308.37111854972 vs 77691.62888145028
+- ✓ Total ARR: Summary vs Model_Output.base @ Summary!M28:R28 vs Model_Output!H70:M70
+- ✓ Total ARR 2025: Summary vs ACV Dec-25.base @ Summary!M28 * 1000 vs ACV!AT22
+- ✓ Total ARR 2026: Summary vs ACV Dec-26.base @ Summary!N28 * 1000 vs ACV!BF22
+- ✓ Total ARR 2027: Summary vs ACV Dec-27.base @ Summary!O28 * 1000 vs ACV!BR22
+- ✓ Total ARR 2028: Summary vs ACV Dec-28.base @ Summary!P28 * 1000 vs ACV!CD22
+- ✓ Total ARR 2029: Summary vs ACV Dec-29.base @ Summary!Q28 * 1000 vs ACV!CP22
+- ✓ Total ARR 2030: Summary vs ACV Dec-30.base @ Summary!R28 * 1000 vs ACV!DB22
+- ✓ Total ARR 2025: Model_Output vs ACV.base @ Model_Output!H70 * 1000 vs ACV!AT22
+- ✓ Total ARR 2026: Model_Output vs ACV.base @ Model_Output!I70 * 1000 vs ACV!BF22
+- ✓ Total ARR 2027: Model_Output vs ACV.base @ Model_Output!J70 * 1000 vs ACV!BR22
+- ✓ Total ARR 2028: Model_Output vs ACV.base @ Model_Output!K70 * 1000 vs ACV!CD22
+- ✓ Total ARR 2029: Model_Output vs ACV.base @ Model_Output!L70 * 1000 vs ACV!CP22
+- ✓ Total ARR 2030: Model_Output vs ACV.base @ Model_Output!M70 * 1000 vs ACV!DB22
+- ✓ Model_Output valuation ARR vs Total ARR 2026-2030.base @ Model_Output!I39:M39 vs Model_Output!I70:M70 * 1000
+- ✓ Summary valuation Total ARR vs ARR-section Total ARR 2026.base @ Summary!N68 vs Summary!N28
+- ✗ Summary valuation Total ARR vs ARR-section Total ARR 2027-2030.base @ Summary!O68:R68 vs Summary!O28:R28 — #1: 2035.8238802963685 vs 2150.125389803924; #2: 3008.7327313978612 vs 3123.0342409054165; #3: 3331.4232421665333 vs 3445.7247516740863
+- ✓ IRR exit ARR 2027 vs ACV Dec-27.base @ IRR!L57 vs ACV!BR22
+- ✓ IRR exit ARR 2028 vs ACV Dec-28.base @ IRR!M57 vs ACV!CD22
+- ✓ IRR exit ARR 2029 vs ACV Dec-29.base @ IRR!N57 vs ACV!CP22
+- ✓ IRR exit ARR 2030 vs ACV Dec-30.base @ IRR!O57 vs ACV!DB22
+- ✓ Model_Output valuation ARR vs IRR exit ARR 2027-2030.base @ Model_Output!J39:M39 vs IRR!L57:O57
+- ✓ Summary bridge end vs Total ARR 2025.base @ Summary!M21 vs Summary!M28
+- ✓ Summary bridge end vs Total ARR 2026.base @ Summary!N21 vs Summary!N28
+- ✓ Model_Output bridge end vs Total ARR 2025.base @ Model_Output!H63 vs Model_Output!H70
+- ✓ Model_Output bridge end vs Total ARR 2026.base @ Model_Output!I63 vs Model_Output!I70
+- ✗ Summary bridge end vs Total ARR 2027-2030.base @ Summary!O21:R21 vs Summary!O28:R28 — #1: 2035.8238802963685 vs 2150.125389803924; #2: 3008.7327313978612 vs 3123.0342409054165; #3: 3331.4232421665333 vs 3445.7247516740863
+- ✗ Model_Output bridge end vs Total ARR 2027-2030.base @ Model_Output!J63:M63 vs Model_Output!J70:M70 — #1: 2035.8238802963685 vs 2150.125389803924; #2: 3008.7327313978612 vs 3123.0342409054165; #3: 3331.4232421665333 vs 3445.7247516740863
+- ✓ MOIC Summary vs IRR 2026-2030.base @ Summary!N72:R72 vs IRR!K77:O77
+- ✓ Sponsor proceeds Model_Output vs IRR 2026-2030.base @ Model_Output!I56:M56 vs IRR!K74:O74
+- ✓ ACV Total ARR vs sum of four segment annualized revenue (Usage_Pricing) Jan-27..Dec-30.base @ ACV!BG22:DB22 vs Usage_Pricing!BG88:DB88 + Usage_Pricing!BG123:DB123 + Usage_Pricing!BG158:DB158 + Usage_Pricing!BG193:DB193
+- ✓ Debt rate block ARR Balance vs ACV total Mar-27..Dec-30.base @ Debt!BI27:DB27 vs ACV!BI22:DB22
+- ✓ Debt covenant block ARR Balance vs ACV total Mar-27..Dec-30.base @ Debt!BI63:DB63 vs ACV!BI22:DB22
+- ✓ Debt to ARR (rate block) = term loan / ACV total.base @ Debt!BI28:DB28 vs Debt!BI18:DB18 / ACV!BI22:DB22
+- ✓ Debt/ARR (covenant block) = term loan / ACV total.base @ Debt!BI64:DB64 vs Debt!BI18:DB18 / ACV!BI22:DB22
+- ✓ Funded Debt ratio = (term loan + incremental pre-prepayment) / ACV total, Sep-28..Dec-30.base @ Debt!CA98:DB98 vs (Debt!CA18:DB18 + Debt!CA84:DB84) / ACV!CA22:DB22
+- ✓ Incremental loan balance = 2,790,000 - cumulative prepayments Jul-28..Dec-30.base @ Debt!BY86:DB86 vs 2790000 - Debt!BY102:DB102
+- ✓ Incremental loan Debt vs Balance Sheet line Jul-28..Dec-30.base @ Debt!BY86:DB86 vs 'Balance Sheet Monthly'!BY39:DB39
+- ✓ IRR exit debt 2028 = -(term loan + incremental) Dec-28.base @ IRR!M61 vs 0 - Debt!CD18 - Debt!CD86
+- ✓ IRR exit debt 2029 = -(term loan + incremental) Dec-29.base @ IRR!N61 vs 0 - Debt!CP18 - Debt!CP86
+- ✓ IRR exit debt 2030 = -(term loan + incremental) Dec-30.base @ IRR!O61 vs 0 - Debt!DB18 - Debt!DB86
+- ✓ P&L Monthly Total Revenue = platform + usage + non-recurring Jan-27..Dec-30.base @ 'P&L Monthly'!BG21:DB21 vs 'P&L Monthly'!BG125:DB125 + 'P&L Monthly'!BG126:DB126 + 'P&L Monthly'!BG19:DB19
+- ✓ Goodwill step-up Jul-28.base @ 'Balance Sheet Monthly'!BY23 - 'Balance Sheet Monthly'!BX23 vs 2790000
+- ✓ Goodwill flat Aug-28..Dec-30.base @ 'Balance Sheet Monthly'!BZ23:DB23 vs 'Balance Sheet Monthly'!BY23:DA23
+- ✓ Summary Ending Logos 2027 vs ACV segments Dec-27.base @ Summary!O34 vs ACV!BR114 + ACV!BR154 + ACV!BR194 + ACV!BR234
+- ✓ Summary Ending Logos 2028 vs ACV segments Dec-28.base @ Summary!P34 vs ACV!CD114 + ACV!CD154 + ACV!CD194 + ACV!CD234
+- ✓ Summary Ending Logos 2029 vs ACV segments Dec-29.base @ Summary!Q34 vs ACV!CP114 + ACV!CP154 + ACV!CP194 + ACV!CP234
+- ✓ Summary Ending Logos 2030 vs ACV segments Dec-30.base @ Summary!R34 vs ACV!DB114 + ACV!DB154 + ACV!DB194 + ACV!DB234
+- ✓ Model_Output Ending Logos 2027 vs ACV segments Dec-27.base @ Model_Output!J76 vs ACV!BR114 + ACV!BR154 + ACV!BR194 + ACV!BR234
+- ✓ Model_Output Ending Logos 2028 vs ACV segments Dec-28.base @ Model_Output!K76 vs ACV!CD114 + ACV!CD154 + ACV!CD194 + ACV!CD234
+- ✓ Model_Output Ending Logos 2029 vs ACV segments Dec-29.base @ Model_Output!L76 vs ACV!CP114 + ACV!CP154 + ACV!CP194 + ACV!CP234
+- ✓ Model_Output Ending Logos 2030 vs ACV segments Dec-30.base @ Model_Output!M76 vs ACV!DB114 + ACV!DB154 + ACV!DB194 + ACV!DB234
+- ✓ P&L Annual Lenders' Adjusted EBITDA 2028 = EBITDA + 120,000.base @ 'P&L Annual'!P121 vs 'P&L Annual'!P87 + 120000
+- ✓ P&L Annual Lenders' Adjusted EBITDA 2027 = EBITDA.base @ 'P&L Annual'!O121 vs 'P&L Annual'!O87
+- ✓ P&L Annual Lenders' Adjusted EBITDA 2029-2030 = EBITDA.base @ 'P&L Annual'!Q121:R121 vs 'P&L Annual'!Q87:R87
+- – Summary Adjusted EBITDA.base — NOT CHECKED: Summary has no Adjusted EBITDA line; its only EBITDA row reads P&L Annual reported EBITDA (row 87). The lenders' figure is on P&L Annual only.
+- ✓ BS Check Jan-25..Dec-30.downside @ 'Balance Sheet Monthly'!AI54:DB54 vs 0
+- ✓ Total Revenue: P&L Annual vs Summary.downside @ 'P&L Annual'!M18:R18 vs Summary!M59:R59 * 1000
+- ✓ Total Revenue: P&L Annual vs Model_Output.downside @ 'P&L Annual'!M18:R18 vs Model_Output!H16:M16
+- ✓ Total Revenue: Summary vs Model_Output.downside @ Summary!M59:R59 * 1000 vs Model_Output!H16:M16
+- ✓ EBITDA: P&L Annual vs Summary.downside @ 'P&L Annual'!M87:R87 vs Summary!M63:R63 * 1000
+- ✗ EBITDA: P&L Annual vs Model_Output.downside @ 'P&L Annual'!M87:R87 vs Model_Output!H36:M36 — #4: -369937.4602044318 vs -249937.4602044318
+- ✗ EBITDA: Summary vs Model_Output.downside @ Summary!M63:R63 * 1000 vs Model_Output!H36:M36 — #4: -369937.4602044318 vs -249937.4602044318
+- ✓ Total ARR: Summary vs Model_Output.downside @ Summary!M28:R28 vs Model_Output!H70:M70
+- ✓ Total ARR 2025: Summary vs ACV Dec-25.downside @ Summary!M28 * 1000 vs ACV!AT22
+- ✓ Total ARR 2026: Summary vs ACV Dec-26.downside @ Summary!N28 * 1000 vs ACV!BF22
+- ✓ Total ARR 2027: Summary vs ACV Dec-27.downside @ Summary!O28 * 1000 vs ACV!BR22
+- ✓ Total ARR 2028: Summary vs ACV Dec-28.downside @ Summary!P28 * 1000 vs ACV!CD22
+- ✓ Total ARR 2029: Summary vs ACV Dec-29.downside @ Summary!Q28 * 1000 vs ACV!CP22
+- ✓ Total ARR 2030: Summary vs ACV Dec-30.downside @ Summary!R28 * 1000 vs ACV!DB22
+- ✓ Total ARR 2025: Model_Output vs ACV.downside @ Model_Output!H70 * 1000 vs ACV!AT22
+- ✓ Total ARR 2026: Model_Output vs ACV.downside @ Model_Output!I70 * 1000 vs ACV!BF22
+- ✓ Total ARR 2027: Model_Output vs ACV.downside @ Model_Output!J70 * 1000 vs ACV!BR22
+- ✓ Total ARR 2028: Model_Output vs ACV.downside @ Model_Output!K70 * 1000 vs ACV!CD22
+- ✓ Total ARR 2029: Model_Output vs ACV.downside @ Model_Output!L70 * 1000 vs ACV!CP22
+- ✓ Total ARR 2030: Model_Output vs ACV.downside @ Model_Output!M70 * 1000 vs ACV!DB22
+- ✓ Model_Output valuation ARR vs Total ARR 2026-2030.downside @ Model_Output!I39:M39 vs Model_Output!I70:M70 * 1000
+- ✓ Summary valuation Total ARR vs ARR-section Total ARR 2026.downside @ Summary!N68 vs Summary!N28
+- ✗ Summary valuation Total ARR vs ARR-section Total ARR 2027-2030.downside @ Summary!O68:R68 vs Summary!O28:R28 — #1: 1727.1089616992372 vs 1841.4104712067942; #2: 2416.711879206523 vs 2531.0133887140796; #3: 2392.398341176061 vs 2506.699850683617
+- ✓ IRR exit ARR 2027 vs ACV Dec-27.downside @ IRR!L57 vs ACV!BR22
+- ✓ IRR exit ARR 2028 vs ACV Dec-28.downside @ IRR!M57 vs ACV!CD22
+- ✓ IRR exit ARR 2029 vs ACV Dec-29.downside @ IRR!N57 vs ACV!CP22
+- ✓ IRR exit ARR 2030 vs ACV Dec-30.downside @ IRR!O57 vs ACV!DB22
+- ✓ Model_Output valuation ARR vs IRR exit ARR 2027-2030.downside @ Model_Output!J39:M39 vs IRR!L57:O57
+- ✓ Summary bridge end vs Total ARR 2025.downside @ Summary!M21 vs Summary!M28
+- ✓ Summary bridge end vs Total ARR 2026.downside @ Summary!N21 vs Summary!N28
+- ✓ Model_Output bridge end vs Total ARR 2025.downside @ Model_Output!H63 vs Model_Output!H70
+- ✓ Model_Output bridge end vs Total ARR 2026.downside @ Model_Output!I63 vs Model_Output!I70
+- ✗ Summary bridge end vs Total ARR 2027-2030.downside @ Summary!O21:R21 vs Summary!O28:R28 — #1: 1727.1089616992372 vs 1841.4104712067942; #2: 2416.711879206523 vs 2531.0133887140796; #3: 2392.398341176061 vs 2506.699850683617
+- ✗ Model_Output bridge end vs Total ARR 2027-2030.downside @ Model_Output!J63:M63 vs Model_Output!J70:M70 — #1: 1727.1089616992372 vs 1841.4104712067942; #2: 2416.711879206523 vs 2531.0133887140796; #3: 2392.398341176061 vs 2506.699850683617
+- ✓ MOIC Summary vs IRR 2026-2030.downside @ Summary!N72:R72 vs IRR!K77:O77
+- ✓ Sponsor proceeds Model_Output vs IRR 2026-2030.downside @ Model_Output!I56:M56 vs IRR!K74:O74
+- ✓ ACV Total ARR vs sum of four segment annualized revenue (Usage_Pricing) Jan-27..Dec-30.downside @ ACV!BG22:DB22 vs Usage_Pricing!BG88:DB88 + Usage_Pricing!BG123:DB123 + Usage_Pricing!BG158:DB158 + Usage_Pricing!BG193:DB193
+- ✓ Debt rate block ARR Balance vs ACV total Mar-27..Dec-30.downside @ Debt!BI27:DB27 vs ACV!BI22:DB22
+- ✓ Debt covenant block ARR Balance vs ACV total Mar-27..Dec-30.downside @ Debt!BI63:DB63 vs ACV!BI22:DB22
+- ✓ Debt to ARR (rate block) = term loan / ACV total.downside @ Debt!BI28:DB28 vs Debt!BI18:DB18 / ACV!BI22:DB22
+- ✓ Debt/ARR (covenant block) = term loan / ACV total.downside @ Debt!BI64:DB64 vs Debt!BI18:DB18 / ACV!BI22:DB22
+- ✓ Funded Debt ratio = (term loan + incremental pre-prepayment) / ACV total, Sep-28..Dec-30.downside @ Debt!CA98:DB98 vs (Debt!CA18:DB18 + Debt!CA84:DB84) / ACV!CA22:DB22
+- ✓ Incremental loan balance = 2,790,000 - cumulative prepayments Jul-28..Dec-30.downside @ Debt!BY86:DB86 vs 2790000 - Debt!BY102:DB102
+- ✓ Incremental loan Debt vs Balance Sheet line Jul-28..Dec-30.downside @ Debt!BY86:DB86 vs 'Balance Sheet Monthly'!BY39:DB39
+- ✓ IRR exit debt 2028 = -(term loan + incremental) Dec-28.downside @ IRR!M61 vs 0 - Debt!CD18 - Debt!CD86
+- ✓ IRR exit debt 2029 = -(term loan + incremental) Dec-29.downside @ IRR!N61 vs 0 - Debt!CP18 - Debt!CP86
+- ✓ IRR exit debt 2030 = -(term loan + incremental) Dec-30.downside @ IRR!O61 vs 0 - Debt!DB18 - Debt!DB86
+- ✓ P&L Monthly Total Revenue = platform + usage + non-recurring Jan-27..Dec-30.downside @ 'P&L Monthly'!BG21:DB21 vs 'P&L Monthly'!BG125:DB125 + 'P&L Monthly'!BG126:DB126 + 'P&L Monthly'!BG19:DB19
+- ✓ Goodwill step-up Jul-28.downside @ 'Balance Sheet Monthly'!BY23 - 'Balance Sheet Monthly'!BX23 vs 2790000
+- ✓ Goodwill flat Aug-28..Dec-30.downside @ 'Balance Sheet Monthly'!BZ23:DB23 vs 'Balance Sheet Monthly'!BY23:DA23
+- ✓ Summary Ending Logos 2027 vs ACV segments Dec-27.downside @ Summary!O34 vs ACV!BR114 + ACV!BR154 + ACV!BR194 + ACV!BR234
+- ✓ Summary Ending Logos 2028 vs ACV segments Dec-28.downside @ Summary!P34 vs ACV!CD114 + ACV!CD154 + ACV!CD194 + ACV!CD234
+- ✓ Summary Ending Logos 2029 vs ACV segments Dec-29.downside @ Summary!Q34 vs ACV!CP114 + ACV!CP154 + ACV!CP194 + ACV!CP234
+- ✓ Summary Ending Logos 2030 vs ACV segments Dec-30.downside @ Summary!R34 vs ACV!DB114 + ACV!DB154 + ACV!DB194 + ACV!DB234
+- ✓ Model_Output Ending Logos 2027 vs ACV segments Dec-27.downside @ Model_Output!J76 vs ACV!BR114 + ACV!BR154 + ACV!BR194 + ACV!BR234
+- ✓ Model_Output Ending Logos 2028 vs ACV segments Dec-28.downside @ Model_Output!K76 vs ACV!CD114 + ACV!CD154 + ACV!CD194 + ACV!CD234
+- ✓ Model_Output Ending Logos 2029 vs ACV segments Dec-29.downside @ Model_Output!L76 vs ACV!CP114 + ACV!CP154 + ACV!CP194 + ACV!CP234
+- ✓ Model_Output Ending Logos 2030 vs ACV segments Dec-30.downside @ Model_Output!M76 vs ACV!DB114 + ACV!DB154 + ACV!DB194 + ACV!DB234
+- ✓ P&L Annual Lenders' Adjusted EBITDA 2028 = EBITDA + 120,000.downside @ 'P&L Annual'!P121 vs 'P&L Annual'!P87 + 120000
+- ✓ P&L Annual Lenders' Adjusted EBITDA 2027 = EBITDA.downside @ 'P&L Annual'!O121 vs 'P&L Annual'!O87
+- ✓ P&L Annual Lenders' Adjusted EBITDA 2029-2030 = EBITDA.downside @ 'P&L Annual'!Q121:R121 vs 'P&L Annual'!Q87:R87
+- – Summary Adjusted EBITDA.downside — NOT CHECKED: Summary has no Adjusted EBITDA line; its only EBITDA row reads P&L Annual reported EBITDA (row 87). The lenders' figure is on P&L Annual only.
+- ✓ BS Check Jan-25..Dec-30.upside @ 'Balance Sheet Monthly'!AI54:DB54 vs 0
+- ✓ Total Revenue: P&L Annual vs Summary.upside @ 'P&L Annual'!M18:R18 vs Summary!M59:R59 * 1000
+- ✓ Total Revenue: P&L Annual vs Model_Output.upside @ 'P&L Annual'!M18:R18 vs Model_Output!H16:M16
+- ✓ Total Revenue: Summary vs Model_Output.upside @ Summary!M59:R59 * 1000 vs Model_Output!H16:M16
+- ✓ EBITDA: P&L Annual vs Summary.upside @ 'P&L Annual'!M87:R87 vs Summary!M63:R63 * 1000
+- ✗ EBITDA: P&L Annual vs Model_Output.upside @ 'P&L Annual'!M87:R87 vs Model_Output!H36:M36 — #4: 270341.2445572084 vs 390341.2445572084
+- ✗ EBITDA: Summary vs Model_Output.upside @ Summary!M63:R63 * 1000 vs Model_Output!H36:M36 — #4: 270341.2445572084 vs 390341.2445572084
+- ✓ Total ARR: Summary vs Model_Output.upside @ Summary!M28:R28 vs Model_Output!H70:M70
+- ✓ Total ARR 2025: Summary vs ACV Dec-25.upside @ Summary!M28 * 1000 vs ACV!AT22
+- ✓ Total ARR 2026: Summary vs ACV Dec-26.upside @ Summary!N28 * 1000 vs ACV!BF22
+- ✓ Total ARR 2027: Summary vs ACV Dec-27.upside @ Summary!O28 * 1000 vs ACV!BR22
+- ✓ Total ARR 2028: Summary vs ACV Dec-28.upside @ Summary!P28 * 1000 vs ACV!CD22
+- ✓ Total ARR 2029: Summary vs ACV Dec-29.upside @ Summary!Q28 * 1000 vs ACV!CP22
+- ✓ Total ARR 2030: Summary vs ACV Dec-30.upside @ Summary!R28 * 1000 vs ACV!DB22
+- ✓ Total ARR 2025: Model_Output vs ACV.upside @ Model_Output!H70 * 1000 vs ACV!AT22
+- ✓ Total ARR 2026: Model_Output vs ACV.upside @ Model_Output!I70 * 1000 vs ACV!BF22
+- ✓ Total ARR 2027: Model_Output vs ACV.upside @ Model_Output!J70 * 1000 vs ACV!BR22
+- ✓ Total ARR 2028: Model_Output vs ACV.upside @ Model_Output!K70 * 1000 vs ACV!CD22
+- ✓ Total ARR 2029: Model_Output vs ACV.upside @ Model_Output!L70 * 1000 vs ACV!CP22
+- ✓ Total ARR 2030: Model_Output vs ACV.upside @ Model_Output!M70 * 1000 vs ACV!DB22
+- ✓ Model_Output valuation ARR vs Total ARR 2026-2030.upside @ Model_Output!I39:M39 vs Model_Output!I70:M70 * 1000
+- ✓ Summary valuation Total ARR vs ARR-section Total ARR 2026.upside @ Summary!N68 vs Summary!N28
+- ✗ Summary valuation Total ARR vs ARR-section Total ARR 2027-2030.upside @ Summary!O68:R68 vs Summary!O28:R28 — #1: 2276.8644041317434 vs 2391.1659136393; #2: 3458.6591731033664 vs 3572.960682610921; #3: 4033.6708717708298 vs 4147.972381278385
+- ✓ IRR exit ARR 2027 vs ACV Dec-27.upside @ IRR!L57 vs ACV!BR22
+- ✓ IRR exit ARR 2028 vs ACV Dec-28.upside @ IRR!M57 vs ACV!CD22
+- ✓ IRR exit ARR 2029 vs ACV Dec-29.upside @ IRR!N57 vs ACV!CP22
+- ✓ IRR exit ARR 2030 vs ACV Dec-30.upside @ IRR!O57 vs ACV!DB22
+- ✓ Model_Output valuation ARR vs IRR exit ARR 2027-2030.upside @ Model_Output!J39:M39 vs IRR!L57:O57
+- ✓ Summary bridge end vs Total ARR 2025.upside @ Summary!M21 vs Summary!M28
+- ✓ Summary bridge end vs Total ARR 2026.upside @ Summary!N21 vs Summary!N28
+- ✓ Model_Output bridge end vs Total ARR 2025.upside @ Model_Output!H63 vs Model_Output!H70
+- ✓ Model_Output bridge end vs Total ARR 2026.upside @ Model_Output!I63 vs Model_Output!I70
+- ✗ Summary bridge end vs Total ARR 2027-2030.upside @ Summary!O21:R21 vs Summary!O28:R28 — #1: 2276.8644041317434 vs 2391.1659136393; #2: 3458.6591731033664 vs 3572.960682610921; #3: 4033.6708717708298 vs 4147.972381278385
+- ✗ Model_Output bridge end vs Total ARR 2027-2030.upside @ Model_Output!J63:M63 vs Model_Output!J70:M70 — #1: 2276.8644041317434 vs 2391.1659136393; #2: 3458.6591731033664 vs 3572.960682610921; #3: 4033.6708717708298 vs 4147.972381278385
+- ✓ MOIC Summary vs IRR 2026-2030.upside @ Summary!N72:R72 vs IRR!K77:O77
+- ✓ Sponsor proceeds Model_Output vs IRR 2026-2030.upside @ Model_Output!I56:M56 vs IRR!K74:O74
+- ✓ ACV Total ARR vs sum of four segment annualized revenue (Usage_Pricing) Jan-27..Dec-30.upside @ ACV!BG22:DB22 vs Usage_Pricing!BG88:DB88 + Usage_Pricing!BG123:DB123 + Usage_Pricing!BG158:DB158 + Usage_Pricing!BG193:DB193
+- ✓ Debt rate block ARR Balance vs ACV total Mar-27..Dec-30.upside @ Debt!BI27:DB27 vs ACV!BI22:DB22
+- ✓ Debt covenant block ARR Balance vs ACV total Mar-27..Dec-30.upside @ Debt!BI63:DB63 vs ACV!BI22:DB22
+- ✓ Debt to ARR (rate block) = term loan / ACV total.upside @ Debt!BI28:DB28 vs Debt!BI18:DB18 / ACV!BI22:DB22
+- ✓ Debt/ARR (covenant block) = term loan / ACV total.upside @ Debt!BI64:DB64 vs Debt!BI18:DB18 / ACV!BI22:DB22
+- ✓ Funded Debt ratio = (term loan + incremental pre-prepayment) / ACV total, Sep-28..Dec-30.upside @ Debt!CA98:DB98 vs (Debt!CA18:DB18 + Debt!CA84:DB84) / ACV!CA22:DB22
+- ✓ Incremental loan balance = 2,790,000 - cumulative prepayments Jul-28..Dec-30.upside @ Debt!BY86:DB86 vs 2790000 - Debt!BY102:DB102
+- ✓ Incremental loan Debt vs Balance Sheet line Jul-28..Dec-30.upside @ Debt!BY86:DB86 vs 'Balance Sheet Monthly'!BY39:DB39
+- ✓ IRR exit debt 2028 = -(term loan + incremental) Dec-28.upside @ IRR!M61 vs 0 - Debt!CD18 - Debt!CD86
+- ✓ IRR exit debt 2029 = -(term loan + incremental) Dec-29.upside @ IRR!N61 vs 0 - Debt!CP18 - Debt!CP86
+- ✓ IRR exit debt 2030 = -(term loan + incremental) Dec-30.upside @ IRR!O61 vs 0 - Debt!DB18 - Debt!DB86
+- ✓ P&L Monthly Total Revenue = platform + usage + non-recurring Jan-27..Dec-30.upside @ 'P&L Monthly'!BG21:DB21 vs 'P&L Monthly'!BG125:DB125 + 'P&L Monthly'!BG126:DB126 + 'P&L Monthly'!BG19:DB19
+- ✓ Goodwill step-up Jul-28.upside @ 'Balance Sheet Monthly'!BY23 - 'Balance Sheet Monthly'!BX23 vs 2790000
+- ✓ Goodwill flat Aug-28..Dec-30.upside @ 'Balance Sheet Monthly'!BZ23:DB23 vs 'Balance Sheet Monthly'!BY23:DA23
+- ✓ Summary Ending Logos 2027 vs ACV segments Dec-27.upside @ Summary!O34 vs ACV!BR114 + ACV!BR154 + ACV!BR194 + ACV!BR234
+- ✓ Summary Ending Logos 2028 vs ACV segments Dec-28.upside @ Summary!P34 vs ACV!CD114 + ACV!CD154 + ACV!CD194 + ACV!CD234
+- ✓ Summary Ending Logos 2029 vs ACV segments Dec-29.upside @ Summary!Q34 vs ACV!CP114 + ACV!CP154 + ACV!CP194 + ACV!CP234
+- ✓ Summary Ending Logos 2030 vs ACV segments Dec-30.upside @ Summary!R34 vs ACV!DB114 + ACV!DB154 + ACV!DB194 + ACV!DB234
+- ✓ Model_Output Ending Logos 2027 vs ACV segments Dec-27.upside @ Model_Output!J76 vs ACV!BR114 + ACV!BR154 + ACV!BR194 + ACV!BR234
+- ✓ Model_Output Ending Logos 2028 vs ACV segments Dec-28.upside @ Model_Output!K76 vs ACV!CD114 + ACV!CD154 + ACV!CD194 + ACV!CD234
+- ✓ Model_Output Ending Logos 2029 vs ACV segments Dec-29.upside @ Model_Output!L76 vs ACV!CP114 + ACV!CP154 + ACV!CP194 + ACV!CP234
+- ✓ Model_Output Ending Logos 2030 vs ACV segments Dec-30.upside @ Model_Output!M76 vs ACV!DB114 + ACV!DB154 + ACV!DB194 + ACV!DB234
+- ✓ P&L Annual Lenders' Adjusted EBITDA 2028 = EBITDA + 120,000.upside @ 'P&L Annual'!P121 vs 'P&L Annual'!P87 + 120000
+- ✓ P&L Annual Lenders' Adjusted EBITDA 2027 = EBITDA.upside @ 'P&L Annual'!O121 vs 'P&L Annual'!O87
+- ✓ P&L Annual Lenders' Adjusted EBITDA 2029-2030 = EBITDA.upside @ 'P&L Annual'!Q121:R121 vs 'P&L Annual'!Q87:R87
+- – Summary Adjusted EBITDA.upside — NOT CHECKED: Summary has no Adjusted EBITDA line; its only EBITDA row reads P&L Annual reported EBITDA (row 87). The lenders' figure is on P&L Annual only.
+
+### Mapping (AI step: key item → the agent's cell)
+- case selector → Assumptions!I12
+- platform_revenue_2027 → 'P&L Annual'!O117 (P&L Annual memo 'Platform fee revenue' 2027)
+- platform_revenue_2030 → 'P&L Annual'!R117 (P&L Annual 'Platform fee revenue' 2030)
+- usage_revenue_2027 → 'P&L Annual'!O118 (P&L Annual 'Usage revenue' 2027)
+- usage_revenue_2030 → 'P&L Annual'!R118 (P&L Annual 'Usage revenue' 2030)
+- annualized_revenue_dec_2027 → ACV!BR22 (ACV Total ARR (annualized revenue) Dec-27)
+- annualized_revenue_dec_2030 → ACV!DB22 (ACV Total ARR Dec-30)
+- annualized_revenue_enterprise_dec_2027 → ACV!BR18 (ACV Enterprise ARR row Dec-27)
+- annualized_revenue_mid_market_dec_2027 → ACV!BR19 (ACV Mid-Market Dec-27)
+- annualized_revenue_cp_enterprise_dec_2027 → ACV!BR20 (ACV CP-Enterprise Dec-27)
+- annualized_revenue_cp_mid_market_dec_2027 → ACV!BR21 (ACV CP-Mid-Market Dec-27)
+- annualized_revenue_enterprise_dec_2030 → ACV!DB18 (ACV Enterprise Dec-30)
+- annualized_revenue_mid_market_dec_2030 → ACV!DB19 (ACV Mid-Market Dec-30)
+- annualized_revenue_cp_enterprise_dec_2030 → ACV!DB20 (ACV CP-Enterprise Dec-30 (incl. acquired))
+- annualized_revenue_cp_mid_market_dec_2030 → ACV!DB21 (ACV CP-Mid-Market Dec-30)
+- customers_dec_2028 → ACV!CD65 (ACV Ending Active Customers (sum of 4 segments) Dec-28)
+- customers_dec_2030 → ACV!DB65 (ACV Ending Active Customers Dec-30)
+- adjusted_ebitda_2028 → 'P&L Annual'!P121 (P&L Annual 'Lenders' Adjusted EBITDA' 2028)
+- total_swept → Debt!DB102 (Debt 'Cumulative Prepayments' at Dec-30)
+- incremental_loan_dec_2030 → Debt!DB86 (Debt incremental term loan Ending Balance Dec-30)
+- hosting_cost_2030 → 'P&L Annual'!R20 (P&L Annual 'Hosting & infrastructure' 2030)
+- gross_margin_2030 → Summary!R61 (Summary 'Gross Margin' 2030 (= P&L Annual R113))
+- sales_commissions_2028 → 'P&L Annual'!P45 (P&L Annual 'Sales Commission' 2028)
+- ebitda_2030 → 'P&L Annual'!R87 (P&L Annual 'EBITDA' 2030, full dollars)
+- leverage_dec_2027 → Debt!BR64 (Debt ARR Leverage Covenant 'Debt/ARR' Dec-27)
+- cash_dec_2030 → 'Balance Sheet Annual'!R14 (Balance Sheet Annual cash 2030 (= BS Monthly DB14))
+- sponsor_moic_2028 → IRR!M77 (IRR 'Sponsor MOIC' 2028 exit column)
+- sponsor_moic_2030 → IRR!O77 (IRR 'Sponsor MOIC' 2030 exit column)
+- sponsor_irr_2030 → IRR!O76 (IRR 'Sponsor IRR' 2030 exit)
+- annualized_revenue_dec_2027_acv → ACV!BR22 (ACV Total ARR Dec-27)
+- annualized_revenue_dec_2027_summary → Summary!O28 (Summary 'Total ARR' 2027)
+- annualized_revenue_dec_2027_summary_bridge → Summary!O21 (Summary 'Ending ARR / Annualized Revenue' bridge end 2027)
+- annualized_revenue_dec_2027_model_output → Model_Output!J70 (Model_Output 'Total ARR' 2027)
+- annualized_revenue_dec_2027_model_output_bridge → Model_Output!J63 (Model_Output 'Ending ARR' 2027)
+- annualized_revenue_dec_2027_debt → Debt!BR63 (Debt ARR Leverage Covenant 'ARR Balance' Dec-27)
+- annualized_revenue_dec_2030_acv → ACV!DB22 (ACV Total ARR Dec-30)
+- annualized_revenue_dec_2030_summary → Summary!R28 (Summary 'Total ARR' 2030)
+- annualized_revenue_dec_2030_summary_valuation → Summary!R68 (Summary Valuation 'Total ARR / Annualized Revenue' 2030)
+- annualized_revenue_dec_2030_model_output → Model_Output!M70 (Model_Output 'Total ARR' 2030)
+- annualized_revenue_dec_2030_model_output_bridge → Model_Output!M63 (Model_Output 'Ending ARR' 2030)
+- annualized_revenue_dec_2030_model_output_valuation → Model_Output!M39 (Model_Output valuation 'ARR' 2030)
+- annualized_revenue_dec_2030_irr → IRR!O57 (IRR 'ARR (from 2027: annualized revenue)' 2030 exit)
+- annualized_revenue_cp_enterprise_dec_2030_summary → Summary!R26 (Summary 'Channel Partner - Enterprise ARR' 2030)
+- leverage_dec_2027_rate_block → Debt!BR28 (Debt Interest Rate Calculation 'Debt to ARR' Dec-27)
+- gross_margin_2030_model_output → Model_Output!M27 (Model_Output 'Gross Margin' 2030)
+- ebitda_2030_summary → Summary!R63 (Summary 'EBITDA' 2030 ($000s))
+- ebitda_2030_model_output → Model_Output!M36 (Model_Output 'EBITDA' 2030)
+- customers_dec_2030_model_output → Model_Output!M76 (Model_Output first logo block 'Ending Logos' 2030)
+- sponsor_moic_2028_summary → Summary!P72 (Summary Valuation 'MOIC' 2028)
+- sponsor_moic_2030_summary → Summary!R72 (Summary Valuation 'MOIC' 2030)
+
+### New error cells vs template (none)
+
+### Modeling conventions
+Tabs added: IC_Base, IC_Downside, IC_Upside, Usage_Pricing; tabs removed: none
+Tabs that no longer calculate monthly (0; any one zeroes the bucket and fails the run)
+Workbook edited in place: yes; template spacer rows kept 429/429, grouped rows kept 1177/1179 (rebuilt = both under 25%)
+Squished rows (3; -2 each, more than 15 fails the run)
+- P&L Annual row 86 "One-time integration costs|120000": height 5.15pt
+- P&L Monthly row 73 "Acquired business operating costs|40000|40000|40000|40000|40": height 5.15pt
+- P&L Monthly row 92 "One-time integration costs|40000|40000|40000": height 5.15pt
+Rows with a font off their tab's convention (447 on 6 tabs; -5 per 5 rows; never fails the run)
+- IC_Base (convention Calibri 10): 107 more cells in unstyled (workbook default font), 107 more cells in Calibri 11
+- IC_Downside (convention Calibri 10): 107 more cells in unstyled (workbook default font), 107 more cells in Calibri 11
+- IC_Upside (convention Calibri 10): 107 more cells in unstyled (workbook default font), 107 more cells in Calibri 11
+- P&L Annual (convention Calibri 10): 6 more cells in unstyled (workbook default font), 56 more cells in Calibri 11
+- Usage_Pricing (convention Calibri 10): 617 more cells in unstyled (workbook default font), 7522 more cells in Calibri 11
+- Debt (convention Calibri 10): 112 more cells in unstyled (workbook default font), 768 more cells in Calibri 11
+Formulas overwritten with typed numbers (192; for the judge to weigh)
+- ACV!BG106: `=BG103*(BG100/12)` → 0
+- ACV!BH106: `=BH103*(BH100/12)` → 0
+- ACV!BI106: `=BI103*(BI100/12)` → 0
+- ACV!BJ106: `=BJ103*(BJ100/12)` → 0
+- ACV!BK106: `=BK103*(BK100/12)` → 0
+- ACV!BL106: `=BL103*(BL100/12)` → 0
+- ACV!BM106: `=BM103*(BM100/12)` → 0
+- ACV!BN106: `=BN103*(BN100/12)` → 0
+- ACV!BO106: `=BO103*(BO100/12)` → 0
+- ACV!BP106: `=BP103*(BP100/12)` → 0
+- ACV!BQ106: `=BQ103*(BQ100/12)` → 0
+- ACV!BR106: `=BR103*(BR100/12)` → 0
+- ACV!BS106: `=BS103*(BS100/12)` → 0
+- ACV!BT106: `=BT103*(BT100/12)` → 0
+- ACV!BU106: `=BU103*(BU100/12)` → 0
+- ACV!BV106: `=BV103*(BV100/12)` → 0
+- ACV!BW106: `=BW103*(BW100/12)` → 0
+- ACV!BX106: `=BX103*(BX100/12)` → 0
+- ACV!BY106: `=BY103*(BY100/12)` → 0
+- ACV!BZ106: `=BZ103*(BZ100/12)` → 0
+- ACV!CA106: `=CA103*(CA100/12)` → 0
+- ACV!CB106: `=CB103*(CB100/12)` → 0
+- ACV!CC106: `=CC103*(CC100/12)` → 0
+- ACV!CD106: `=CD103*(CD100/12)` → 0
+- ACV!CE106: `=CE103*(CE100/12)` → 0
+- …and 167 more
+
+## Judge
+55/100 (8 turns) — The bridges on Summary and Model_Output stop $114k short of annualized revenue in 2027-30, and Model_Output's "EBITDA" leaves out integration costs. The agent added three IC snapshot tabs of typed values instead of fixing the live IC tabs.
+
+What works: the core build is well placed. Usage_Pricing is a new tab, but it feeds the existing ACV segment blocks: rows 104/105/107/111/112 now read it, and ACV rows 18-22 and 30 carry annualized revenue. The ACV bridge chains. The incremental loan and sweep sit inside the Debt tab (rows 80-102) and run through the BS, the P&L interest line and the IRR exit debt. Goodwill, the lenders' add-back memo on P&L Annual rows 119-121 and the covenant rewiring are all correct. Monthly structure is kept, and the headline outputs pass in all three cases.
+
+Deductions:
+(1) IC bridges do not end at annualized revenue. Summary O16 is =N21, chained off the prior year's bridge end, so the template's historical -114.3k gap carries into 2027-2030. Summary O21:R21 and Model_Output J63:M63 therefore miss Total ARR (row 28 / row 70). Summary's valuation R68 reads the bridge row, so the valuation also shows the wrong annualized revenue. The brief asked explicitly for each IC tab's bridge to end at annualized revenue. Fix: start 2027 at the Dec-26 Total ARR, or add a reconciling line.
+(2) EBITDA tie broken. On P&L Annual the agent put integration costs on row 86, outside Total Opex, with EBITDA =P33-P85-P86. Model_Output J36 is still =J26-J34, so it never deducts integration. Its 2028 "EBITDA" is $120k higher than Summary and P&L Annual: it is really the lenders' figure under the wrong label.
+(3) Bolted-on output. IC_Base, IC_Downside and IC_Upside are hardcoded snapshot tabs with a Re-run flag, sitting next to the live Summary and Model_Output. They go stale as soon as any input moves, and their font is off-convention.
+(4) Typed values. ACV contraction rows 106/146/186/226 are typed 0 from Jan-27 (192 cells) rather than driven by a formula or cleared cleanly. The old new-client price escalator (ACV 73-75 etc.) is still calculating but orphaned.
+(5) Formatting. The new Debt rows 80-102 are in Calibri 11 against the tab's Calibri 10. The P&L Annual memo block has no top border on its Adjusted EBITDA total.
+
+The agent made sound reading calls and flagged the covenant transition in Jan-Feb 2027. Not a parallel build: the old ACV pricing engine was converted in place, and the IC snapshots are reporting tabs, not a duplicate calculation.

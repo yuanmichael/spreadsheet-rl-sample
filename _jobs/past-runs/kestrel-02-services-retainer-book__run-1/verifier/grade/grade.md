@@ -1,0 +1,513 @@
+# FAIL — 90.9/100
+
+Session: {"turns":43,"durationMin":17.2,"stopReason":"success"}
+Changed cells: 22419 deleted rows: 567
+
+| Component | Score |
+|---|---|
+| outputs | 25.7 / 30 |
+| removals | 0.0 / 0 |
+| conventions | 25.0 / 25 |
+| ties | 15.0 / 15 |
+| judge | 25.2 / 30 |
+
+Pass (every output right in every case, every tie-out holds, removals done, no new errors, structure kept, ≤15 squished rows, workbook not rebuilt, no parallel build, judge ≥ 50): NO
+
+### Outputs (180/210)
+Graded against the accepted reading the run matches best: marketing-pct-of-revenue
+- ✓ dash_rev_ret_fy26.base @ '2. Dashboard'!J13
+- ✓ dash_rev_ret_fy27.base @ '2. Dashboard'!K13
+- ✓ dash_rev_ret_fy31.base @ '2. Dashboard'!O13
+- ✓ dash_rev_proj_fy27.base @ '2. Dashboard'!K14
+- ✓ dash_rev_proj_fy31.base @ '2. Dashboard'!O14
+- ✓ dash_rev_fy24.base @ '2. Dashboard'!H15
+- ✓ dash_rev_fy26.base @ '2. Dashboard'!J15
+- ✓ dash_rev_fy27.base @ '2. Dashboard'!K15
+- ✓ dash_rev_fy31.base @ '2. Dashboard'!O15
+- ✓ dash_ret_cust_fy27.base @ '2. Dashboard'!K20
+- ✓ dash_ret_cust_fy31.base @ '2. Dashboard'!O20
+- ✓ dash_proj_cli_fy31.base @ '2. Dashboard'!O24
+- ✓ dash_util_fy29.base @ '2. Dashboard'!M26
+- ✓ dash_gp_fy26.base @ '2. Dashboard'!J33
+- ✓ dash_gp_fy31.base @ '2. Dashboard'!O33
+- ✓ dash_gm_fy27.base @ '2. Dashboard'!K34
+- ✓ dash_gm_fy31.base @ '2. Dashboard'!O34
+- ✗ dash_ebitda_fy27.base @ '2. Dashboard'!K35 — got 2223.744608571162, expected 2157.1958399745886
+- ✓ dash_adj_ebitda_fy26.base @ '2. Dashboard'!J37
+- ✓ dash_adj_ebitda_fy31.base @ '2. Dashboard'!O37
+- ✗ dash_cash_dec31.base @ '2. Dashboard'!O45 — got 3000.1056663306467, expected 2953.354920215232
+- ✗ dash_term_loan_dec28.base @ '2. Dashboard'!L46 — got 3071.295701453623, expected 3103.7357322714033
+- ✓ dash_earnout_fy28.base @ '2. Dashboard'!L51
+- ✓ dash_exit_ev_fy31.base @ '2. Dashboard'!O54
+- ✓ dash_proceeds_fy31.base @ '2. Dashboard'!O55
+- ✓ dash_moic_fy31.base @ '2. Dashboard'!O56
+- ✓ dash_irr_fy31.base @ '2. Dashboard'!O57
+- ✓ dash_cs_hc_fy31.base @ '2. Dashboard'!O62
+- ✓ dash_total_hc_fy31.base @ '2. Dashboard'!O65
+- ✓ cover_adj_ebitda_fy26.base @ '1. Cover'!C10
+- ✓ cover_ev.base @ '1. Cover'!C12
+- ✓ cover_term_loan_close.base @ '1. Cover'!C14
+- ✓ cover_sponsor_equity.base @ '1. Cover'!C15
+- ✓ cover_moic_fy31.base @ '1. Cover'!C16
+- ✓ cover_irr_fy31.base @ '1. Cover'!C17
+- ✓ rev_fee_fy31.base @ '13. Revenue'!CY52
+- ✓ rev_price_fy31.base @ '13. Revenue'!CY37
+- ✓ rev_ret_rev_dec31.base @ '13. Revenue'!CY54
+- ✓ is_rev_fy31.base @ '7. IS Annual'!O15
+- ✓ is_cogs_fy26.base @ '7. IS Annual'!J20
+- ✓ is_cogs_fy31.base @ '7. IS Annual'!O20
+- ✓ is_mkt_fy31.base @ '7. IS Annual'!O30
+- ✓ is_comm_fy26.base @ '7. IS Annual'!J29
+- ✓ is_rd_fy27.base @ '7. IS Annual'!K40
+- ✓ is_cr_amort_fy27.base @ '7. IS Annual'!K68
+- ✓ bridge_adj_ebitda_fy26.base @ '6. EBITDA Bridge'!J24
+- ✗ bs_ar_dec28.base @ '8. BS Annual'!L14 — got 821.3507484758495, expected 794.7112472127576
+- ✓ bs_cr_dec31.base @ '8. BS Annual'!O20
+- ✓ bs_goodwill_dec28.base @ '8. BS Annual'!L21
+- ✓ bs_goodwill_dec31.base @ '8. BS Annual'!O21
+- ✓ bsm_open_tca.base @ '11. BS Monthly'!G16
+- ✓ bsm_open_tcl.base @ '11. BS Monthly'!G29
+- ✓ bsm_open_equity.base @ '11. BS Monthly'!G40
+- ✓ bsm_deferred_nov27.base @ '11. BS Monthly'!BB28
+- ✓ bsm_deferred_oct29.base @ '11. BS Monthly'!BY28
+- ✗ bsm_cash_jan27.base @ '11. BS Monthly'!AR13 — got 1691000.4778868987, expected 1674340.3406231944
+- ✗ su_cash_close.base @ '4. S&U'!H17 — got 190113.59880397093, expected 203656.16565680515
+- ✗ su_nwc_close.base @ '4. S&U'!H18 — got 369904.93790499587, expected 356468.1701043865
+- ✓ nwc_peg.base @ '4. S&U'!H19
+- ✓ su_equity_price.base @ '4. S&U'!H21
+- ✓ su_cr_close.base @ '4. S&U'!H50
+- ✓ su_goodwill_close.base @ '4. S&U'!J64
+- ✗ debt_lev_mar27.base @ '17. Debt'!AT65 — got 2.889932106557822, expected 2.9835200423702295
+- ✗ debt_lev_dec27.base @ '17. Debt'!BC65 — got 1.8092708924891143, expected 1.870728962543905
+- ✗ debt_lev_dec28.base @ '17. Debt'!BO65 — got 1.2162650469454954, expected 1.2297904806308337
+- ✓ debt_levmax_dec27.base @ '17. Debt'!BC66
+- ✓ debt_levmax_dec28.base @ '17. Debt'!BO66
+- ✓ debt_earnout_hurdle.base @ '17. Debt'!BO53
+- ✓ hc_cs_dec31.base @ '14. Headcount'!CY46
+- ✓ hc_total_dec31.base @ '14. Headcount'!CY49
+- ✓ dash_rev_ret_fy26.downside @ '2. Dashboard'!J13
+- ✓ dash_rev_ret_fy27.downside @ '2. Dashboard'!K13
+- ✓ dash_rev_ret_fy31.downside @ '2. Dashboard'!O13
+- ✓ dash_rev_proj_fy27.downside @ '2. Dashboard'!K14
+- ✓ dash_rev_proj_fy31.downside @ '2. Dashboard'!O14
+- ✓ dash_rev_fy24.downside @ '2. Dashboard'!H15
+- ✓ dash_rev_fy26.downside @ '2. Dashboard'!J15
+- ✓ dash_rev_fy27.downside @ '2. Dashboard'!K15
+- ✓ dash_rev_fy31.downside @ '2. Dashboard'!O15
+- ✓ dash_ret_cust_fy27.downside @ '2. Dashboard'!K20
+- ✓ dash_ret_cust_fy31.downside @ '2. Dashboard'!O20
+- ✓ dash_proj_cli_fy31.downside @ '2. Dashboard'!O24
+- ✓ dash_util_fy29.downside @ '2. Dashboard'!M26
+- ✓ dash_gp_fy26.downside @ '2. Dashboard'!J33
+- ✓ dash_gp_fy31.downside @ '2. Dashboard'!O33
+- ✓ dash_gm_fy27.downside @ '2. Dashboard'!K34
+- ✓ dash_gm_fy31.downside @ '2. Dashboard'!O34
+- ✗ dash_ebitda_fy27.downside @ '2. Dashboard'!K35 — got 2087.493407912654, expected 2021.0070105811546
+- ✓ dash_adj_ebitda_fy26.downside @ '2. Dashboard'!J37
+- ✓ dash_adj_ebitda_fy31.downside @ '2. Dashboard'!O37
+- ✗ dash_cash_dec31.downside @ '2. Dashboard'!O45 — got 1850.295814161623, expected 1794.0612382060551
+- ✗ dash_term_loan_dec28.downside @ '2. Dashboard'!L46 — got 3160.054729515317, expected 3200.253519045582
+- ✓ dash_earnout_fy28.downside @ '2. Dashboard'!L51
+- ✓ dash_exit_ev_fy31.downside @ '2. Dashboard'!O54
+- ✓ dash_proceeds_fy31.downside @ '2. Dashboard'!O55
+- ✓ dash_moic_fy31.downside @ '2. Dashboard'!O56
+- ✓ dash_irr_fy31.downside @ '2. Dashboard'!O57
+- ✓ dash_cs_hc_fy31.downside @ '2. Dashboard'!O62
+- ✓ dash_total_hc_fy31.downside @ '2. Dashboard'!O65
+- ✓ cover_adj_ebitda_fy26.downside @ '1. Cover'!C10
+- ✓ cover_ev.downside @ '1. Cover'!C12
+- ✓ cover_term_loan_close.downside @ '1. Cover'!C14
+- ✓ cover_sponsor_equity.downside @ '1. Cover'!C15
+- ✓ cover_moic_fy31.downside @ '1. Cover'!C16
+- ✓ cover_irr_fy31.downside @ '1. Cover'!C17
+- ✓ rev_fee_fy31.downside @ '13. Revenue'!CY52
+- ✓ rev_price_fy31.downside @ '13. Revenue'!CY37
+- ✓ rev_ret_rev_dec31.downside @ '13. Revenue'!CY54
+- ✓ is_rev_fy31.downside @ '7. IS Annual'!O15
+- ✓ is_cogs_fy26.downside @ '7. IS Annual'!J20
+- ✓ is_cogs_fy31.downside @ '7. IS Annual'!O20
+- ✓ is_mkt_fy31.downside @ '7. IS Annual'!O30
+- ✓ is_comm_fy26.downside @ '7. IS Annual'!J29
+- ✓ is_rd_fy27.downside @ '7. IS Annual'!K40
+- ✓ is_cr_amort_fy27.downside @ '7. IS Annual'!K68
+- ✓ bridge_adj_ebitda_fy26.downside @ '6. EBITDA Bridge'!J24
+- ✗ bs_ar_dec28.downside @ '8. BS Annual'!L14 — got 872.9016567105488, expected 855.1095565256207
+- ✓ bs_cr_dec31.downside @ '8. BS Annual'!O20
+- ✓ bs_goodwill_dec28.downside @ '8. BS Annual'!L21
+- ✓ bs_goodwill_dec31.downside @ '8. BS Annual'!O21
+- ✓ bsm_open_tca.downside @ '11. BS Monthly'!G16
+- ✓ bsm_open_tcl.downside @ '11. BS Monthly'!G29
+- ✓ bsm_open_equity.downside @ '11. BS Monthly'!G40
+- ✓ bsm_deferred_nov27.downside @ '11. BS Monthly'!BB28
+- ✓ bsm_deferred_oct29.downside @ '11. BS Monthly'!BY28
+- ✗ bsm_cash_jan27.downside @ '11. BS Monthly'!AR13 — got 1567814.8367683268, expected 1555233.0631597415
+- ✗ su_cash_close.downside @ '4. S&U'!H17 — got 190113.5988039704, expected 203656.16565680515
+- ✗ su_nwc_close.downside @ '4. S&U'!H18 — got 369904.93790499575, expected 356468.1701043865
+- ✓ nwc_peg.downside @ '4. S&U'!H19
+- ✓ su_equity_price.downside @ '4. S&U'!H21
+- ✓ su_cr_close.downside @ '4. S&U'!H50
+- ✓ su_goodwill_close.downside @ '4. S&U'!J64
+- ✗ debt_lev_mar27.downside @ '17. Debt'!AT65 — got 3.0092419160790707, expected 3.1265369837649777
+- ✗ debt_lev_dec27.downside @ '17. Debt'!BC65 — got 1.9972394837182024, expected 2.071409603178906
+- ✗ debt_lev_dec28.downside @ '17. Debt'!BO65 — got 1.4835756710012622, expected 1.5036880444872607
+- ✓ debt_levmax_dec27.downside @ '17. Debt'!BC66
+- ✓ debt_levmax_dec28.downside @ '17. Debt'!BO66
+- ✓ debt_earnout_hurdle.downside @ '17. Debt'!BO53
+- ✓ hc_cs_dec31.downside @ '14. Headcount'!CY46
+- ✓ hc_total_dec31.downside @ '14. Headcount'!CY49
+- ✓ dash_rev_ret_fy26.upside @ '2. Dashboard'!J13
+- ✓ dash_rev_ret_fy27.upside @ '2. Dashboard'!K13
+- ✓ dash_rev_ret_fy31.upside @ '2. Dashboard'!O13
+- ✓ dash_rev_proj_fy27.upside @ '2. Dashboard'!K14
+- ✓ dash_rev_proj_fy31.upside @ '2. Dashboard'!O14
+- ✓ dash_rev_fy24.upside @ '2. Dashboard'!H15
+- ✓ dash_rev_fy26.upside @ '2. Dashboard'!J15
+- ✓ dash_rev_fy27.upside @ '2. Dashboard'!K15
+- ✓ dash_rev_fy31.upside @ '2. Dashboard'!O15
+- ✓ dash_ret_cust_fy27.upside @ '2. Dashboard'!K20
+- ✓ dash_ret_cust_fy31.upside @ '2. Dashboard'!O20
+- ✓ dash_proj_cli_fy31.upside @ '2. Dashboard'!O24
+- ✓ dash_util_fy29.upside @ '2. Dashboard'!M26
+- ✓ dash_gp_fy26.upside @ '2. Dashboard'!J33
+- ✓ dash_gp_fy31.upside @ '2. Dashboard'!O33
+- ✓ dash_gm_fy27.upside @ '2. Dashboard'!K34
+- ✓ dash_gm_fy31.upside @ '2. Dashboard'!O34
+- ✗ dash_ebitda_fy27.upside @ '2. Dashboard'!K35 — got 2454.492685017937, expected 2387.8747369837033
+- ✓ dash_adj_ebitda_fy26.upside @ '2. Dashboard'!J37
+- ✓ dash_adj_ebitda_fy31.upside @ '2. Dashboard'!O37
+- ✗ dash_cash_dec31.upside @ '2. Dashboard'!O45 — got 6275.262188562787, expected 6240.981265084681
+- ✗ dash_term_loan_dec28.upside @ '2. Dashboard'!L46 — got 2670.911235141799, expected 2694.4100122357645
+- ✓ dash_earnout_fy28.upside @ '2. Dashboard'!L51
+- ✓ dash_exit_ev_fy31.upside @ '2. Dashboard'!O54
+- ✓ dash_proceeds_fy31.upside @ '2. Dashboard'!O55
+- ✓ dash_moic_fy31.upside @ '2. Dashboard'!O56
+- ✓ dash_irr_fy31.upside @ '2. Dashboard'!O57
+- ✓ dash_cs_hc_fy31.upside @ '2. Dashboard'!O62
+- ✓ dash_total_hc_fy31.upside @ '2. Dashboard'!O65
+- ✓ cover_adj_ebitda_fy26.upside @ '1. Cover'!C10
+- ✓ cover_ev.upside @ '1. Cover'!C12
+- ✓ cover_term_loan_close.upside @ '1. Cover'!C14
+- ✓ cover_sponsor_equity.upside @ '1. Cover'!C15
+- ✓ cover_moic_fy31.upside @ '1. Cover'!C16
+- ✓ cover_irr_fy31.upside @ '1. Cover'!C17
+- ✓ rev_fee_fy31.upside @ '13. Revenue'!CY52
+- ✓ rev_price_fy31.upside @ '13. Revenue'!CY37
+- ✓ rev_ret_rev_dec31.upside @ '13. Revenue'!CY54
+- ✓ is_rev_fy31.upside @ '7. IS Annual'!O15
+- ✓ is_cogs_fy26.upside @ '7. IS Annual'!J20
+- ✓ is_cogs_fy31.upside @ '7. IS Annual'!O20
+- ✓ is_mkt_fy31.upside @ '7. IS Annual'!O30
+- ✓ is_comm_fy26.upside @ '7. IS Annual'!J29
+- ✓ is_rd_fy27.upside @ '7. IS Annual'!K40
+- ✓ is_cr_amort_fy27.upside @ '7. IS Annual'!K68
+- ✓ bridge_adj_ebitda_fy26.upside @ '6. EBITDA Bridge'!J24
+- ✗ bs_ar_dec28.upside @ '8. BS Annual'!L14 — got 844.7047738229126, expected 809.5995994677755
+- ✓ bs_cr_dec31.upside @ '8. BS Annual'!O20
+- ✓ bs_goodwill_dec28.upside @ '8. BS Annual'!L21
+- ✓ bs_goodwill_dec31.upside @ '8. BS Annual'!O21
+- ✓ bsm_open_tca.upside @ '11. BS Monthly'!G16
+- ✓ bsm_open_tcl.upside @ '11. BS Monthly'!G29
+- ✓ bsm_open_equity.upside @ '11. BS Monthly'!G40
+- ✓ bsm_deferred_nov27.upside @ '11. BS Monthly'!BB28
+- ✓ bsm_deferred_oct29.upside @ '11. BS Monthly'!BY28
+- ✗ bsm_cash_jan27.upside @ '11. BS Monthly'!AR13 — got 1734210.1431897134, expected 1713782.4265957056
+- ✗ su_cash_close.upside @ '4. S&U'!H17 — got 190113.5988039704, expected 203656.16565680515
+- ✗ su_nwc_close.upside @ '4. S&U'!H18 — got 369904.93790499575, expected 356468.1701043865
+- ✓ nwc_peg.upside @ '4. S&U'!H19
+- ✓ su_equity_price.upside @ '4. S&U'!H21
+- ✓ su_cr_close.upside @ '4. S&U'!H50
+- ✓ su_goodwill_close.upside @ '4. S&U'!J64
+- ✗ debt_lev_mar27.upside @ '17. Debt'!AT65 — got 2.845700040367371, expected 2.9204415517081403
+- ✗ debt_lev_dec27.upside @ '17. Debt'!BC65 — got 1.6068665732823573, expected 1.6547547613164453
+- ✗ debt_lev_dec28.upside @ '17. Debt'!BO65 — got 0.8742874311337726, expected 0.8825767604018347
+- ✓ debt_levmax_dec27.upside @ '17. Debt'!BC66
+- ✓ debt_levmax_dec28.upside @ '17. Debt'!BO66
+- ✓ debt_earnout_hurdle.upside @ '17. Debt'!BO53
+- ✓ hc_cs_dec31.upside @ '14. Headcount'!CY46
+- ✓ hc_total_dec31.upside @ '14. Headcount'!CY49
+
+### Tie-outs (81/81, 9 not checked) — any break fails the run
+- ✓ BS Monthly balance check all months incl. opening.base @ '11. BS Monthly'!G43:CY43 vs 0
+- ✓ Checks tab BS balance sum.base @ '18. Checks'!H11 vs 0
+- ✓ S&U total sources = total uses.base @ '4. S&U'!H37 vs '4. S&U'!H29
+- ✓ Retainer revenue Dashboard vs IS Annual.base @ '2. Dashboard'!H13:O13 vs '7. IS Annual'!H14:O14
+- ✓ Project revenue Dashboard vs IS Annual.base @ '2. Dashboard'!H14:O14 vs '7. IS Annual'!H13:O13
+- ✓ Total revenue Dashboard vs IS Annual.base @ '2. Dashboard'!H15:O15 vs '7. IS Annual'!H15:O15
+- ✓ Adjusted EBITDA Dashboard vs Bridge.base @ '2. Dashboard'!H37:O37 vs '6. EBITDA Bridge'!H24:O24 / 1000
+- – Segment ARR sum.base — NOT CHECKED: Subscription segments removed; the services model has no segment ARR rows (only one retainer stream)
+- ✓ Retainer run-rate FY24 Dashboard vs Revenue Dec-24.base @ '2. Dashboard'!H23 * 1000 vs '13. Revenue'!S17
+- ✓ Retainer run-rate FY25 vs Dec-25.base @ '2. Dashboard'!I23 * 1000 vs '13. Revenue'!AE17
+- ✓ Retainer run-rate FY26 vs Dec-26.base @ '2. Dashboard'!J23 * 1000 vs '13. Revenue'!AQ17
+- ✓ Retainer run-rate FY27 vs Dec-27.base @ '2. Dashboard'!K23 * 1000 vs '13. Revenue'!BC17
+- ✓ Retainer run-rate FY28 vs Dec-28.base @ '2. Dashboard'!L23 * 1000 vs '13. Revenue'!BO17
+- ✓ Retainer run-rate FY29 vs Dec-29.base @ '2. Dashboard'!M23 * 1000 vs '13. Revenue'!CA17
+- ✓ Retainer run-rate FY30 vs Dec-30.base @ '2. Dashboard'!N23 * 1000 vs '13. Revenue'!CM17
+- ✓ Retainer run-rate FY31 vs Dec-31.base @ '2. Dashboard'!O23 * 1000 vs '13. Revenue'!CY17
+- ✓ Cash Dashboard vs BS Annual.base @ '2. Dashboard'!H45:O45 vs '8. BS Annual'!H13:O13
+- ✓ Term loan (FY24-26 existing loan) Dashboard vs BS Annual.base @ '2. Dashboard'!H46:O46 vs '8. BS Annual'!H33:O33 + '8. BS Annual'!H31:O31
+- ✓ Revolver Dashboard vs BS Annual.base @ '2. Dashboard'!H47:O47 vs '8. BS Annual'!H32:O32
+- ✓ Seller note Dashboard vs BS Annual.base @ '2. Dashboard'!H48:O48 vs '8. BS Annual'!H34:O34
+- ✓ FCF = CFO + CapEx + capitalized software (excl. earnout).base @ '2. Dashboard'!H44:O44 vs '9. CF Annual'!H24:O24 + '9. CF Annual'!H27:O27 + '9. CF Annual'!H28:O28
+- ✓ Cover MOIC vs Returns.base @ '1. Cover'!C16 vs '3. Returns'!L28
+- ✓ Cover IRR vs Returns.base @ '1. Cover'!C17 vs '3. Returns'!L29
+- ✓ Dashboard MOIC vs Returns.base @ '2. Dashboard'!K56:O56 vs '3. Returns'!H28:L28
+- ✓ Dashboard IRR vs Returns.base @ '2. Dashboard'!K57:O57 vs '3. Returns'!H29:L29
+- ✓ Impairment revenue basis vs Dashboard total revenue x1000.base @ '19. Impairment'!K13:O13 vs '2. Dashboard'!K15:O15 * 1000
+- – Debt covenant ARR.base — NOT CHECKED: The recurring-revenue (ARR) covenant was removed; 17. Debt now tests only LTM EBITDA leverage and FCCR
+- ✓ Customer relationships acquired vs pro forma BS.base @ '4. S&U'!H50 vs '4. S&U'!J63
+- ✓ Goodwill FY28 = FY27 + earnout paid.base @ '8. BS Annual'!L21 vs '8. BS Annual'!K21 - '9. CF Annual'!L29
+- – ARR bridge.base — NOT CHECKED: Subscription ARR bridge removed from the Dashboard in the services adaptation; no equivalent bridge exists
+- ✓ BS Monthly balance check all months incl. opening.downside @ '11. BS Monthly'!G43:CY43 vs 0
+- ✓ Checks tab BS balance sum.downside @ '18. Checks'!H11 vs 0
+- ✓ S&U total sources = total uses.downside @ '4. S&U'!H37 vs '4. S&U'!H29
+- ✓ Retainer revenue Dashboard vs IS Annual.downside @ '2. Dashboard'!H13:O13 vs '7. IS Annual'!H14:O14
+- ✓ Project revenue Dashboard vs IS Annual.downside @ '2. Dashboard'!H14:O14 vs '7. IS Annual'!H13:O13
+- ✓ Total revenue Dashboard vs IS Annual.downside @ '2. Dashboard'!H15:O15 vs '7. IS Annual'!H15:O15
+- ✓ Adjusted EBITDA Dashboard vs Bridge.downside @ '2. Dashboard'!H37:O37 vs '6. EBITDA Bridge'!H24:O24 / 1000
+- – Segment ARR sum.downside — NOT CHECKED: Subscription segments removed; the services model has no segment ARR rows (only one retainer stream)
+- ✓ Retainer run-rate FY24 Dashboard vs Revenue Dec-24.downside @ '2. Dashboard'!H23 * 1000 vs '13. Revenue'!S17
+- ✓ Retainer run-rate FY25 vs Dec-25.downside @ '2. Dashboard'!I23 * 1000 vs '13. Revenue'!AE17
+- ✓ Retainer run-rate FY26 vs Dec-26.downside @ '2. Dashboard'!J23 * 1000 vs '13. Revenue'!AQ17
+- ✓ Retainer run-rate FY27 vs Dec-27.downside @ '2. Dashboard'!K23 * 1000 vs '13. Revenue'!BC17
+- ✓ Retainer run-rate FY28 vs Dec-28.downside @ '2. Dashboard'!L23 * 1000 vs '13. Revenue'!BO17
+- ✓ Retainer run-rate FY29 vs Dec-29.downside @ '2. Dashboard'!M23 * 1000 vs '13. Revenue'!CA17
+- ✓ Retainer run-rate FY30 vs Dec-30.downside @ '2. Dashboard'!N23 * 1000 vs '13. Revenue'!CM17
+- ✓ Retainer run-rate FY31 vs Dec-31.downside @ '2. Dashboard'!O23 * 1000 vs '13. Revenue'!CY17
+- ✓ Cash Dashboard vs BS Annual.downside @ '2. Dashboard'!H45:O45 vs '8. BS Annual'!H13:O13
+- ✓ Term loan (FY24-26 existing loan) Dashboard vs BS Annual.downside @ '2. Dashboard'!H46:O46 vs '8. BS Annual'!H33:O33 + '8. BS Annual'!H31:O31
+- ✓ Revolver Dashboard vs BS Annual.downside @ '2. Dashboard'!H47:O47 vs '8. BS Annual'!H32:O32
+- ✓ Seller note Dashboard vs BS Annual.downside @ '2. Dashboard'!H48:O48 vs '8. BS Annual'!H34:O34
+- ✓ FCF = CFO + CapEx + capitalized software (excl. earnout).downside @ '2. Dashboard'!H44:O44 vs '9. CF Annual'!H24:O24 + '9. CF Annual'!H27:O27 + '9. CF Annual'!H28:O28
+- ✓ Cover MOIC vs Returns.downside @ '1. Cover'!C16 vs '3. Returns'!L28
+- ✓ Cover IRR vs Returns.downside @ '1. Cover'!C17 vs '3. Returns'!L29
+- ✓ Dashboard MOIC vs Returns.downside @ '2. Dashboard'!K56:O56 vs '3. Returns'!H28:L28
+- ✓ Dashboard IRR vs Returns.downside @ '2. Dashboard'!K57:O57 vs '3. Returns'!H29:L29
+- ✓ Impairment revenue basis vs Dashboard total revenue x1000.downside @ '19. Impairment'!K13:O13 vs '2. Dashboard'!K15:O15 * 1000
+- – Debt covenant ARR.downside — NOT CHECKED: The recurring-revenue (ARR) covenant was removed; 17. Debt now tests only LTM EBITDA leverage and FCCR
+- ✓ Customer relationships acquired vs pro forma BS.downside @ '4. S&U'!H50 vs '4. S&U'!J63
+- ✓ Goodwill FY28 = FY27 + earnout paid.downside @ '8. BS Annual'!L21 vs '8. BS Annual'!K21 - '9. CF Annual'!L29
+- – ARR bridge.downside — NOT CHECKED: Subscription ARR bridge removed from the Dashboard in the services adaptation; no equivalent bridge exists
+- ✓ BS Monthly balance check all months incl. opening.upside @ '11. BS Monthly'!G43:CY43 vs 0
+- ✓ Checks tab BS balance sum.upside @ '18. Checks'!H11 vs 0
+- ✓ S&U total sources = total uses.upside @ '4. S&U'!H37 vs '4. S&U'!H29
+- ✓ Retainer revenue Dashboard vs IS Annual.upside @ '2. Dashboard'!H13:O13 vs '7. IS Annual'!H14:O14
+- ✓ Project revenue Dashboard vs IS Annual.upside @ '2. Dashboard'!H14:O14 vs '7. IS Annual'!H13:O13
+- ✓ Total revenue Dashboard vs IS Annual.upside @ '2. Dashboard'!H15:O15 vs '7. IS Annual'!H15:O15
+- ✓ Adjusted EBITDA Dashboard vs Bridge.upside @ '2. Dashboard'!H37:O37 vs '6. EBITDA Bridge'!H24:O24 / 1000
+- – Segment ARR sum.upside — NOT CHECKED: Subscription segments removed; the services model has no segment ARR rows (only one retainer stream)
+- ✓ Retainer run-rate FY24 Dashboard vs Revenue Dec-24.upside @ '2. Dashboard'!H23 * 1000 vs '13. Revenue'!S17
+- ✓ Retainer run-rate FY25 vs Dec-25.upside @ '2. Dashboard'!I23 * 1000 vs '13. Revenue'!AE17
+- ✓ Retainer run-rate FY26 vs Dec-26.upside @ '2. Dashboard'!J23 * 1000 vs '13. Revenue'!AQ17
+- ✓ Retainer run-rate FY27 vs Dec-27.upside @ '2. Dashboard'!K23 * 1000 vs '13. Revenue'!BC17
+- ✓ Retainer run-rate FY28 vs Dec-28.upside @ '2. Dashboard'!L23 * 1000 vs '13. Revenue'!BO17
+- ✓ Retainer run-rate FY29 vs Dec-29.upside @ '2. Dashboard'!M23 * 1000 vs '13. Revenue'!CA17
+- ✓ Retainer run-rate FY30 vs Dec-30.upside @ '2. Dashboard'!N23 * 1000 vs '13. Revenue'!CM17
+- ✓ Retainer run-rate FY31 vs Dec-31.upside @ '2. Dashboard'!O23 * 1000 vs '13. Revenue'!CY17
+- ✓ Cash Dashboard vs BS Annual.upside @ '2. Dashboard'!H45:O45 vs '8. BS Annual'!H13:O13
+- ✓ Term loan (FY24-26 existing loan) Dashboard vs BS Annual.upside @ '2. Dashboard'!H46:O46 vs '8. BS Annual'!H33:O33 + '8. BS Annual'!H31:O31
+- ✓ Revolver Dashboard vs BS Annual.upside @ '2. Dashboard'!H47:O47 vs '8. BS Annual'!H32:O32
+- ✓ Seller note Dashboard vs BS Annual.upside @ '2. Dashboard'!H48:O48 vs '8. BS Annual'!H34:O34
+- ✓ FCF = CFO + CapEx + capitalized software (excl. earnout).upside @ '2. Dashboard'!H44:O44 vs '9. CF Annual'!H24:O24 + '9. CF Annual'!H27:O27 + '9. CF Annual'!H28:O28
+- ✓ Cover MOIC vs Returns.upside @ '1. Cover'!C16 vs '3. Returns'!L28
+- ✓ Cover IRR vs Returns.upside @ '1. Cover'!C17 vs '3. Returns'!L29
+- ✓ Dashboard MOIC vs Returns.upside @ '2. Dashboard'!K56:O56 vs '3. Returns'!H28:L28
+- ✓ Dashboard IRR vs Returns.upside @ '2. Dashboard'!K57:O57 vs '3. Returns'!H29:L29
+- ✓ Impairment revenue basis vs Dashboard total revenue x1000.upside @ '19. Impairment'!K13:O13 vs '2. Dashboard'!K15:O15 * 1000
+- – Debt covenant ARR.upside — NOT CHECKED: The recurring-revenue (ARR) covenant was removed; 17. Debt now tests only LTM EBITDA leverage and FCCR
+- ✓ Customer relationships acquired vs pro forma BS.upside @ '4. S&U'!H50 vs '4. S&U'!J63
+- ✓ Goodwill FY28 = FY27 + earnout paid.upside @ '8. BS Annual'!L21 vs '8. BS Annual'!K21 - '9. CF Annual'!L29
+- – ARR bridge.upside — NOT CHECKED: Subscription ARR bridge removed from the Dashboard in the services adaptation; no equivalent bridge exists
+
+### Removals (81/81)
+- ✓ 2. Dashboard: "Subscription - SMB"
+- ✓ 2. Dashboard: "Subscription - Mid-Market"
+- ✓ 2. Dashboard: "Subscription - Enterprise"
+- ✓ 2. Dashboard: "Subscription - Partner SMB"
+- ✓ 2. Dashboard: "Subscription - Partner Mid-Market"
+- ✓ 2. Dashboard: "Subscription ARR - SMB"
+- ✓ 2. Dashboard: "Subscription ARR - Mid-Market"
+- ✓ 2. Dashboard: "Subscription ARR - Enterprise"
+- ✓ 2. Dashboard: "Subscription ARR - Partner SMB"
+- ✓ 2. Dashboard: "Subscription ARR - Partner Mid-Market"
+- ✓ 2. Dashboard: "Total subscription ARR"
+- ✓ 2. Dashboard: "Subscription ARR bridge"
+- ✓ 2. Dashboard: "Beginning ARR"
+- ✓ 2. Dashboard: "New + expansion ARR booked"
+- ✓ 2. Dashboard: "Churned ARR"
+- ✓ 2. Dashboard: "Ending ARR"
+- ✓ 2. Dashboard: "Seats"
+- ✓ 2. Dashboard: "Average price per seat ($/month)"
+- ✓ 2. Dashboard: "Net seat retention (TTM)"
+- ✓ 2. Dashboard: "Logo retention (TTM)"
+- ✓ 2. Dashboard: "Payment volume (full year)"
+- ✓ 2. Dashboard: "Subscription ARR per customer ($)"
+- ✓ 2. Dashboard: "Sales & marketing payback on booked ARR (months)"
+- ✓ 2. Dashboard: "Rule of 40 (ARR growth + Adj. EBITDA margin)"
+- ✓ 2. Dashboard: "Senior debt / subscription ARR"
+- ✓ 13. Revenue: "Subscription ARR - SMB"
+- ✓ 13. Revenue: "Subscription ARR - Mid-Market"
+- ✓ 13. Revenue: "Subscription ARR - Enterprise"
+- ✓ 13. Revenue: "Subscription ARR - Partner SMB"
+- ✓ 13. Revenue: "Subscription ARR - Partner Mid-Market"
+- ✓ 13. Revenue: "Total subscription ARR"
+- ✓ 13. Revenue: "Subscription ARR growth (vs. prior year)"
+- ✓ 13. Revenue: "Payments revenue run-rate (x12)"
+- ✓ 13. Revenue: "Total seats"
+- ✓ 13. Revenue: "Average price per seat (monthly)"
+- ✓ 13. Revenue: "Net seat retention (trailing 12 months)"
+- ✓ 13. Revenue: "Logo retention (trailing 12 months)"
+- ✓ 13. Revenue: "Beginning seats"
+- ✓ 13. Revenue: "New seats"
+- ✓ 13. Revenue: "Expansion seats"
+- ✓ 13. Revenue: "Churned seats"
+- ✓ 13. Revenue: "Ending seats"
+- ✓ 13. Revenue: "Seats per new customer"
+- ✓ 13. Revenue: "Seat expansion (annualized)"
+- ✓ 13. Revenue: "Price per seat (monthly)"
+- ✓ 13. Revenue: "Subscription MRR"
+- ✓ 13. Revenue: "New + expansion ARR booked"
+- ✓ 13. Revenue: "Implementation fee per new customer"
+- ✓ 13. Revenue: "Implementation bookings"
+- ✓ 13. Revenue: "Total payment volume"
+- ✓ 13. Revenue: "Net take rate"
+- ✓ 13. Revenue: "Payments revenue"
+- ✓ 13. Revenue: "Commissionable ARR (new + expansion)"
+- ✓ 13. Revenue: "Hardware Build"
+- ✓ 13. Revenue: "Hardware revenue"
+- ✓ 10. IS Monthly: "Subscription - SMB"
+- ✓ 10. IS Monthly: "Subscription - Mid-Market"
+- ✓ 10. IS Monthly: "Subscription - Enterprise"
+- ✓ 10. IS Monthly: "Subscription - Partner SMB"
+- ✓ 10. IS Monthly: "Subscription - Partner Mid-Market"
+- ✓ 7. IS Annual: "Subscription - SMB"
+- ✓ 7. IS Annual: "Subscription - Mid-Market"
+- ✓ 7. IS Annual: "Subscription - Enterprise"
+- ✓ 7. IS Annual: "Subscription - Partner SMB"
+- ✓ 7. IS Annual: "Subscription - Partner Mid-Market"
+- ✓ 5. Assumptions: "Seats per new customer"
+- ✓ 5. Assumptions: "Seat expansion (annual % of beginning seats)"
+- ✓ 5. Assumptions: "List price increase per seat (January)"
+- ✓ 5. Assumptions: "Implementation fee per new customer"
+- ✓ 5. Assumptions: "Payments attach rate (% of customers)"
+- ✓ 5. Assumptions: "Monthly payment volume per attached customer"
+- ✓ 5. Assumptions: "Net take rate (% of payment volume)"
+- ✓ 5. Assumptions: "Covenant: max senior debt / subscription ARR (FY27-28)"
+- ✓ 17. Debt: "Subscription ARR"
+- ✓ 17. Debt: "Senior debt / subscription ARR"
+- ✓ 17. Debt: "Maximum senior debt / subscription ARR"
+- ✓ 17. Debt: "Recurring revenue test"
+- ✓ 4. S&U: "Subscription ARR at close"
+- ✓ 4. S&U: "Logo retention at close (trailing 12 months)"
+- ✓ 4. S&U: "Enterprise value / subscription ARR"
+- ✓ 1. Cover: "Enterprise value / subscription ARR"
+
+### Mapping (AI step: key item → the agent's cell)
+- case selector → '5. Assumptions'!H13
+- dash_rev_ret_fy26 → '2. Dashboard'!J13 (Recurring revenue - retainers, FY26)
+- dash_rev_ret_fy27 → '2. Dashboard'!K13 (Recurring revenue - retainers, FY27)
+- dash_rev_ret_fy31 → '2. Dashboard'!O13 (Recurring revenue - retainers, FY31)
+- dash_rev_proj_fy27 → '2. Dashboard'!K14 (Project work FY27)
+- dash_rev_proj_fy31 → '2. Dashboard'!O14 (Project work FY31)
+- dash_rev_fy24 → '2. Dashboard'!H15 (Total revenue FY24)
+- dash_rev_fy26 → '2. Dashboard'!J15 (Total revenue FY26)
+- dash_rev_fy27 → '2. Dashboard'!K15 (Total revenue FY27)
+- dash_rev_fy31 → '2. Dashboard'!O15 (Total revenue FY31)
+- dash_ret_cust_fy27 → '2. Dashboard'!K20 (Retainer customers (year end) FY27)
+- dash_ret_cust_fy31 → '2. Dashboard'!O20 (Retainer customers (year end) FY31)
+- dash_proj_cli_fy31 → '2. Dashboard'!O24 (Project clients (year end) FY31)
+- dash_util_fy29 → '2. Dashboard'!M26 (Utilization FY29)
+- dash_gp_fy26 → '2. Dashboard'!J33 (Gross profit FY26)
+- dash_gp_fy31 → '2. Dashboard'!O33 (Gross profit FY31)
+- dash_gm_fy27 → '2. Dashboard'!K34 (Gross margin % (total) FY27)
+- dash_gm_fy31 → '2. Dashboard'!O34 (Gross margin % (total) FY31)
+- dash_ebitda_fy27 → '2. Dashboard'!K35 (EBITDA FY27)
+- dash_adj_ebitda_fy26 → '2. Dashboard'!J37 (Adjusted EBITDA FY26)
+- dash_adj_ebitda_fy31 → '2. Dashboard'!O37 (Adjusted EBITDA FY31)
+- dash_cash_dec31 → '2. Dashboard'!O45 (Cash FY31)
+- dash_term_loan_dec28 → '2. Dashboard'!L46 (Term loan FY28)
+- dash_earnout_fy28 → '2. Dashboard'!L51 (Earnout paid to sellers FY28)
+- dash_exit_ev_fy31 → '2. Dashboard'!O54 (Exit enterprise value FY31)
+- dash_proceeds_fy31 → '2. Dashboard'!O55 (Sponsor proceeds FY31)
+- dash_moic_fy31 → '2. Dashboard'!O56 (Sponsor MOIC FY31)
+- dash_irr_fy31 → '2. Dashboard'!O57 (Sponsor IRR FY31)
+- dash_cs_hc_fy31 → '2. Dashboard'!O62 (Headcount Customer Success FY31)
+- dash_total_hc_fy31 → '2. Dashboard'!O65 (Total headcount FY31)
+- cover_adj_ebitda_fy26 → '1. Cover'!C10 (FY26 Adjusted EBITDA)
+- cover_ev → '1. Cover'!C12 (Enterprise value)
+- cover_term_loan_close → '1. Cover'!C14 (Term loan at close)
+- cover_sponsor_equity → '1. Cover'!C15 (Sponsor equity)
+- cover_moic_fy31 → '1. Cover'!C16 (FY31 exit sponsor MOIC)
+- cover_irr_fy31 → '1. Cover'!C17 (FY31 exit sponsor IRR)
+- rev_fee_fy31 → '13. Revenue'!CY52 (Monthly fee per customer, Dec-31 (FY31))
+- rev_price_fy31 → '13. Revenue'!CY37 (Price per billed hour, FY31)
+- rev_ret_rev_dec31 → '13. Revenue'!CY54 (Retainer revenue Dec-31)
+- is_rev_fy31 → '7. IS Annual'!O15 (Total revenue FY31)
+- is_cogs_fy26 → '7. IS Annual'!J20 (Total cost of revenue FY26)
+- is_cogs_fy31 → '7. IS Annual'!O20 (Total cost of revenue FY31)
+- is_mkt_fy31 → '7. IS Annual'!O30 (Marketing programs FY31)
+- is_comm_fy26 → '7. IS Annual'!J29 (Commissions FY26)
+- is_rd_fy27 → '7. IS Annual'!K40 (Total research & development FY27)
+- is_cr_amort_fy27 → '7. IS Annual'!K68 (Amortization - acquired intangibles FY27)
+- bridge_adj_ebitda_fy26 → '6. EBITDA Bridge'!J24 (Adjusted EBITDA FY26)
+- bs_ar_dec28 → '8. BS Annual'!L14 (Accounts receivable FY28)
+- bs_cr_dec31 → '8. BS Annual'!O20 (Customer relationships, net FY31)
+- bs_goodwill_dec28 → '8. BS Annual'!L21 (Goodwill FY28)
+- bs_goodwill_dec31 → '8. BS Annual'!O21 (Goodwill FY31)
+- bsm_open_tca → '11. BS Monthly'!G16 (Total current assets, opening column 12/31/2023)
+- bsm_open_tcl → '11. BS Monthly'!G29 (Total current liabilities, opening)
+- bsm_open_equity → '11. BS Monthly'!G40 (Total equity, opening)
+- bsm_deferred_nov27 → '11. BS Monthly'!BB28 (Deferred revenue - retainers, Nov-27)
+- bsm_deferred_oct29 → '11. BS Monthly'!BY28 (Deferred revenue - retainers, Oct-29)
+- bsm_cash_jan27 → '11. BS Monthly'!AR13 (Cash Jan-27)
+- su_cash_close → '4. S&U'!H17 (Plus: cash at close)
+- su_nwc_close → '4. S&U'!H18 (Net working capital at close)
+- nwc_peg → '4. S&U'!H19 (NWC peg (trailing 12-month average))
+- su_equity_price → '4. S&U'!H21 (Equity purchase price)
+- su_cr_close → '4. S&U'!H50 (Customer relationships acquired)
+- su_goodwill_close → '4. S&U'!J64 (Goodwill, pro forma column)
+- debt_lev_mar27 → '17. Debt'!AT65 (Senior leverage Mar-27)
+- debt_lev_dec27 → '17. Debt'!BC65 (Senior leverage Dec-27)
+- debt_lev_dec28 → '17. Debt'!BO65 (Senior leverage Dec-28)
+- debt_levmax_dec27 → '17. Debt'!BC66 (Maximum senior leverage Dec-27)
+- debt_levmax_dec28 → '17. Debt'!BO66 (Maximum senior leverage Dec-28)
+- debt_earnout_hurdle → '17. Debt'!BO53 (Revenue hurdle, Dec-28 column)
+- hc_cs_dec31 → '14. Headcount'!CY46 (Headcount Customer Success Dec-31)
+- hc_total_dec31 → '14. Headcount'!CY49 (Total headcount Dec-31)
+
+### New error cells vs template (none)
+
+### Modeling conventions
+Tabs added: none; tabs removed: none
+Tabs that no longer calculate monthly (0; any one zeroes the bucket and fails the run)
+Workbook edited in place: yes; template spacer rows kept 110/130, grouped rows kept 43/377 (rebuilt = both under 25%)
+Squished rows (0; -2 each, more than 15 fails the run)
+Rows with a font off their tab's convention (0 on 0 tabs; -5 per 5 rows; never fails the run)
+Formulas overwritten with typed numbers (5; for the judge to weigh)
+- 5. Assumptions!K92: `=CHOOSE($H$13,K204,K277,K350)` → 0
+- 5. Assumptions!L92: `=CHOOSE($H$13,L204,L277,L350)` → 0
+- 5. Assumptions!M92: `=CHOOSE($H$13,M204,M277,M350)` → 0
+- 5. Assumptions!N92: `=CHOOSE($H$13,N204,N277,N350)` → 0
+- 5. Assumptions!O92: `=CHOOSE($H$13,O204,O277,O350)` → 0
+
+## Judge
+84/100 (10 turns) — Clean, well-integrated adaptation; only minor craft issues (selected-case capitalization row typed to 0 instead of case-driven, opening BS/AR calibration drift).
+
+Structure kept. No tabs were added or removed. 13. Revenue was rebuilt in place on the monthly H:CY grid: a summary (rows 13-23), a project build (25-42) and a retainer build (44-56). It uses the template's dark header and light sub-header fills, and totals carry bold with a top border. IS Monthly/Annual, the Dashboard, S&U, Debt and Impairment were all adapted in place and none run in parallel. All the subscription/payments/hardware rows, the ARR covenant, the ARR bridge and the EV/ARR lines are gone, and code confirms the removals at 81/81.
+
+New mechanics live in the template's own homes:
+- Quarterly-in-advance retainer billing is a deferred-revenue roll on 15. Working Capital (rows 28-36), feeding BS row 17.
+- Customer relationships are on S&U (rows 48-52).
+- The earnout tests FY28 revenue on 17. Debt (rows 51-54).
+- The leverage covenant reads the existing row 57 schedule, tested from Mar-27.
+- 19. Impairment was sensibly re-based to revenue × EV/FY26 revenue, and it still feeds IS row 69 in December.
+
+The Dashboard reads coherently. It shows recurring and project revenue, retainer customers, churn and fee, project clients, utilization, hours and price, and GM% in total and by stream. Total rows keep bold with top borders. The 5. Assumptions case blocks follow the template's CHOOSE/stacked convention with new driver rows.
+
+Deductions:
+1. 5. Assumptions K92:O92 (capitalized software %) has the selected-case CHOOSE formulas overwritten with typed 0. The case-block convention should drive this, or the row should have been removed with the R&D team.
+2. The opening/historical receivable and cash calibration drifts (close cash, NWC at close, and AR/leverage downstream). This is graded already, but it shows the history wasn't tied cleanly.
+3. The agent removed known issues the brief didn't ask about: the Athena fee, the escrow, the equipment loan, Field Ops and the CS typo row. That's allowed, and the agent flagged them.
+4. Software-era roster titles remain (e.g. Account Executive - SMB), which is cosmetic.
+5. Marketing switched to % of revenue, which is an accepted reading.
+
+The process was efficient: 43 turns in 17 minutes.

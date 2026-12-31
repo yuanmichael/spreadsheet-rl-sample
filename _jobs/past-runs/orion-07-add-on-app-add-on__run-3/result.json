@@ -1,0 +1,132 @@
+{
+    "schema_version": 1,
+    "id": "fb4d5e25-0687-49e2-93c7-662818de27f8",
+    "task_name": "orion-07-add-on-app-add-on",
+    "trial_name": "orion-07-add-on-app-add-on__run-3",
+    "trial_uri": "file:///harbor/_jobs/past-runs/orion-07-add-on-app-add-on__run-3",
+    "task_id": {
+        "path": "harbor/orion-07-add-on-app-add-on"
+    },
+    "source": null,
+    "task_checksum": "4beee496cd105e6b544b78773f1963da9c0f1b77dd4f964cd88d3e8bd9d22b09",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "harbor/orion-07-add-on-app-add-on",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "orion-07-add-on-app-add-on__run-3",
+        "trials_dir": "harbor/_jobs/past-runs",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/claude-opus-5-5[1m]",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "reasoning_effort": "medium"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "f9509e5c-abcb-41a6-b48b-3791ac2d6052",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.337",
+        "model_info": {
+            "name": "claude-opus-5-5[1m]",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 10046403,
+        "n_cache_tokens": 9781608,
+        "n_output_tokens": 90787,
+        "cost_usd": 5.889965600000003,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": {
+            "source": "orion/07-add-on/app-add-on/run-3",
+            "turns": 57,
+            "stop_reason": "success"
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1,
+            "score": 85.5,
+            "outputs": 30.0,
+            "removals": 0.0,
+            "conventions": 15.0,
+            "ties": 15.0,
+            "judge": 25.5
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-05T11:30:41Z",
+    "finished_at": "2026-12-05T11:55:18.877000Z",
+    "environment_setup": null,
+    "agent_setup": null,
+    "agent_execution": {
+        "started_at": "2026-12-05T11:30:41Z",
+        "finished_at": "2026-12-05T11:55:18.877000Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

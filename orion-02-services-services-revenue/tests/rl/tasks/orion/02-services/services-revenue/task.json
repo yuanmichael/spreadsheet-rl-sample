@@ -1,0 +1,9 @@
+{
+  "prompt": "prompt_v3.md",
+  "workbook": "Orion Model External (10.8).xlsx",
+  "templateCaseSelector": "Assumptions!I12",
+  "template": "orion",
+  "circBreak": "Assumptions!I14",
+  "answerFormat": "generic",
+  "difficulty": "medium"
+}

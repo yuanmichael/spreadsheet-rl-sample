@@ -1,0 +1,50 @@
+schema_version = "1.4"
+# What the verifier's container receives. The agent's whole work folder: the workbook (graded) and
+# an answer.json if it wrote one; a folder, so a file the agent did not write is never a missing
+# artifact. And the agent's log folder, so the judge can read the agent's final message without the
+# agent being asked to save it (tests/reward.py picks it out; Claude Code's output is read as is).
+artifacts = [
+  { source = "/app", destination = "app", exclude = [".tmp", "__pycache__", "*.pyc"] },
+  { source = "/logs/agent", destination = "agent-logs", exclude = ["skills", "plugins", "statsig", "shell-snapshots", "todos", ".credentials.json"] },
+]
+
+[task]
+name = "waverly/orion-08-revenue-rewire-enterprise-jv"
+description = "Spreadsheet modeling task orion/08-revenue-rewire/enterprise-jv: edit Orion Model External (10.8).xlsx in place"
+keywords = ["spreadsheet", "excel", "financial-model", "orion"]
+
+[metadata]
+source_task = "orion/08-revenue-rewire/enterprise-jv"
+template = "orion"
+family = "08-revenue-rewire"
+difficulty = "hard"
+workbook = "/app/Orion Model External (10.8).xlsx"
+has_solution = true
+
+[agent]
+# Runs by Claude Opus 5.5 took up to ~25 minutes (200-turn cap); each save adds a recalculation of
+# 3-30 seconds. Two hours leaves room for slower agents without letting a stuck one run on.
+timeout_sec = 7200.0
+# Not root (the shared image's `agent` user); /app is writable by it.
+user = "agent"
+
+[verifier]
+# Recalculate (up to ~1 min), then the grader: three cases of code checks plus two model sessions
+# (the mapper finds each keyed figure, the judge scores craft), each ~5-20 minutes.
+timeout_sec = 3600.0
+# The grader and the answer key never share a container with the agent.
+environment_mode = "separate"
+
+[verifier.env]
+# The grader's two model steps run on Claude (Claude Agent SDK). Give it an API key or a Claude
+# Code OAuth token from the host; empty ones are ignored by test.sh.
+ANTHROPIC_API_KEY = "${ANTHROPIC_API_KEY:-}"
+CLAUDE_CODE_OAUTH_TOKEN = "${CLAUDE_CODE_OAUTH_TOKEN:-}"
+ANTHROPIC_BASE_URL = "${ANTHROPIC_BASE_URL:-}"
+RL_GRADER_MODEL = "${RL_GRADER_MODEL:-claude-opus-5-5[1m]}"
+
+[environment]
+# Univer recalculation of the larger templates peaks around 2 GB; LibreOffice needs ~1 GB more.
+cpus = 2
+memory_mb = 6144
+storage_mb = 10240

@@ -1,0 +1,132 @@
+{
+    "schema_version": 1,
+    "id": "cf23253d-4dc9-4dc1-baa8-f9561558528e",
+    "task_name": "proton-02-revenue-rebuild-revenue-by-office",
+    "trial_name": "proton-02-revenue-rebuild-revenue-by-office__run-1",
+    "trial_uri": "file:///harbor/_jobs/past-runs/proton-02-revenue-rebuild-revenue-by-office__run-1",
+    "task_id": {
+        "path": "harbor/proton-02-revenue-rebuild-revenue-by-office"
+    },
+    "source": null,
+    "task_checksum": "9fa1ead498459cbe8614583b7a1a2a8e285acd94194353b3db29ebca33c8f0c7",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "harbor/proton-02-revenue-rebuild-revenue-by-office",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "proton-02-revenue-rebuild-revenue-by-office__run-1",
+        "trials_dir": "harbor/_jobs/past-runs",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/claude-opus-5-5[1m]",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "reasoning_effort": "medium"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "f9509e5c-abcb-41a6-b48b-3791ac2d6052",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.358",
+        "model_info": {
+            "name": "claude-opus-5-5[1m]",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 2449892,
+        "n_cache_tokens": 2301336,
+        "n_output_tokens": 37422,
+        "cost_usd": 2.3969632,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": {
+            "source": "proton/02-revenue-rebuild/revenue-by-office/run-1",
+            "turns": 24,
+            "stop_reason": "success"
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1,
+            "score": 70.2,
+            "outputs": 30.0,
+            "removals": 0.0,
+            "conventions": 0.0,
+            "ties": 15.0,
+            "judge": 25.2
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-28T19:09:40Z",
+    "finished_at": "2026-12-28T19:19:05.258000Z",
+    "environment_setup": null,
+    "agent_setup": null,
+    "agent_execution": {
+        "started_at": "2026-12-28T19:09:40Z",
+        "finished_at": "2026-12-28T19:19:05.258000Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

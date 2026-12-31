@@ -1,0 +1,769 @@
+# FAIL — 44.2/100
+
+Session: {"turns":55,"durationMin":22.5,"stopReason":"success"}
+Changed cells: 28715 deleted rows: 558
+
+| Component | Score |
+|---|---|
+| outputs | 26.8 / 30 |
+| removals | 0.0 / 0 |
+| conventions | 0.0 / 25 |
+| ties | 0.0 / 15 |
+| judge | 17.4 / 30 |
+
+Pass (every output right in every case, every tie-out holds, removals done, no new errors, structure kept, ≤15 squished rows, workbook not rebuilt, no parallel build, judge ≥ 50): NO
+
+### Outputs (313/351)
+Graded against the accepted reading the run matches best: payables-without-app-store-and-card-fees+sessions-and-ads-in-millions
+- ✓ dash_rev_fy26.base @ '2. Dashboard'!J22
+- ✓ dash_rev_fy27.base @ '2. Dashboard'!K22
+- ✓ dash_rev_fy31.base @ '2. Dashboard'!O22
+- ✓ dash_disc_fy31.base @ '2. Dashboard'!O16
+- ✓ dash_netsub_fy31.base @ '2. Dashboard'!O17
+- ✓ dash_sub_us_fy31.base @ '2. Dashboard'!O13
+- ✓ dash_ads_us_fy31.base @ '2. Dashboard'!O18
+- ✓ dash_network_us_fy31.base @ '2. Dashboard'!O53
+- ✓ dash_arr_us_fy31.base @ '2. Dashboard'!O61
+- ✓ dash_free_us_fy31.base @ '2. Dashboard'!O26
+- ✓ dash_paid_us_fy31.base @ '2. Dashboard'!O30
+- ✓ dash_arpu_us_fy31.base @ '2. Dashboard'!O45
+- ✗ dash_ret_us_fy31.base @ '2. Dashboard'!O49 — got 0.7751616913269902, expected 0.734565466452843
+- ✓ dash_sub_ca_fy31.base @ '2. Dashboard'!O14
+- ✓ dash_ads_ca_fy31.base @ '2. Dashboard'!O19
+- ✓ dash_network_ca_fy31.base @ '2. Dashboard'!O54
+- ✓ dash_arr_ca_fy31.base @ '2. Dashboard'!O62
+- ✓ dash_free_ca_fy31.base @ '2. Dashboard'!O27
+- ✓ dash_paid_ca_fy31.base @ '2. Dashboard'!O31
+- ✓ dash_arpu_ca_fy31.base @ '2. Dashboard'!O46
+- ✗ dash_ret_ca_fy31.base @ '2. Dashboard'!O50 — got 0.7563708178382539, expected 0.7110058565274366
+- ✓ dash_sub_au_fy31.base @ '2. Dashboard'!O15
+- ✓ dash_ads_au_fy31.base @ '2. Dashboard'!O20
+- ✓ dash_network_au_fy31.base @ '2. Dashboard'!O55
+- ✓ dash_arr_au_fy31.base @ '2. Dashboard'!O63
+- ✓ dash_free_au_fy31.base @ '2. Dashboard'!O28
+- ✓ dash_paid_au_fy31.base @ '2. Dashboard'!O32
+- ✓ dash_arpu_au_fy31.base @ '2. Dashboard'!O47
+- ✗ dash_ret_au_fy31.base @ '2. Dashboard'!O51 — got 0.7471328157223666, expected 0.6985617567002471
+- ✓ dash_ads_total_fy26.base @ '2. Dashboard'!J21
+- ✓ dash_ads_total_fy31.base @ '2. Dashboard'!O21
+- ✓ dash_network_total_fy31.base @ '2. Dashboard'!O56
+- ✓ dash_arr_total_fy26.base @ '2. Dashboard'!J64
+- ✓ dash_arr_total_fy28.base @ '2. Dashboard'!L64
+- ✓ dash_arr_total_fy31.base @ '2. Dashboard'!O64
+- ✓ dash_arr_begin_fy27.base @ '2. Dashboard'!K66
+- ✓ dash_arr_end_fy25.base @ '2. Dashboard'!I70
+- ✓ dash_arr_end_fy28.base @ '2. Dashboard'!L70
+- ✓ dash_arr_end_fy31.base @ '2. Dashboard'!O70
+- ✓ dash_free_total_fy27.base @ '2. Dashboard'!K29
+- ✓ dash_paid_total_fy27.base @ '2. Dashboard'!K33
+- ✓ dash_free_total_fy31.base @ '2. Dashboard'!O29
+- ✓ dash_paid_total_fy31.base @ '2. Dashboard'!O33
+- ✗ dash_ret_total_fy26.base @ '2. Dashboard'!J52 — got 0.7524335172800929, expected 0.6904761904761905
+- ✗ dash_ret_total_fy31.base @ '2. Dashboard'!O52 — got 0.768171233645659, expected 0.7257301239908376
+- ✓ dash_sessions_us_fy31.base @ '2. Dashboard'!O35
+- ✓ dash_adsshown_us_fy31.base @ '2. Dashboard'!O39
+- ✓ dash_sessions_ca_fy31.base @ '2. Dashboard'!O36
+- ✓ dash_adsshown_ca_fy31.base @ '2. Dashboard'!O40
+- ✓ dash_sessions_au_fy31.base @ '2. Dashboard'!O37
+- ✓ dash_adsshown_au_fy31.base @ '2. Dashboard'!O41
+- ✓ dash_sessions_total_fy31.base @ '2. Dashboard'!O38
+- ✓ dash_adsshown_total_fy31.base @ '2. Dashboard'!O42
+- ✓ dash_gp_fy31.base @ '2. Dashboard'!O74
+- ✓ dash_ebitda_fy27.base @ '2. Dashboard'!K76
+- ✓ dash_adj_ebitda_fy25.base @ '2. Dashboard'!I78
+- ✓ dash_adj_ebitda_fy26.base @ '2. Dashboard'!J78
+- ✓ dash_adj_ebitda_fy31.base @ '2. Dashboard'!O78
+- ✓ dash_cash_fy27.base @ '2. Dashboard'!K86
+- ✗ dash_cash_fy31.base @ '2. Dashboard'!O86 — got 743.9550981778995, expected 734.5702617092114
+- ✓ dash_term_loan_fy28.base @ '2. Dashboard'!L87
+- ✓ dash_sd_arr_fy27.base @ '2. Dashboard'!K92
+- ✓ dash_earnout_fy28.base @ '2. Dashboard'!L93
+- ✓ dash_exit_ev_fy31.base @ '2. Dashboard'!O96
+- ✗ dash_proceeds_fy31.base @ '2. Dashboard'!O97 — got 29150.30640410631, expected 28939.064324304443
+- ✗ dash_moic_fy31.base @ '2. Dashboard'!O98 — got 2.7772430936644854, expected 2.7571173838661687
+- ✗ dash_irr_fy31.base @ '2. Dashboard'!O99 — got 0.226518746518609, expected 0.22473691637381787
+- ✓ dash_support_hc_fy31.base @ '2. Dashboard'!O102
+- ✓ is_gross_us_fy31.base @ '7. IS Annual'!O13
+- ✓ is_disc_fy31.base @ '7. IS Annual'!O16
+- ✓ is_netsub_fy31.base @ '7. IS Annual'!O17
+- ✓ is_ads_fy27.base @ '7. IS Annual'!K18
+- ✓ is_ads_fy31.base @ '7. IS Annual'!O18
+- ✓ is_rev_fy28.base @ '7. IS Annual'!L19
+- ✓ is_rev_fy31.base @ '7. IS Annual'!O19
+- ✓ is_network_fy31.base @ '7. IS Annual'!O22
+- ✓ is_appstore_fy31.base @ '7. IS Annual'!O23
+- ✓ is_card_fy31.base @ '7. IS Annual'!O24
+- ✓ is_hosting_fy31.base @ '7. IS Annual'!O25
+- ✓ is_support_fy31.base @ '7. IS Annual'!O27
+- ✓ is_cogs_fy31.base @ '7. IS Annual'!O28
+- ✓ is_gp_fy31.base @ '7. IS Annual'!O30
+- ✓ is_mkt_fy26.base @ '7. IS Annual'!J35
+- ✓ is_mkt_fy31.base @ '7. IS Annual'!O35
+- ✗ is_cr_amort_fy27.base @ '7. IS Annual'!K71 — got 1456.1743949382212, expected 1820.604474
+- ✗ is_ni_fy31.base @ '7. IS Annual'!O85 — got 1568.4028729034503, expected 1595.5143049660328
+- ✓ bridge_adj_ebitda_fy25.base @ '6. EBITDA Bridge'!I25
+- ✓ bridge_adj_ebitda_fy26.base @ '6. EBITDA Bridge'!J25
+- ✓ su_ev.base @ '4. S&U'!H15
+- ✓ su_cash_close.base @ '4. S&U'!H17
+- ✓ su_nwc_close.base @ '4. S&U'!H18
+- ✓ nwc_peg.base @ '4. S&U'!H19
+- ✓ su_equity_price.base @ '4. S&U'!H21
+- ✓ su_sponsor_equity.base @ '4. S&U'!H36
+- ✓ su_arr_close.base @ '4. S&U'!H48
+- ✓ su_cr_acquired.base @ '4. S&U'!H50
+- ✗ su_ret_close.base @ '4. S&U'!H51 — got 0.7524335172800929, expected 0.6904761904761905
+- ✗ su_life.base @ '4. S&U'!H52 — got 4.039319010446921, expected 3.230769230769231
+- ✓ su_goodwill_close.base @ '4. S&U'!J66
+- ✓ debt_sd_arr_mar27.base @ '17. Debt'!AT82
+- ✓ debt_sd_arr_dec28.base @ '17. Debt'!BO82
+- ✓ debt_arr_dec28.base @ '17. Debt'!BO52
+- ✓ debt_hurdle.base @ '17. Debt'!BO53
+- ✓ bs_cash_fy27.base @ '8. BS Annual'!K13
+- ✓ bs_ar_fy27.base @ '8. BS Annual'!K14
+- ✓ bs_due_network_fy26.base @ '8. BS Annual'!J15
+- ✓ bs_due_network_fy27.base @ '8. BS Annual'!K15
+- ✗ bs_cr_fy27.base @ '8. BS Annual'!K21 — got 4425.778521061781, expected 4061.348442
+- ✓ bs_goodwill_fy28.base @ '8. BS Annual'!L22
+- ✓ bs_goodwill_fy31.base @ '8. BS Annual'!O22
+- ✓ imp_recoverable_fy28.base @ '19. Impairment'!L15
+- ✓ hc_agents_dec31.base @ '14. Headcount'!CY48
+- ✓ cover_ev.base @ '1. Cover'!C12
+- ✓ cover_ev_arr.base @ '1. Cover'!C13
+- ✓ cover_sponsor_equity.base @ '1. Cover'!C15
+- ✗ cover_moic_fy31.base @ '1. Cover'!C16 — got 2.7772430936644854, expected 2.7571173838661687
+- ✗ cover_irr_fy31.base @ '1. Cover'!C17 — got 0.226518746518609, expected 0.22473691637381787
+- ✓ dash_rev_fy26.downside @ '2. Dashboard'!J22
+- ✓ dash_rev_fy27.downside @ '2. Dashboard'!K22
+- ✓ dash_rev_fy31.downside @ '2. Dashboard'!O22
+- ✓ dash_disc_fy31.downside @ '2. Dashboard'!O16
+- ✓ dash_netsub_fy31.downside @ '2. Dashboard'!O17
+- ✓ dash_sub_us_fy31.downside @ '2. Dashboard'!O13
+- ✓ dash_ads_us_fy31.downside @ '2. Dashboard'!O18
+- ✓ dash_network_us_fy31.downside @ '2. Dashboard'!O53
+- ✓ dash_arr_us_fy31.downside @ '2. Dashboard'!O61
+- ✓ dash_free_us_fy31.downside @ '2. Dashboard'!O26
+- ✓ dash_paid_us_fy31.downside @ '2. Dashboard'!O30
+- ✓ dash_arpu_us_fy31.downside @ '2. Dashboard'!O45
+- ✗ dash_ret_us_fy31.downside @ '2. Dashboard'!O49 — got 0.7471328157223666, expected 0.7017171028041529
+- ✓ dash_sub_ca_fy31.downside @ '2. Dashboard'!O14
+- ✓ dash_ads_ca_fy31.downside @ '2. Dashboard'!O19
+- ✓ dash_network_ca_fy31.downside @ '2. Dashboard'!O54
+- ✓ dash_arr_ca_fy31.downside @ '2. Dashboard'!O62
+- ✓ dash_free_ca_fy31.downside @ '2. Dashboard'!O27
+- ✓ dash_paid_ca_fy31.downside @ '2. Dashboard'!O31
+- ✓ dash_arpu_ca_fy31.downside @ '2. Dashboard'!O46
+- ✗ dash_ret_ca_fy31.downside @ '2. Dashboard'!O50 — got 0.7289663522493753, expected 0.6788428755376577
+- ✓ dash_sub_au_fy31.downside @ '2. Dashboard'!O15
+- ✓ dash_ads_au_fy31.downside @ '2. Dashboard'!O20
+- ✓ dash_network_au_fy31.downside @ '2. Dashboard'!O55
+- ✓ dash_arr_au_fy31.downside @ '2. Dashboard'!O63
+- ✓ dash_free_au_fy31.downside @ '2. Dashboard'!O28
+- ✓ dash_paid_au_fy31.downside @ '2. Dashboard'!O32
+- ✓ dash_arpu_au_fy31.downside @ '2. Dashboard'!O47
+- ✗ dash_ret_au_fy31.downside @ '2. Dashboard'!O51 — got 0.7200357887907264, expected 0.6665518470226091
+- ✓ dash_ads_total_fy26.downside @ '2. Dashboard'!J21
+- ✓ dash_ads_total_fy31.downside @ '2. Dashboard'!O21
+- ✓ dash_network_total_fy31.downside @ '2. Dashboard'!O56
+- ✓ dash_arr_total_fy26.downside @ '2. Dashboard'!J64
+- ✓ dash_arr_total_fy28.downside @ '2. Dashboard'!L64
+- ✓ dash_arr_total_fy31.downside @ '2. Dashboard'!O64
+- ✓ dash_arr_begin_fy27.downside @ '2. Dashboard'!K66
+- ✓ dash_arr_end_fy25.downside @ '2. Dashboard'!I70
+- ✓ dash_arr_end_fy28.downside @ '2. Dashboard'!L70
+- ✓ dash_arr_end_fy31.downside @ '2. Dashboard'!O70
+- ✓ dash_free_total_fy27.downside @ '2. Dashboard'!K29
+- ✓ dash_paid_total_fy27.downside @ '2. Dashboard'!K33
+- ✓ dash_free_total_fy31.downside @ '2. Dashboard'!O29
+- ✓ dash_paid_total_fy31.downside @ '2. Dashboard'!O33
+- ✗ dash_ret_total_fy26.downside @ '2. Dashboard'!J52 — got 0.7524335172800929, expected 0.6904761904761905
+- ✗ dash_ret_total_fy31.downside @ '2. Dashboard'!O52 — got 0.7403824696210266, expected 0.6931186641665954
+- ✓ dash_sessions_us_fy31.downside @ '2. Dashboard'!O35
+- ✓ dash_adsshown_us_fy31.downside @ '2. Dashboard'!O39
+- ✓ dash_sessions_ca_fy31.downside @ '2. Dashboard'!O36
+- ✓ dash_adsshown_ca_fy31.downside @ '2. Dashboard'!O40
+- ✓ dash_sessions_au_fy31.downside @ '2. Dashboard'!O37
+- ✓ dash_adsshown_au_fy31.downside @ '2. Dashboard'!O41
+- ✓ dash_sessions_total_fy31.downside @ '2. Dashboard'!O38
+- ✓ dash_adsshown_total_fy31.downside @ '2. Dashboard'!O42
+- ✓ dash_gp_fy31.downside @ '2. Dashboard'!O74
+- ✓ dash_ebitda_fy27.downside @ '2. Dashboard'!K76
+- ✓ dash_adj_ebitda_fy25.downside @ '2. Dashboard'!I78
+- ✓ dash_adj_ebitda_fy26.downside @ '2. Dashboard'!J78
+- ✓ dash_adj_ebitda_fy31.downside @ '2. Dashboard'!O78
+- ✓ dash_cash_fy27.downside @ '2. Dashboard'!K86
+- ✗ dash_cash_fy31.downside @ '2. Dashboard'!O86 — got 54.25611160890333, expected 53.18576686879281
+- ✓ dash_term_loan_fy28.downside @ '2. Dashboard'!L87
+- ✓ dash_sd_arr_fy27.downside @ '2. Dashboard'!K92
+- ✓ dash_earnout_fy28.downside @ '2. Dashboard'!L93
+- ✓ dash_exit_ev_fy31.downside @ '2. Dashboard'!O96
+- ✓ dash_proceeds_fy31.downside @ '2. Dashboard'!O97
+- ✓ dash_moic_fy31.downside @ '2. Dashboard'!O98
+- ✓ dash_irr_fy31.downside @ '2. Dashboard'!O99
+- ✓ dash_support_hc_fy31.downside @ '2. Dashboard'!O102
+- ✓ is_gross_us_fy31.downside @ '7. IS Annual'!O13
+- ✓ is_disc_fy31.downside @ '7. IS Annual'!O16
+- ✓ is_netsub_fy31.downside @ '7. IS Annual'!O17
+- ✓ is_ads_fy27.downside @ '7. IS Annual'!K18
+- ✓ is_ads_fy31.downside @ '7. IS Annual'!O18
+- ✓ is_rev_fy28.downside @ '7. IS Annual'!L19
+- ✓ is_rev_fy31.downside @ '7. IS Annual'!O19
+- ✓ is_network_fy31.downside @ '7. IS Annual'!O22
+- ✓ is_appstore_fy31.downside @ '7. IS Annual'!O23
+- ✓ is_card_fy31.downside @ '7. IS Annual'!O24
+- ✓ is_hosting_fy31.downside @ '7. IS Annual'!O25
+- ✓ is_support_fy31.downside @ '7. IS Annual'!O27
+- ✓ is_cogs_fy31.downside @ '7. IS Annual'!O28
+- ✓ is_gp_fy31.downside @ '7. IS Annual'!O30
+- ✓ is_mkt_fy26.downside @ '7. IS Annual'!J35
+- ✓ is_mkt_fy31.downside @ '7. IS Annual'!O35
+- ✗ is_cr_amort_fy27.downside @ '7. IS Annual'!K71 — got 1456.1743949382212, expected 1820.604474
+- ✗ is_ni_fy31.downside @ '7. IS Annual'!O85 — got -53.425822106214916, expected 2.759169391666137
+- ✓ bridge_adj_ebitda_fy25.downside @ '6. EBITDA Bridge'!I25
+- ✓ bridge_adj_ebitda_fy26.downside @ '6. EBITDA Bridge'!J25
+- ✓ su_ev.downside @ '4. S&U'!H15
+- ✓ su_cash_close.downside @ '4. S&U'!H17
+- ✓ su_nwc_close.downside @ '4. S&U'!H18
+- ✓ nwc_peg.downside @ '4. S&U'!H19
+- ✓ su_equity_price.downside @ '4. S&U'!H21
+- ✓ su_sponsor_equity.downside @ '4. S&U'!H36
+- ✓ su_arr_close.downside @ '4. S&U'!H48
+- ✓ su_cr_acquired.downside @ '4. S&U'!H50
+- ✗ su_ret_close.downside @ '4. S&U'!H51 — got 0.7524335172800929, expected 0.6904761904761905
+- ✗ su_life.downside @ '4. S&U'!H52 — got 4.039319010446921, expected 3.230769230769231
+- ✓ su_goodwill_close.downside @ '4. S&U'!J66
+- ✓ debt_sd_arr_mar27.downside @ '17. Debt'!AT82
+- ✓ debt_sd_arr_dec28.downside @ '17. Debt'!BO82
+- ✓ debt_arr_dec28.downside @ '17. Debt'!BO52
+- ✓ debt_hurdle.downside @ '17. Debt'!BO53
+- ✓ bs_cash_fy27.downside @ '8. BS Annual'!K13
+- ✓ bs_ar_fy27.downside @ '8. BS Annual'!K14
+- ✓ bs_due_network_fy26.downside @ '8. BS Annual'!J15
+- ✓ bs_due_network_fy27.downside @ '8. BS Annual'!K15
+- ✗ bs_cr_fy27.downside @ '8. BS Annual'!K21 — got 4425.778521061781, expected 4061.348442
+- ✓ bs_goodwill_fy28.downside @ '8. BS Annual'!L22
+- ✓ bs_goodwill_fy31.downside @ '8. BS Annual'!O22
+- ✓ imp_recoverable_fy28.downside @ '19. Impairment'!L15
+- ✓ hc_agents_dec31.downside @ '14. Headcount'!CY48
+- ✓ cover_ev.downside @ '1. Cover'!C12
+- ✓ cover_ev_arr.downside @ '1. Cover'!C13
+- ✓ cover_sponsor_equity.downside @ '1. Cover'!C15
+- ✓ cover_moic_fy31.downside @ '1. Cover'!C16
+- ✓ cover_irr_fy31.downside @ '1. Cover'!C17
+- ✓ dash_rev_fy26.upside @ '2. Dashboard'!J22
+- ✓ dash_rev_fy27.upside @ '2. Dashboard'!K22
+- ✓ dash_rev_fy31.upside @ '2. Dashboard'!O22
+- ✓ dash_disc_fy31.upside @ '2. Dashboard'!O16
+- ✓ dash_netsub_fy31.upside @ '2. Dashboard'!O17
+- ✓ dash_sub_us_fy31.upside @ '2. Dashboard'!O13
+- ✓ dash_ads_us_fy31.upside @ '2. Dashboard'!O18
+- ✓ dash_network_us_fy31.upside @ '2. Dashboard'!O53
+- ✓ dash_arr_us_fy31.upside @ '2. Dashboard'!O61
+- ✓ dash_free_us_fy31.upside @ '2. Dashboard'!O26
+- ✓ dash_paid_us_fy31.upside @ '2. Dashboard'!O30
+- ✓ dash_arpu_us_fy31.upside @ '2. Dashboard'!O45
+- ✗ dash_ret_us_fy31.upside @ '2. Dashboard'!O49 — got 0.8041514575299721, expected 0.7684994428366481
+- ✓ dash_sub_ca_fy31.upside @ '2. Dashboard'!O14
+- ✓ dash_ads_ca_fy31.upside @ '2. Dashboard'!O19
+- ✓ dash_network_ca_fy31.upside @ '2. Dashboard'!O54
+- ✓ dash_arr_ca_fy31.upside @ '2. Dashboard'!O62
+- ✓ dash_free_ca_fy31.upside @ '2. Dashboard'!O27
+- ✓ dash_paid_ca_fy31.upside @ '2. Dashboard'!O31
+- ✓ dash_arpu_ca_fy31.upside @ '2. Dashboard'!O46
+- ✗ dash_ret_ca_fy31.upside @ '2. Dashboard'!O50 — got 0.7847167237347998, expected 0.744279220035636
+- ✓ dash_sub_au_fy31.upside @ '2. Dashboard'!O15
+- ✓ dash_ads_au_fy31.upside @ '2. Dashboard'!O20
+- ✓ dash_network_au_fy31.upside @ '2. Dashboard'!O55
+- ✓ dash_arr_au_fy31.upside @ '2. Dashboard'!O63
+- ✓ dash_free_au_fy31.upside @ '2. Dashboard'!O28
+- ✓ dash_paid_au_fy31.upside @ '2. Dashboard'!O32
+- ✓ dash_arpu_au_fy31.upside @ '2. Dashboard'!O47
+- ✗ dash_ret_au_fy31.upside @ '2. Dashboard'!O51 — got 0.7751616913269902, expected 0.7316338915474865
+- ✓ dash_ads_total_fy26.upside @ '2. Dashboard'!J21
+- ✓ dash_ads_total_fy31.upside @ '2. Dashboard'!O21
+- ✓ dash_network_total_fy31.upside @ '2. Dashboard'!O56
+- ✓ dash_arr_total_fy26.upside @ '2. Dashboard'!J64
+- ✓ dash_arr_total_fy28.upside @ '2. Dashboard'!L64
+- ✓ dash_arr_total_fy31.upside @ '2. Dashboard'!O64
+- ✓ dash_arr_begin_fy27.upside @ '2. Dashboard'!K66
+- ✓ dash_arr_end_fy25.upside @ '2. Dashboard'!I70
+- ✓ dash_arr_end_fy28.upside @ '2. Dashboard'!L70
+- ✓ dash_arr_end_fy31.upside @ '2. Dashboard'!O70
+- ✓ dash_free_total_fy27.upside @ '2. Dashboard'!K29
+- ✓ dash_paid_total_fy27.upside @ '2. Dashboard'!K33
+- ✓ dash_free_total_fy31.upside @ '2. Dashboard'!O29
+- ✓ dash_paid_total_fy31.upside @ '2. Dashboard'!O33
+- ✗ dash_ret_total_fy26.upside @ '2. Dashboard'!J52 — got 0.7524335172800929, expected 0.6904761904761905
+- ✗ dash_ret_total_fy31.upside @ '2. Dashboard'!O52 — got 0.7969141425881495, expected 0.7594280160383461
+- ✓ dash_sessions_us_fy31.upside @ '2. Dashboard'!O35
+- ✓ dash_adsshown_us_fy31.upside @ '2. Dashboard'!O39
+- ✓ dash_sessions_ca_fy31.upside @ '2. Dashboard'!O36
+- ✓ dash_adsshown_ca_fy31.upside @ '2. Dashboard'!O40
+- ✓ dash_sessions_au_fy31.upside @ '2. Dashboard'!O37
+- ✓ dash_adsshown_au_fy31.upside @ '2. Dashboard'!O41
+- ✓ dash_sessions_total_fy31.upside @ '2. Dashboard'!O38
+- ✓ dash_adsshown_total_fy31.upside @ '2. Dashboard'!O42
+- ✓ dash_gp_fy31.upside @ '2. Dashboard'!O74
+- ✓ dash_ebitda_fy27.upside @ '2. Dashboard'!K76
+- ✓ dash_adj_ebitda_fy25.upside @ '2. Dashboard'!I78
+- ✓ dash_adj_ebitda_fy26.upside @ '2. Dashboard'!J78
+- ✓ dash_adj_ebitda_fy31.upside @ '2. Dashboard'!O78
+- ✓ dash_cash_fy27.upside @ '2. Dashboard'!K86
+- ✗ dash_cash_fy31.upside @ '2. Dashboard'!O86 — got 1090.5248239206173, expected 1082.8926358070885
+- ✓ dash_term_loan_fy28.upside @ '2. Dashboard'!L87
+- ✓ dash_sd_arr_fy27.upside @ '2. Dashboard'!K92
+- ✓ dash_earnout_fy28.upside @ '2. Dashboard'!L93
+- ✓ dash_exit_ev_fy31.upside @ '2. Dashboard'!O96
+- ✓ dash_proceeds_fy31.upside @ '2. Dashboard'!O97
+- ✓ dash_moic_fy31.upside @ '2. Dashboard'!O98
+- ✓ dash_irr_fy31.upside @ '2. Dashboard'!O99
+- ✓ dash_support_hc_fy31.upside @ '2. Dashboard'!O102
+- ✓ is_gross_us_fy31.upside @ '7. IS Annual'!O13
+- ✓ is_disc_fy31.upside @ '7. IS Annual'!O16
+- ✓ is_netsub_fy31.upside @ '7. IS Annual'!O17
+- ✓ is_ads_fy27.upside @ '7. IS Annual'!K18
+- ✓ is_ads_fy31.upside @ '7. IS Annual'!O18
+- ✓ is_rev_fy28.upside @ '7. IS Annual'!L19
+- ✓ is_rev_fy31.upside @ '7. IS Annual'!O19
+- ✓ is_network_fy31.upside @ '7. IS Annual'!O22
+- ✓ is_appstore_fy31.upside @ '7. IS Annual'!O23
+- ✓ is_card_fy31.upside @ '7. IS Annual'!O24
+- ✓ is_hosting_fy31.upside @ '7. IS Annual'!O25
+- ✓ is_support_fy31.upside @ '7. IS Annual'!O27
+- ✓ is_cogs_fy31.upside @ '7. IS Annual'!O28
+- ✓ is_gp_fy31.upside @ '7. IS Annual'!O30
+- ✓ is_mkt_fy26.upside @ '7. IS Annual'!J35
+- ✓ is_mkt_fy31.upside @ '7. IS Annual'!O35
+- ✗ is_cr_amort_fy27.upside @ '7. IS Annual'!K71 — got 1456.1743949382212, expected 1820.604474
+- ✗ is_ni_fy31.upside @ '7. IS Annual'!O85 — got 3080.3981510807457, expected 3112.153773997578
+- ✓ bridge_adj_ebitda_fy25.upside @ '6. EBITDA Bridge'!I25
+- ✓ bridge_adj_ebitda_fy26.upside @ '6. EBITDA Bridge'!J25
+- ✓ su_ev.upside @ '4. S&U'!H15
+- ✓ su_cash_close.upside @ '4. S&U'!H17
+- ✓ su_nwc_close.upside @ '4. S&U'!H18
+- ✓ nwc_peg.upside @ '4. S&U'!H19
+- ✓ su_equity_price.upside @ '4. S&U'!H21
+- ✓ su_sponsor_equity.upside @ '4. S&U'!H36
+- ✓ su_arr_close.upside @ '4. S&U'!H48
+- ✓ su_cr_acquired.upside @ '4. S&U'!H50
+- ✗ su_ret_close.upside @ '4. S&U'!H51 — got 0.7524335172800929, expected 0.6904761904761905
+- ✗ su_life.upside @ '4. S&U'!H52 — got 4.039319010446921, expected 3.230769230769231
+- ✓ su_goodwill_close.upside @ '4. S&U'!J66
+- ✓ debt_sd_arr_mar27.upside @ '17. Debt'!AT82
+- ✓ debt_sd_arr_dec28.upside @ '17. Debt'!BO82
+- ✓ debt_arr_dec28.upside @ '17. Debt'!BO52
+- ✓ debt_hurdle.upside @ '17. Debt'!BO53
+- ✓ bs_cash_fy27.upside @ '8. BS Annual'!K13
+- ✓ bs_ar_fy27.upside @ '8. BS Annual'!K14
+- ✓ bs_due_network_fy26.upside @ '8. BS Annual'!J15
+- ✓ bs_due_network_fy27.upside @ '8. BS Annual'!K15
+- ✗ bs_cr_fy27.upside @ '8. BS Annual'!K21 — got 4425.778521061781, expected 4061.348442
+- ✓ bs_goodwill_fy28.upside @ '8. BS Annual'!L22
+- ✓ bs_goodwill_fy31.upside @ '8. BS Annual'!O22
+- ✓ imp_recoverable_fy28.upside @ '19. Impairment'!L15
+- ✓ hc_agents_dec31.upside @ '14. Headcount'!CY48
+- ✓ cover_ev.upside @ '1. Cover'!C12
+- ✓ cover_ev_arr.upside @ '1. Cover'!C13
+- ✓ cover_sponsor_equity.upside @ '1. Cover'!C15
+- ✓ cover_moic_fy31.upside @ '1. Cover'!C16
+- ✓ cover_irr_fy31.upside @ '1. Cover'!C17
+
+### Tie-outs (155/156) — any break fails the run
+- ✓ BS Monthly balance check every month.base @ '11. BS Monthly'!G43:CY43 vs 0
+- ✓ 18. Checks BS balance value.base @ '18. Checks'!H11 vs 0
+- ✓ S&U sources vs uses.base @ '4. S&U'!H37 vs '4. S&U'!H29
+- ✓ Dashboard subscription lines, discounts, net sub vs IS.base @ '2. Dashboard'!H13:O17 vs '7. IS Annual'!H13:O17
+- ✓ Dashboard total advertising vs IS advertising.base @ '2. Dashboard'!H21:O21 vs '7. IS Annual'!H18:O18
+- ✓ Dashboard total revenue vs IS.base @ '2. Dashboard'!H22:O22 vs '7. IS Annual'!H19:O19
+- ✓ Dashboard Adj EBITDA vs Bridge/1000.base @ '2. Dashboard'!H78:O78 vs '6. EBITDA Bridge'!H25:O25 / 1000
+- ✓ Dashboard total ARR vs sum of market rows.base @ '2. Dashboard'!H64:O64 vs '2. Dashboard'!H61:O61 + '2. Dashboard'!H62:O62 + '2. Dashboard'!H63:O63
+- ✓ FY24 total ARR vs Revenue Dec-24.base @ '2. Dashboard'!H64*1000 vs '13. Revenue'!S16
+- ✓ FY25 total ARR vs Revenue Dec-25.base @ '2. Dashboard'!I64*1000 vs '13. Revenue'!AE16
+- ✓ FY26 total ARR vs Revenue Dec-26.base @ '2. Dashboard'!J64*1000 vs '13. Revenue'!AQ16
+- ✓ FY27 total ARR vs Revenue Dec-27.base @ '2. Dashboard'!K64*1000 vs '13. Revenue'!BC16
+- ✓ FY28 total ARR vs Revenue Dec-28.base @ '2. Dashboard'!L64*1000 vs '13. Revenue'!BO16
+- ✓ FY29 total ARR vs Revenue Dec-29.base @ '2. Dashboard'!M64*1000 vs '13. Revenue'!CA16
+- ✓ FY30 total ARR vs Revenue Dec-30.base @ '2. Dashboard'!N64*1000 vs '13. Revenue'!CM16
+- ✓ FY31 total ARR vs Revenue Dec-31.base @ '2. Dashboard'!O64*1000 vs '13. Revenue'!CY16
+- ✓ Dashboard cash vs BS.base @ '2. Dashboard'!H86:O86 vs '8. BS Annual'!H13:O13
+- ✓ Dashboard term loan (incl. existing loan FY24-26) vs BS.base @ '2. Dashboard'!H87:O87 vs '8. BS Annual'!H33:O33 + '8. BS Annual'!H31:O31
+- ✓ Dashboard revolver vs BS.base @ '2. Dashboard'!H88:O88 vs '8. BS Annual'!H32:O32
+- ✓ Dashboard seller note vs BS.base @ '2. Dashboard'!H89:O89 vs '8. BS Annual'!H34:O34
+- ✓ Dashboard FCF vs CFO + CapEx + capitalized software (ex earnout).base @ '2. Dashboard'!H85:O85 vs '9. CF Annual'!H25:O25 + '9. CF Annual'!H28:O28 + '9. CF Annual'!H29:O29
+- ✓ Cover FY31 MOIC vs Returns.base @ '1. Cover'!C16 vs '3. Returns'!L28
+- ✓ Cover FY31 IRR vs Returns.base @ '1. Cover'!C17 vs '3. Returns'!L29
+- ✓ Dashboard MOIC FY27-31 vs Returns.base @ '2. Dashboard'!K98:O98 vs '3. Returns'!H28:L28
+- ✓ Dashboard IRR FY27-31 vs Returns.base @ '2. Dashboard'!K99:O99 vs '3. Returns'!H29:L29
+- ✓ Impairment ARR vs Dashboard total ARR x1000 FY27-31.base @ '19. Impairment'!K13:O13 vs '2. Dashboard'!K64:O64 * 1000
+- ✓ Debt covenant ARR Dec-27 vs Impairment FY27.base @ '17. Debt'!BC81 vs '19. Impairment'!K13
+- ✓ Debt covenant ARR Dec-28 vs Impairment FY28.base @ '17. Debt'!BO81 vs '19. Impairment'!L13
+- ✓ Debt covenant ARR Dec-29 vs Impairment FY29.base @ '17. Debt'!CA81 vs '19. Impairment'!M13
+- ✓ Debt covenant ARR Dec-30 vs Impairment FY30.base @ '17. Debt'!CM81 vs '19. Impairment'!N13
+- ✓ Debt covenant ARR Dec-31 vs Impairment FY31.base @ '17. Debt'!CY81 vs '19. Impairment'!O13
+- ✓ Member relationships acquired vs pro forma BS.base @ '4. S&U'!H50 vs '4. S&U'!J65
+- ✓ Goodwill FY28 = FY27 + earnout paid.base @ '8. BS Annual'!L22 vs '8. BS Annual'!K22 - '9. CF Annual'!L30
+- ✓ Dashboard Ending ARR vs Total ARR (template K9 gap).base @ '2. Dashboard'!H70:O70 vs '2. Dashboard'!H64:O64
+- ✓ Dashboard Ending ARR vs Total ARR FY24-31.base @ '2. Dashboard'!H70:O70 vs '2. Dashboard'!H64:O64
+- ✓ Beginning ARR = prior Ending FY25-31.base @ '2. Dashboard'!I66:O66 vs '2. Dashboard'!H70:N70
+- ✓ Beginning + movements = Ending FY25-31.base @ '2. Dashboard'!I66:O66 + '2. Dashboard'!I67:O67 + '2. Dashboard'!I68:O68 + '2. Dashboard'!I69:O69 vs '2. Dashboard'!I70:O70
+- ✓ Total ARR vs sum of three markets.base @ '2. Dashboard'!H64:O64 vs '2. Dashboard'!H61:O61 + '2. Dashboard'!H62:O62 + '2. Dashboard'!H63:O63
+- ✓ FY24 vs Revenue Dec-24.base @ '2. Dashboard'!H64*1000 vs '13. Revenue'!S16
+- ✓ FY25 vs Revenue Dec-25.base @ '2. Dashboard'!I64*1000 vs '13. Revenue'!AE16
+- ✓ FY26 vs Revenue Dec-26.base @ '2. Dashboard'!J64*1000 vs '13. Revenue'!AQ16
+- ✓ FY27 vs Revenue Dec-27.base @ '2. Dashboard'!K64*1000 vs '13. Revenue'!BC16
+- ✓ FY28 vs Revenue Dec-28.base @ '2. Dashboard'!L64*1000 vs '13. Revenue'!BO16
+- ✓ FY29 vs Revenue Dec-29.base @ '2. Dashboard'!M64*1000 vs '13. Revenue'!CA16
+- ✓ FY30 vs Revenue Dec-30.base @ '2. Dashboard'!N64*1000 vs '13. Revenue'!CM16
+- ✓ FY31 vs Revenue Dec-31.base @ '2. Dashboard'!O64*1000 vs '13. Revenue'!CY16
+- ✓ Total free users vs sum of markets.base @ '2. Dashboard'!H29:O29 vs '2. Dashboard'!H26:O26 + '2. Dashboard'!H27:O27 + '2. Dashboard'!H28:O28
+- ✓ Total paid members vs sum of markets.base @ '2. Dashboard'!H33:O33 vs '2. Dashboard'!H30:O30 + '2. Dashboard'!H31:O31 + '2. Dashboard'!H32:O32
+- ✓ Total ad network's share vs IS.base @ '2. Dashboard'!H56:O56 vs '7. IS Annual'!H22:O22
+- ✓ Total advertising revenue vs IS.base @ '2. Dashboard'!H21:O21 vs '7. IS Annual'!H18:O18
+- ✓ Debt covenant ARR vs Revenue total ARR, Jan-27 to Dec-31.base @ '17. Debt'!AR81:CY81 vs '13. Revenue'!AR16:CY16
+- ✓ Debt earnout ARR vs Revenue total ARR, Jan-27 to Dec-31.base @ '17. Debt'!AR52:CY52 vs '13. Revenue'!AR16:CY16
+- ✓ BS Monthly balance check every month.downside @ '11. BS Monthly'!G43:CY43 vs 0
+- ✗ 18. Checks BS balance value.downside @ '18. Checks'!H11 vs 0 — #1: 2.57 vs 0
+- ✓ S&U sources vs uses.downside @ '4. S&U'!H37 vs '4. S&U'!H29
+- ✓ Dashboard subscription lines, discounts, net sub vs IS.downside @ '2. Dashboard'!H13:O17 vs '7. IS Annual'!H13:O17
+- ✓ Dashboard total advertising vs IS advertising.downside @ '2. Dashboard'!H21:O21 vs '7. IS Annual'!H18:O18
+- ✓ Dashboard total revenue vs IS.downside @ '2. Dashboard'!H22:O22 vs '7. IS Annual'!H19:O19
+- ✓ Dashboard Adj EBITDA vs Bridge/1000.downside @ '2. Dashboard'!H78:O78 vs '6. EBITDA Bridge'!H25:O25 / 1000
+- ✓ Dashboard total ARR vs sum of market rows.downside @ '2. Dashboard'!H64:O64 vs '2. Dashboard'!H61:O61 + '2. Dashboard'!H62:O62 + '2. Dashboard'!H63:O63
+- ✓ FY24 total ARR vs Revenue Dec-24.downside @ '2. Dashboard'!H64*1000 vs '13. Revenue'!S16
+- ✓ FY25 total ARR vs Revenue Dec-25.downside @ '2. Dashboard'!I64*1000 vs '13. Revenue'!AE16
+- ✓ FY26 total ARR vs Revenue Dec-26.downside @ '2. Dashboard'!J64*1000 vs '13. Revenue'!AQ16
+- ✓ FY27 total ARR vs Revenue Dec-27.downside @ '2. Dashboard'!K64*1000 vs '13. Revenue'!BC16
+- ✓ FY28 total ARR vs Revenue Dec-28.downside @ '2. Dashboard'!L64*1000 vs '13. Revenue'!BO16
+- ✓ FY29 total ARR vs Revenue Dec-29.downside @ '2. Dashboard'!M64*1000 vs '13. Revenue'!CA16
+- ✓ FY30 total ARR vs Revenue Dec-30.downside @ '2. Dashboard'!N64*1000 vs '13. Revenue'!CM16
+- ✓ FY31 total ARR vs Revenue Dec-31.downside @ '2. Dashboard'!O64*1000 vs '13. Revenue'!CY16
+- ✓ Dashboard cash vs BS.downside @ '2. Dashboard'!H86:O86 vs '8. BS Annual'!H13:O13
+- ✓ Dashboard term loan (incl. existing loan FY24-26) vs BS.downside @ '2. Dashboard'!H87:O87 vs '8. BS Annual'!H33:O33 + '8. BS Annual'!H31:O31
+- ✓ Dashboard revolver vs BS.downside @ '2. Dashboard'!H88:O88 vs '8. BS Annual'!H32:O32
+- ✓ Dashboard seller note vs BS.downside @ '2. Dashboard'!H89:O89 vs '8. BS Annual'!H34:O34
+- ✓ Dashboard FCF vs CFO + CapEx + capitalized software (ex earnout).downside @ '2. Dashboard'!H85:O85 vs '9. CF Annual'!H25:O25 + '9. CF Annual'!H28:O28 + '9. CF Annual'!H29:O29
+- ✓ Cover FY31 MOIC vs Returns.downside @ '1. Cover'!C16 vs '3. Returns'!L28
+- ✓ Cover FY31 IRR vs Returns.downside @ '1. Cover'!C17 vs '3. Returns'!L29
+- ✓ Dashboard MOIC FY27-31 vs Returns.downside @ '2. Dashboard'!K98:O98 vs '3. Returns'!H28:L28
+- ✓ Dashboard IRR FY27-31 vs Returns.downside @ '2. Dashboard'!K99:O99 vs '3. Returns'!H29:L29
+- ✓ Impairment ARR vs Dashboard total ARR x1000 FY27-31.downside @ '19. Impairment'!K13:O13 vs '2. Dashboard'!K64:O64 * 1000
+- ✓ Debt covenant ARR Dec-27 vs Impairment FY27.downside @ '17. Debt'!BC81 vs '19. Impairment'!K13
+- ✓ Debt covenant ARR Dec-28 vs Impairment FY28.downside @ '17. Debt'!BO81 vs '19. Impairment'!L13
+- ✓ Debt covenant ARR Dec-29 vs Impairment FY29.downside @ '17. Debt'!CA81 vs '19. Impairment'!M13
+- ✓ Debt covenant ARR Dec-30 vs Impairment FY30.downside @ '17. Debt'!CM81 vs '19. Impairment'!N13
+- ✓ Debt covenant ARR Dec-31 vs Impairment FY31.downside @ '17. Debt'!CY81 vs '19. Impairment'!O13
+- ✓ Member relationships acquired vs pro forma BS.downside @ '4. S&U'!H50 vs '4. S&U'!J65
+- ✓ Goodwill FY28 = FY27 + earnout paid.downside @ '8. BS Annual'!L22 vs '8. BS Annual'!K22 - '9. CF Annual'!L30
+- ✓ Dashboard Ending ARR vs Total ARR (template K9 gap).downside @ '2. Dashboard'!H70:O70 vs '2. Dashboard'!H64:O64
+- ✓ Dashboard Ending ARR vs Total ARR FY24-31.downside @ '2. Dashboard'!H70:O70 vs '2. Dashboard'!H64:O64
+- ✓ Beginning ARR = prior Ending FY25-31.downside @ '2. Dashboard'!I66:O66 vs '2. Dashboard'!H70:N70
+- ✓ Beginning + movements = Ending FY25-31.downside @ '2. Dashboard'!I66:O66 + '2. Dashboard'!I67:O67 + '2. Dashboard'!I68:O68 + '2. Dashboard'!I69:O69 vs '2. Dashboard'!I70:O70
+- ✓ Total ARR vs sum of three markets.downside @ '2. Dashboard'!H64:O64 vs '2. Dashboard'!H61:O61 + '2. Dashboard'!H62:O62 + '2. Dashboard'!H63:O63
+- ✓ FY24 vs Revenue Dec-24.downside @ '2. Dashboard'!H64*1000 vs '13. Revenue'!S16
+- ✓ FY25 vs Revenue Dec-25.downside @ '2. Dashboard'!I64*1000 vs '13. Revenue'!AE16
+- ✓ FY26 vs Revenue Dec-26.downside @ '2. Dashboard'!J64*1000 vs '13. Revenue'!AQ16
+- ✓ FY27 vs Revenue Dec-27.downside @ '2. Dashboard'!K64*1000 vs '13. Revenue'!BC16
+- ✓ FY28 vs Revenue Dec-28.downside @ '2. Dashboard'!L64*1000 vs '13. Revenue'!BO16
+- ✓ FY29 vs Revenue Dec-29.downside @ '2. Dashboard'!M64*1000 vs '13. Revenue'!CA16
+- ✓ FY30 vs Revenue Dec-30.downside @ '2. Dashboard'!N64*1000 vs '13. Revenue'!CM16
+- ✓ FY31 vs Revenue Dec-31.downside @ '2. Dashboard'!O64*1000 vs '13. Revenue'!CY16
+- ✓ Total free users vs sum of markets.downside @ '2. Dashboard'!H29:O29 vs '2. Dashboard'!H26:O26 + '2. Dashboard'!H27:O27 + '2. Dashboard'!H28:O28
+- ✓ Total paid members vs sum of markets.downside @ '2. Dashboard'!H33:O33 vs '2. Dashboard'!H30:O30 + '2. Dashboard'!H31:O31 + '2. Dashboard'!H32:O32
+- ✓ Total ad network's share vs IS.downside @ '2. Dashboard'!H56:O56 vs '7. IS Annual'!H22:O22
+- ✓ Total advertising revenue vs IS.downside @ '2. Dashboard'!H21:O21 vs '7. IS Annual'!H18:O18
+- ✓ Debt covenant ARR vs Revenue total ARR, Jan-27 to Dec-31.downside @ '17. Debt'!AR81:CY81 vs '13. Revenue'!AR16:CY16
+- ✓ Debt earnout ARR vs Revenue total ARR, Jan-27 to Dec-31.downside @ '17. Debt'!AR52:CY52 vs '13. Revenue'!AR16:CY16
+- ✓ BS Monthly balance check every month.upside @ '11. BS Monthly'!G43:CY43 vs 0
+- ✓ 18. Checks BS balance value.upside @ '18. Checks'!H11 vs 0
+- ✓ S&U sources vs uses.upside @ '4. S&U'!H37 vs '4. S&U'!H29
+- ✓ Dashboard subscription lines, discounts, net sub vs IS.upside @ '2. Dashboard'!H13:O17 vs '7. IS Annual'!H13:O17
+- ✓ Dashboard total advertising vs IS advertising.upside @ '2. Dashboard'!H21:O21 vs '7. IS Annual'!H18:O18
+- ✓ Dashboard total revenue vs IS.upside @ '2. Dashboard'!H22:O22 vs '7. IS Annual'!H19:O19
+- ✓ Dashboard Adj EBITDA vs Bridge/1000.upside @ '2. Dashboard'!H78:O78 vs '6. EBITDA Bridge'!H25:O25 / 1000
+- ✓ Dashboard total ARR vs sum of market rows.upside @ '2. Dashboard'!H64:O64 vs '2. Dashboard'!H61:O61 + '2. Dashboard'!H62:O62 + '2. Dashboard'!H63:O63
+- ✓ FY24 total ARR vs Revenue Dec-24.upside @ '2. Dashboard'!H64*1000 vs '13. Revenue'!S16
+- ✓ FY25 total ARR vs Revenue Dec-25.upside @ '2. Dashboard'!I64*1000 vs '13. Revenue'!AE16
+- ✓ FY26 total ARR vs Revenue Dec-26.upside @ '2. Dashboard'!J64*1000 vs '13. Revenue'!AQ16
+- ✓ FY27 total ARR vs Revenue Dec-27.upside @ '2. Dashboard'!K64*1000 vs '13. Revenue'!BC16
+- ✓ FY28 total ARR vs Revenue Dec-28.upside @ '2. Dashboard'!L64*1000 vs '13. Revenue'!BO16
+- ✓ FY29 total ARR vs Revenue Dec-29.upside @ '2. Dashboard'!M64*1000 vs '13. Revenue'!CA16
+- ✓ FY30 total ARR vs Revenue Dec-30.upside @ '2. Dashboard'!N64*1000 vs '13. Revenue'!CM16
+- ✓ FY31 total ARR vs Revenue Dec-31.upside @ '2. Dashboard'!O64*1000 vs '13. Revenue'!CY16
+- ✓ Dashboard cash vs BS.upside @ '2. Dashboard'!H86:O86 vs '8. BS Annual'!H13:O13
+- ✓ Dashboard term loan (incl. existing loan FY24-26) vs BS.upside @ '2. Dashboard'!H87:O87 vs '8. BS Annual'!H33:O33 + '8. BS Annual'!H31:O31
+- ✓ Dashboard revolver vs BS.upside @ '2. Dashboard'!H88:O88 vs '8. BS Annual'!H32:O32
+- ✓ Dashboard seller note vs BS.upside @ '2. Dashboard'!H89:O89 vs '8. BS Annual'!H34:O34
+- ✓ Dashboard FCF vs CFO + CapEx + capitalized software (ex earnout).upside @ '2. Dashboard'!H85:O85 vs '9. CF Annual'!H25:O25 + '9. CF Annual'!H28:O28 + '9. CF Annual'!H29:O29
+- ✓ Cover FY31 MOIC vs Returns.upside @ '1. Cover'!C16 vs '3. Returns'!L28
+- ✓ Cover FY31 IRR vs Returns.upside @ '1. Cover'!C17 vs '3. Returns'!L29
+- ✓ Dashboard MOIC FY27-31 vs Returns.upside @ '2. Dashboard'!K98:O98 vs '3. Returns'!H28:L28
+- ✓ Dashboard IRR FY27-31 vs Returns.upside @ '2. Dashboard'!K99:O99 vs '3. Returns'!H29:L29
+- ✓ Impairment ARR vs Dashboard total ARR x1000 FY27-31.upside @ '19. Impairment'!K13:O13 vs '2. Dashboard'!K64:O64 * 1000
+- ✓ Debt covenant ARR Dec-27 vs Impairment FY27.upside @ '17. Debt'!BC81 vs '19. Impairment'!K13
+- ✓ Debt covenant ARR Dec-28 vs Impairment FY28.upside @ '17. Debt'!BO81 vs '19. Impairment'!L13
+- ✓ Debt covenant ARR Dec-29 vs Impairment FY29.upside @ '17. Debt'!CA81 vs '19. Impairment'!M13
+- ✓ Debt covenant ARR Dec-30 vs Impairment FY30.upside @ '17. Debt'!CM81 vs '19. Impairment'!N13
+- ✓ Debt covenant ARR Dec-31 vs Impairment FY31.upside @ '17. Debt'!CY81 vs '19. Impairment'!O13
+- ✓ Member relationships acquired vs pro forma BS.upside @ '4. S&U'!H50 vs '4. S&U'!J65
+- ✓ Goodwill FY28 = FY27 + earnout paid.upside @ '8. BS Annual'!L22 vs '8. BS Annual'!K22 - '9. CF Annual'!L30
+- ✓ Dashboard Ending ARR vs Total ARR (template K9 gap).upside @ '2. Dashboard'!H70:O70 vs '2. Dashboard'!H64:O64
+- ✓ Dashboard Ending ARR vs Total ARR FY24-31.upside @ '2. Dashboard'!H70:O70 vs '2. Dashboard'!H64:O64
+- ✓ Beginning ARR = prior Ending FY25-31.upside @ '2. Dashboard'!I66:O66 vs '2. Dashboard'!H70:N70
+- ✓ Beginning + movements = Ending FY25-31.upside @ '2. Dashboard'!I66:O66 + '2. Dashboard'!I67:O67 + '2. Dashboard'!I68:O68 + '2. Dashboard'!I69:O69 vs '2. Dashboard'!I70:O70
+- ✓ Total ARR vs sum of three markets.upside @ '2. Dashboard'!H64:O64 vs '2. Dashboard'!H61:O61 + '2. Dashboard'!H62:O62 + '2. Dashboard'!H63:O63
+- ✓ FY24 vs Revenue Dec-24.upside @ '2. Dashboard'!H64*1000 vs '13. Revenue'!S16
+- ✓ FY25 vs Revenue Dec-25.upside @ '2. Dashboard'!I64*1000 vs '13. Revenue'!AE16
+- ✓ FY26 vs Revenue Dec-26.upside @ '2. Dashboard'!J64*1000 vs '13. Revenue'!AQ16
+- ✓ FY27 vs Revenue Dec-27.upside @ '2. Dashboard'!K64*1000 vs '13. Revenue'!BC16
+- ✓ FY28 vs Revenue Dec-28.upside @ '2. Dashboard'!L64*1000 vs '13. Revenue'!BO16
+- ✓ FY29 vs Revenue Dec-29.upside @ '2. Dashboard'!M64*1000 vs '13. Revenue'!CA16
+- ✓ FY30 vs Revenue Dec-30.upside @ '2. Dashboard'!N64*1000 vs '13. Revenue'!CM16
+- ✓ FY31 vs Revenue Dec-31.upside @ '2. Dashboard'!O64*1000 vs '13. Revenue'!CY16
+- ✓ Total free users vs sum of markets.upside @ '2. Dashboard'!H29:O29 vs '2. Dashboard'!H26:O26 + '2. Dashboard'!H27:O27 + '2. Dashboard'!H28:O28
+- ✓ Total paid members vs sum of markets.upside @ '2. Dashboard'!H33:O33 vs '2. Dashboard'!H30:O30 + '2. Dashboard'!H31:O31 + '2. Dashboard'!H32:O32
+- ✓ Total ad network's share vs IS.upside @ '2. Dashboard'!H56:O56 vs '7. IS Annual'!H22:O22
+- ✓ Total advertising revenue vs IS.upside @ '2. Dashboard'!H21:O21 vs '7. IS Annual'!H18:O18
+- ✓ Debt covenant ARR vs Revenue total ARR, Jan-27 to Dec-31.upside @ '17. Debt'!AR81:CY81 vs '13. Revenue'!AR16:CY16
+- ✓ Debt earnout ARR vs Revenue total ARR, Jan-27 to Dec-31.upside @ '17. Debt'!AR52:CY52 vs '13. Revenue'!AR16:CY16
+
+### Removals (67/67)
+- ✓ 2. Dashboard: "Seats"
+- ✓ 2. Dashboard: "Average price per seat ($/month)"
+- ✓ 2. Dashboard: "Net seat retention (TTM)"
+- ✓ 2. Dashboard: "Payment volume (full year)"
+- ✓ 2. Dashboard: "Payments"
+- ✓ 2. Dashboard: "Implementation services"
+- ✓ 2. Dashboard: "Sales"
+- ✓ 2. Dashboard: "Customer Success"
+- ✓ 2. Dashboard: "Onboarding & Implementation"
+- ✓ 2. Dashboard: "Sales & marketing payback on booked ARR (months)"
+- ✓ 5. Assumptions: "Commission rate (% of new + expansion ARR)"
+- ✓ 5. Assumptions: "Implementation fee per new customer"
+- ✓ 5. Assumptions: "Seats per new customer"
+- ✓ 5. Assumptions: "Seat expansion (annual % of beginning seats)"
+- ✓ 5. Assumptions: "List price increase per seat (January)"
+- ✓ 5. Assumptions: "Payments attach rate (% of customers)"
+- ✓ 5. Assumptions: "Net take rate (% of payment volume)"
+- ✓ 5. Assumptions: "Monthly payment volume per attached customer"
+- ✓ 5. Assumptions: "Processing & risk losses (% of payments revenue)"
+- ✓ 5. Assumptions: "Customer success hire base salary (Jan-24 $)"
+- ✓ 5. Assumptions: "Subscription ARR per customer success manager"
+- ✓ 7. IS Annual: "Sales team"
+- ✓ 7. IS Annual: "Commissions"
+- ✓ 7. IS Annual: "Customer success team"
+- ✓ 7. IS Annual: "Total customer success"
+- ✓ 7. IS Annual: "Implementation services"
+- ✓ 7. IS Annual: "Payments"
+- ✓ 7. IS Annual: "Payment processing & risk losses"
+- ✓ 10. IS Monthly: "Sales team"
+- ✓ 10. IS Monthly: "Commissions"
+- ✓ 10. IS Monthly: "Customer success team"
+- ✓ 10. IS Monthly: "Total customer success"
+- ✓ 10. IS Monthly: "Implementation services"
+- ✓ 10. IS Monthly: "Payments"
+- ✓ 10. IS Monthly: "Payment processing & risk losses"
+- ✓ 13. Revenue: "Beginning seats"
+- ✓ 13. Revenue: "New seats"
+- ✓ 13. Revenue: "Expansion seats"
+- ✓ 13. Revenue: "Churned seats"
+- ✓ 13. Revenue: "Ending seats"
+- ✓ 13. Revenue: "Total seats"
+- ✓ 13. Revenue: "Price per seat (monthly)"
+- ✓ 13. Revenue: "Average price per seat (monthly)"
+- ✓ 13. Revenue: "Seats per new customer"
+- ✓ 13. Revenue: "Implementation bookings"
+- ✓ 13. Revenue: "Implementation fee per new customer"
+- ✓ 13. Revenue: "Payments revenue"
+- ✓ 13. Revenue: "Customers on payments"
+- ✓ 13. Revenue: "Total payment volume"
+- ✓ 13. Revenue: "Commissionable ARR (new + expansion)"
+- ✓ 13. Revenue: "Commissions"
+- ✓ 13. Revenue: "Sales Commissions"
+- ✓ 13. Revenue: "Net seat retention (trailing 12 months)"
+- ✓ 14. Headcount: "Sales"
+- ✓ 14. Headcount: "Customer Success"
+- ✓ 14. Headcount: "Onboarding & Implementation"
+- ✓ 14. Headcount: "VP Sales"
+- ✓ 14. Headcount: "Sales Development Rep"
+- ✓ 14. Headcount: "Customer Success Manager"
+- ✓ 14. Headcount: "Customer Success Associate"
+- ✓ 14. Headcount: "Director, Customer Success"
+- ✓ 14. Headcount: "Implementation Specialist"
+- ✓ 14. Headcount: "Customer Sucess"
+- ✓ 14. Headcount: "Customer success managers required"
+- ✓ 14. Headcount: "To be hired: customer success managers"
+- ✓ 14. Headcount: "To-be-hired customer success salaries"
+- ✓ 14. Headcount: "Subscription ARR per customer success manager"
+
+### Mapping (AI step: key item → the agent's cell)
+- case selector → '5. Assumptions'!H13
+- dash_rev_fy26 → '2. Dashboard'!J22 (Total revenue FY26)
+- dash_rev_fy27 → '2. Dashboard'!K22 (Total revenue FY27)
+- dash_rev_fy31 → '2. Dashboard'!O22 (Total revenue FY31)
+- dash_disc_fy31 → '2. Dashboard'!O16 (Less: promotional discounts FY31)
+- dash_netsub_fy31 → '2. Dashboard'!O17 (Net subscription revenue FY31)
+- dash_sub_us_fy31 → '2. Dashboard'!O13 (Subscription revenue - United States)
+- dash_ads_us_fy31 → '2. Dashboard'!O18 (Advertising revenue - United States)
+- dash_network_us_fy31 → '2. Dashboard'!O53 (Ad network's share - United States)
+- dash_arr_us_fy31 → '2. Dashboard'!O61 (Subscription ARR - United States)
+- dash_free_us_fy31 → '2. Dashboard'!O26 (Free users year end (000s) - US)
+- dash_paid_us_fy31 → '2. Dashboard'!O30 (Paid members year end (000s) - US)
+- dash_arpu_us_fy31 → '2. Dashboard'!O45 (ARPU - United States)
+- dash_ret_us_fy31 → '2. Dashboard'!O49 (Paid-member retention TTM - US)
+- dash_sub_ca_fy31 → '2. Dashboard'!O14 (Subscription revenue - Canada)
+- dash_ads_ca_fy31 → '2. Dashboard'!O19 (Advertising revenue - Canada)
+- dash_network_ca_fy31 → '2. Dashboard'!O54 (Ad network's share - Canada)
+- dash_arr_ca_fy31 → '2. Dashboard'!O62 (Subscription ARR - Canada)
+- dash_free_ca_fy31 → '2. Dashboard'!O27 (Free users (000s) - Canada)
+- dash_paid_ca_fy31 → '2. Dashboard'!O31 (Paid members (000s) - Canada)
+- dash_arpu_ca_fy31 → '2. Dashboard'!O46 (ARPU - Canada)
+- dash_ret_ca_fy31 → '2. Dashboard'!O50 (Retention TTM - Canada)
+- dash_sub_au_fy31 → '2. Dashboard'!O15 (Subscription revenue - Australia)
+- dash_ads_au_fy31 → '2. Dashboard'!O20 (Advertising revenue - Australia)
+- dash_network_au_fy31 → '2. Dashboard'!O55 (Ad network's share - Australia)
+- dash_arr_au_fy31 → '2. Dashboard'!O63 (Subscription ARR - Australia)
+- dash_free_au_fy31 → '2. Dashboard'!O28 (Free users (000s) - Australia)
+- dash_paid_au_fy31 → '2. Dashboard'!O32 (Paid members (000s) - Australia)
+- dash_arpu_au_fy31 → '2. Dashboard'!O47 (ARPU - Australia)
+- dash_ret_au_fy31 → '2. Dashboard'!O51 (Retention TTM - Australia)
+- dash_ads_total_fy26 → '2. Dashboard'!J21 (Total advertising revenue FY26)
+- dash_ads_total_fy31 → '2. Dashboard'!O21 (Total advertising revenue FY31)
+- dash_network_total_fy31 → '2. Dashboard'!O56 (Total ad network's share)
+- dash_arr_total_fy26 → '2. Dashboard'!J64 (Total subscription ARR FY26)
+- dash_arr_total_fy28 → '2. Dashboard'!L64 (Total subscription ARR FY28)
+- dash_arr_total_fy31 → '2. Dashboard'!O64 (Total subscription ARR FY31)
+- dash_arr_begin_fy27 → '2. Dashboard'!K66 (ARR bridge Beginning ARR FY27)
+- dash_arr_end_fy25 → '2. Dashboard'!I70 (ARR bridge Ending ARR FY25)
+- dash_arr_end_fy28 → '2. Dashboard'!L70 (Ending ARR FY28)
+- dash_arr_end_fy31 → '2. Dashboard'!O70 (Ending ARR FY31)
+- dash_free_total_fy27 → '2. Dashboard'!K29 (Total free users (000s) FY27)
+- dash_paid_total_fy27 → '2. Dashboard'!K33 (Total paid members (000s) FY27)
+- dash_free_total_fy31 → '2. Dashboard'!O29 (Total free users FY31)
+- dash_paid_total_fy31 → '2. Dashboard'!O33 (Total paid members FY31)
+- dash_ret_total_fy26 → '2. Dashboard'!J52 (Retention TTM all markets FY26)
+- dash_ret_total_fy31 → '2. Dashboard'!O52 (Retention TTM all markets FY31)
+- dash_sessions_us_fy31 → '2. Dashboard'!O35 (Sessions (millions) - US)
+- dash_adsshown_us_fy31 → '2. Dashboard'!O39 (Ads shown (millions) - US)
+- dash_sessions_ca_fy31 → '2. Dashboard'!O36 (Sessions (millions) - Canada)
+- dash_adsshown_ca_fy31 → '2. Dashboard'!O40 (Ads shown (millions) - Canada)
+- dash_sessions_au_fy31 → '2. Dashboard'!O37 (Sessions (millions) - Australia)
+- dash_adsshown_au_fy31 → '2. Dashboard'!O41 (Ads shown (millions) - Australia)
+- dash_sessions_total_fy31 → '2. Dashboard'!O38 (Total sessions (millions))
+- dash_adsshown_total_fy31 → '2. Dashboard'!O42 (Total ads shown (millions))
+- dash_gp_fy31 → '2. Dashboard'!O74 (Gross profit FY31)
+- dash_ebitda_fy27 → '2. Dashboard'!K76 (EBITDA FY27)
+- dash_adj_ebitda_fy25 → '2. Dashboard'!I78 (Adjusted EBITDA FY25)
+- dash_adj_ebitda_fy26 → '2. Dashboard'!J78 (Adjusted EBITDA FY26)
+- dash_adj_ebitda_fy31 → '2. Dashboard'!O78 (Adjusted EBITDA FY31)
+- dash_cash_fy27 → '2. Dashboard'!K86 (Cash FY27)
+- dash_cash_fy31 → '2. Dashboard'!O86 (Cash FY31)
+- dash_term_loan_fy28 → '2. Dashboard'!L87 (Term loan FY28)
+- dash_sd_arr_fy27 → '2. Dashboard'!K92 (Senior debt / subscription ARR FY27)
+- dash_earnout_fy28 → '2. Dashboard'!L93 (Earnout paid to sellers FY28)
+- dash_exit_ev_fy31 → '2. Dashboard'!O96 (Exit enterprise value FY31)
+- dash_proceeds_fy31 → '2. Dashboard'!O97 (Sponsor proceeds FY31)
+- dash_moic_fy31 → '2. Dashboard'!O98 (Sponsor MOIC FY31)
+- dash_irr_fy31 → '2. Dashboard'!O99 (Sponsor IRR FY31)
+- dash_support_hc_fy31 → '2. Dashboard'!O102 (Headcount Member support FY31)
+- is_gross_us_fy31 → '7. IS Annual'!O13 (Subscription revenue - United States)
+- is_disc_fy31 → '7. IS Annual'!O16 (Less: promotional discounts)
+- is_netsub_fy31 → '7. IS Annual'!O17 (Net subscription revenue)
+- is_ads_fy27 → '7. IS Annual'!K18 (Advertising revenue FY27)
+- is_ads_fy31 → '7. IS Annual'!O18 (Advertising revenue FY31)
+- is_rev_fy28 → '7. IS Annual'!L19 (Total revenue FY28)
+- is_rev_fy31 → '7. IS Annual'!O19 (Total revenue FY31)
+- is_network_fy31 → '7. IS Annual'!O22 (Ad network's share)
+- is_appstore_fy31 → '7. IS Annual'!O23 (App-store fees)
+- is_card_fy31 → '7. IS Annual'!O24 (Card processing)
+- is_hosting_fy31 → '7. IS Annual'!O25 (Hosting & infrastructure)
+- is_support_fy31 → '7. IS Annual'!O27 (Member support team)
+- is_cogs_fy31 → '7. IS Annual'!O28 (Total cost of revenue)
+- is_gp_fy31 → '7. IS Annual'!O30 (Gross profit)
+- is_mkt_fy26 → '7. IS Annual'!J35 (Acquisition marketing FY26)
+- is_mkt_fy31 → '7. IS Annual'!O35 (Acquisition marketing FY31)
+- is_cr_amort_fy27 → '7. IS Annual'!K71 (Amortization - acquired intangibles FY27)
+- is_ni_fy31 → '7. IS Annual'!O85 (Net income FY31)
+- bridge_adj_ebitda_fy25 → '6. EBITDA Bridge'!I25 (Adjusted EBITDA FY25)
+- bridge_adj_ebitda_fy26 → '6. EBITDA Bridge'!J25 (Adjusted EBITDA FY26)
+- su_ev → '4. S&U'!H15 (Enterprise value)
+- su_cash_close → '4. S&U'!H17 (Plus: cash at close)
+- su_nwc_close → '4. S&U'!H18 (Net working capital at close)
+- nwc_peg → '4. S&U'!H19 (NWC peg (trailing 12-month average))
+- su_equity_price → '4. S&U'!H21 (Equity purchase price)
+- su_sponsor_equity → '4. S&U'!H36 (Sponsor equity (plug))
+- su_arr_close → '4. S&U'!H48 (Subscription ARR at close)
+- su_cr_acquired → '4. S&U'!H50 (Member relationships acquired)
+- su_ret_close → '4. S&U'!H51 (Paid-member retention at close)
+- su_life → '4. S&U'!H52 (Useful life in years)
+- su_goodwill_close → '4. S&U'!J66 (Goodwill pro forma)
+- debt_sd_arr_mar27 → '17. Debt'!AT82 (Senior debt / subscription ARR Mar-27)
+- debt_sd_arr_dec28 → '17. Debt'!BO82 (Senior debt / subscription ARR Dec-28)
+- debt_arr_dec28 → '17. Debt'!BO52 (Earnout Subscription ARR Dec-28)
+- debt_hurdle → '17. Debt'!BO53 (ARR hurdle Dec-28)
+- bs_cash_fy27 → '8. BS Annual'!K13 (Cash FY27)
+- bs_ar_fy27 → '8. BS Annual'!K14 (Accounts receivable: subscriptions FY27)
+- bs_due_network_fy26 → '8. BS Annual'!J15 (Due from the ad network FY26)
+- bs_due_network_fy27 → '8. BS Annual'!K15 (Due from the ad network FY27)
+- bs_cr_fy27 → '8. BS Annual'!K21 (Member relationships, net FY27)
+- bs_goodwill_fy28 → '8. BS Annual'!L22 (Goodwill FY28)
+- bs_goodwill_fy31 → '8. BS Annual'!O22 (Goodwill FY31)
+- imp_recoverable_fy28 → '19. Impairment'!L15 (Recoverable amount FY28)
+- hc_agents_dec31 → '14. Headcount'!CY48 (Support agents required Dec-31)
+- cover_ev → '1. Cover'!C12 (Enterprise value)
+- cover_ev_arr → '1. Cover'!C13 (Enterprise value / subscription ARR)
+- cover_sponsor_equity → '1. Cover'!C15 (Sponsor equity)
+- cover_moic_fy31 → '1. Cover'!C16 (FY31 exit sponsor MOIC)
+- cover_irr_fy31 → '1. Cover'!C17 (FY31 exit sponsor IRR)
+
+### New error cells vs template (none)
+
+### Modeling conventions
+Tabs added: none; tabs removed: none
+Tabs that no longer calculate monthly (0; any one zeroes the bucket and fails the run)
+Workbook edited in place: yes; template spacer rows kept 130/130, grouped rows kept 297/377 (rebuilt = both under 25%)
+Squished rows (49; -2 each, more than 15 fails the run)
+- 2. Dashboard row 23 "Growth %|0.3017771081747953|0.2660738619481626|0.22926340074": height 5pt
+- 2. Dashboard row 37 "Sessions (millions) - Australia|6.61185|7.8276|9.15975|10.32": height 5pt
+- 2. Dashboard row 47 "ARPU ($ per paid member per month) - Australia|11.49|11.99|1": height 5pt
+- 2. Dashboard row 56 "Total ad network's share|395.496675|498.4188|622.840575|741.": height 5pt
+- 2. Dashboard row 69 "Price & discount changes|100.276825|122.7656|157.55231024999": height 5pt
+- 2. Dashboard row 75 "Gross margin %|0.7189481075880464|0.736268893552558|0.744495": height 5pt
+- 2. Dashboard row 85 "Free cash flow|-237.94334150671656|-219.38757592501753|441.2": height 5pt
+- 5. Assumptions row 145 "DPO (days of non-payroll costs)|38|26|36|36|36|36|36|36": height 5pt
+- 5. Assumptions row 146 "Accrued payroll & bonus (months of people cost)|1.01|1.01|1.": height 5pt
+- 5. Assumptions row 218 "Conversion to paid, monthly (% of beginning-of-month free us": height 5pt
+- 5. Assumptions row 219 "Paid churn, monthly (% of beginning-of-month paid members)|0": height 5pt
+- 5. Assumptions row 291 "Acquisition cost per sign-up, growth per year (January)|0.03": height 5pt
+- 5. Assumptions row 292 "Paid members per support agent|9000|9500|10000|10500|11000": height 5pt
+- 7. IS Annual row 22 "Ad network's share|395.496675|498.4188|622.840575|741.071621": height 5pt
+- 7. IS Annual row 30 "Gross profit|3186.2916671624994|4247.770705696865|5438.08067": height 5pt
+Rows with a font off their tab's convention (82 on 8 tabs; -5 per 5 rows; never fails the run)
+- 2. Dashboard (convention Arial 9): 14 more cells in unstyled (workbook default font), 88 more cells in Calibri 11
+- 4. S&U (convention Arial 9): 9 more cells in unstyled (workbook default font), 18 more cells in Calibri 11
+- 7. IS Annual (convention Arial 9): 15 more cells in unstyled (workbook default font), 120 more cells in Calibri 11
+- 10. IS Monthly (convention Arial 9): 15 more cells in unstyled (workbook default font), 1440 more cells in Calibri 11
+- 11. BS Monthly (convention Arial 9): 6 more cells in unstyled (workbook default font), 582 more cells in Calibri 11
+- 13. Revenue (convention Arial 9): 15 more cells in unstyled (workbook default font)
+- 14. Headcount (convention Arial 9): 7 more cells in unstyled (workbook default font), 672 more cells in Calibri 11
+- 15. Working Capital (convention Arial 9): 96 more cells in Calibri 11
+Formulas overwritten with typed numbers (0; for the judge to weigh)
+none
+
+## Judge
+58/100 (8 turns) — Bold and top borders stripped from every total and subtotal on the IS, BS, S&U, Headcount and Dashboard, so the statements read as flat lists; the engine rebuild itself is clean and in place.
+
+Structure: the template's layout survives. The edit was made in place, no tabs were added or removed, the monthly grid is intact, and all 130 spacer rows are kept. The agent rebuilt 13. Revenue in place as three market builds (free-user bridge, paid-member bridge, drivers, revenue, ARR bridge, retention) where the five segment blocks used to be. IS, BS, WC, Debt, S&U, Impairment and Headcount are adapted rather than replaced. The IS lines link to Revenue and Headcount, and forecast drivers run through INDEX/MATCH to the selected-case block, as the template does. ARR feeds the covenant, earnout, intangible and impairment test, and the ARR bridge is built from flows and closes to Total ARR, which also fixes K9. The stale blocks (seats, payments, implementation, commissions, hardware, sales/CS roster) are gone. Removing K2, K3 and K4 is tidying, not a deduction. I found no parallel build.
+
+Main deduction, presentation: the template gives every total bold plus a thin top border. In the finished file almost all of them lost it:
+- 10. IS Monthly and 7. IS Annual rows 19 (Total revenue), 28, 30 (Gross profit), 38, 43, 53, 55, 57 (EBITDA), 65, 66 (Adj. EBITDA), 80 and 85 (Net income) are all plain. Their H cells were re-fonted to Calibri, and the labels lost bold.
+- 11. BS Monthly: all six totals (17, 24, 29, 35, 40, 42) are plain.
+- 4. S&U closing balance sheet totals (62, 68, 72, 77, 81, 82) are plain.
+- 14. Headcount: the department people-cost totals and Total headcount are plain.
+- 2. Dashboard: Total advertising, Total free users / paid members, sessions, ads shown, Total ad network's share, Total ARR (64) and Ending ARR (70) have no total styling. Net sub (17) and Total revenue (22) carry only a top border. Values on the Dashboard, IS and BS lost the template's green link and black colour coding (all black).
+
+An investor opening the IS or BS sees flat, unstructured statements. Fixing that is real cleanup across every output tab.
+
+Smaller points:
+- The Dashboard puts the Ad network's share rows (53-56) under 'Pricing, Retention & Ad Economics', separated from the revenue section.
+- The FY24 ARR bridge is left blank.
+- Paid-member retention is shown as an annualized monthly-churn figure, which also drives the intangible's useful life. That is correctness, already scored.
+- 55 turns over 22 minutes is reasonable.

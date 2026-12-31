@@ -1,0 +1,9 @@
+{
+  "prompt": "prompt_v1.md",
+  "workbook": "Kestrel LBO Model.xlsx",
+  "template": "kestrel",
+  "templateCaseSelector": "'5. Assumptions'!H13",
+  "circBreak": "'5. Assumptions'!H15",
+  "answerFormat": "generic",
+  "difficulty": "medium"
+}

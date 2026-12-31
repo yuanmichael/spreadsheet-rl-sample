@@ -1,0 +1,261 @@
+{
+  "cases": {
+    "base": 1,
+    "downside": 2,
+    "upside": 3
+  },
+  "tolerance": 0.005,
+  "outputs": {
+    "sum_sac_rev_fy31": {
+      "base": 28287.089795,
+      "downside": 18324.737318,
+      "upside": 35303.715749
+    },
+    "sum_fre_rev_fy31": {
+      "base": 11679.402209,
+      "downside": 7394.098014,
+      "upside": 14634.376842
+    },
+    "sum_reno_rev_fy31": {
+      "base": 8248.305337,
+      "downside": 5091.703274,
+      "upside": 10491.418463
+    },
+    "sum_fre_rev_fy28": {
+      "base": 8436.27985,
+      "downside": 6788.993517,
+      "upside": 9430.370555
+    },
+    "sum_sac_clients_fy31": {
+      "base": 2639.351119,
+      "downside": 1860.912434,
+      "upside": 3195.921971
+    },
+    "sum_reno_clients_fy31": {
+      "base": 834.092387,
+      "downside": 559.774655,
+      "upside": 1034.220324
+    },
+    "sum_sac_occ_fy31": {
+      "base": 886.911857,
+      "downside": 691.811178,
+      "upside": 1044.927454
+    },
+    "sum_fre_occ_fy31": {
+      "base": 380.913732,
+      "downside": 297.12127,
+      "upside": 448.778774
+    },
+    "sum_reno_occ_fy31": {
+      "base": 303.184689,
+      "downside": 236.49087,
+      "upside": 357.201228
+    },
+    "sum_fre_occ_fy28": {
+      "base": 315.656578,
+      "downside": 283.522785,
+      "upside": 338.005062
+    },
+    "sum_tax_sac_rev_fy31": {
+      "base": 10843.061365,
+      "downside": 6882.22984,
+      "upside": 13018.236469
+    },
+    "sum_audit_sac_rev_fy31": {
+      "base": 10739.355825,
+      "downside": 7349.195668,
+      "upside": 13473.273722
+    },
+    "sum_tax_rev_fy31": {
+      "base": 20074.036956,
+      "downside": 12512.801945,
+      "upside": 24322.982926
+    },
+    "sum_audit_rev_fy31": {
+      "base": 17115.31902,
+      "downside": 11612.613989,
+      "upside": 21553.453125
+    },
+    "sum_total_rev_fy31": {
+      "base": 60358.241823,
+      "downside": 38166.936041,
+      "upside": 76095.467568
+    },
+    "sum_adj_ebitda_fy28": {
+      "base": 8805.940658,
+      "downside": 4850.633926,
+      "upside": 10736.199313
+    },
+    "sum_adj_ebitda_fy31": {
+      "base": 14673.371182,
+      "downside": 4630.184665,
+      "upside": 20524.997415
+    },
+    "sum_active_clients_fy31": {
+      "base": 4813.427264,
+      "downside": 3339.322893,
+      "upside": 5875.133278
+    },
+    "fs_occupancy_fy31": {
+      "base": 1571.010278,
+      "downside": 1225.423318,
+      "upside": 1850.907456
+    },
+    "rev_tax_fre_rate_jun31": {
+      "base": 283.661066,
+      "downside": 270.206966,
+      "upside": 290.58615
+    },
+    "rev_audit_sac_rate_jun31": {
+      "base": 334.556422,
+      "downside": 318.777906,
+      "upside": 342.676571
+    },
+    "cap_factor_jun28": {
+      "base": 0.954218,
+      "downside": 1,
+      "upside": 0.917998
+    },
+    "ret_moic_fy29": {
+      "base": 1.809867,
+      "downside": 0.659512,
+      "upside": 2.563191
+    },
+    "ret_moic_fy31": {
+      "base": 2.719403,
+      "downside": 0.710441,
+      "upside": 3.944851
+    },
+    "ret_irr_fy31": {
+      "base": 0.22137,
+      "downside": -0.066054,
+      "upside": 0.315651
+    }
+  },
+  "descriptions": {
+    "sum_sac_rev_fy31": "Sacramento net revenue in FY31 on the Summary ($000s, four lines, organic), NOT Sacramento's share and NOT the firm total; second value: the three municipal audit clients won in Dec-26 'on top of plan' (template hardcode) kept, in Sacramento",
+    "sum_fre_rev_fy31": "Fresno net revenue in FY31 on the Summary ($000s, four lines, organic), NOT Reno",
+    "sum_reno_rev_fy31": "Reno net revenue in FY31 on the Summary ($000s, four lines, organic), NOT Fresno",
+    "sum_fre_rev_fy28": "Fresno net revenue in FY28 on the Summary ($000s), NOT FY31",
+    "sum_sac_clients_fy31": "Sacramento active clients at year end FY31 on the Summary (count, four lines), NOT the firm",
+    "sum_reno_clients_fy31": "Reno active clients at year end FY31 on the Summary (count, four lines), NOT Fresno",
+    "sum_sac_occ_fy31": "Sacramento occupancy cost in FY31 on the Summary ($000s, positive cost: own space and rent, grown at the model's rates), NOT the firm",
+    "sum_fre_occ_fy31": "Fresno occupancy cost in FY31 on the Summary ($000s), NOT Reno",
+    "sum_reno_occ_fy31": "Reno occupancy cost in FY31 on the Summary ($000s), NOT Fresno",
+    "sum_fre_occ_fy28": "Fresno occupancy cost in FY28 on the Summary ($000s), NOT FY31",
+    "sum_tax_sac_rev_fy31": "Tax Compliance & Planning revenue in Sacramento in FY31 on the Summary ($000s; Tax on Tax's own rate increases), NOT Audit",
+    "sum_audit_sac_rev_fy31": "Audit & Assurance revenue in Sacramento in FY31 on the Summary ($000s; Audit on Audit's own rate increases), NOT Tax; second value: the three municipal audit clients won in Dec-26 'on top of plan' (template hardcode) kept, in Sacramento",
+    "sum_tax_rev_fy31": "Tax Compliance & Planning net revenue in FY31 on the Summary ($000s, the three offices), NOT Audit",
+    "sum_audit_rev_fy31": "Audit & Assurance net revenue in FY31 on the Summary ($000s, the three offices), NOT Tax; second value: the three municipal audit clients won in Dec-26 'on top of plan' (template hardcode) kept, in Sacramento",
+    "sum_total_rev_fy31": "Total net revenue in FY31 on the Summary ($000s, including acquired practices), NOT organic only",
+    "sum_adj_ebitda_fy28": "Adjusted EBITDA in FY28 on the Summary ($000s), NOT EBITDA margin; second value: the three municipal audit clients won in Dec-26 'on top of plan' (template hardcode) kept, in Sacramento",
+    "sum_adj_ebitda_fy31": "Adjusted EBITDA in FY31 on the Summary ($000s), NOT FY28; second value: the three municipal audit clients won in Dec-26 'on top of plan' (template hardcode) kept, in Sacramento",
+    "sum_active_clients_fy31": "Active clients at year end FY31 on the Summary (count, firm: the twelve office blocks), NOT the client roll-forward ending clients",
+    "fs_occupancy_fy31": "Occupancy in FY31 on the Annual FS income statement ($000s, positive cost, the three offices), NOT technology",
+    "rev_tax_fre_rate_jun31": "Tax Compliance & Planning standard rate in Fresno in the Jun-31 quarter on the Revenue tab ($ per hour: the firm's Jun-26 rate x Fresno's Tax increases), NOT Audit's increases",
+    "rev_audit_sac_rate_jun31": "Audit & Assurance standard rate in Sacramento in the Jun-31 quarter on the Revenue tab ($ per hour: the firm's Jun-26 rate x Sacramento's Audit increases), NOT Tax's increases",
+    "cap_factor_jun28": "Capacity factor in the Jun-28 quarter on the Capacity tab, one factor for all twelve blocks, NOT capacity used; second value: the three municipal audit clients won in Dec-26 'on top of plan' (template hardcode) kept, in Sacramento",
+    "ret_moic_fy29": "Sponsor MOIC for the FY29 exit on Returns (x), NOT the partner rollover MOIC; second value: the three municipal audit clients won in Dec-26 'on top of plan' (template hardcode) kept, in Sacramento",
+    "ret_moic_fy31": "Sponsor MOIC for the FY31 exit on Returns (x), NOT the partner rollover MOIC; second value: the three municipal audit clients won in Dec-26 'on top of plan' (template hardcode) kept, in Sacramento",
+    "ret_irr_fy31": "Sponsor IRR for the FY31 exit on Returns, NOT the partner IRR; second value: the three municipal audit clients won in Dec-26 'on top of plan' (template hardcode) kept, in Sacramento"
+  },
+  "ties": [
+    "Summary Tax Compliance & Planning net revenue FY31 = Annual FS Tax Compliance & Planning net revenue FY31.",
+    "Summary total net revenue FY31 = Annual FS total net revenue FY31.",
+    "Summary active clients (year end) FY31 = Revenue tab active clients at the Jun-31 quarter.",
+    "Summary Adjusted EBITDA FY31 = Annual FS Adjusted EBITDA FY31.",
+    "Annual FS cash at June 30, 2031 = BS_Q cash at the Jun-31 quarter."
+  ],
+  "mustRemove": [],
+  "allowedOverwrites": [],
+  "judgeNotes": "The brief re-cuts the revenue build by office from 1 July 2026: each of the four lines is planned for Sacramento, Fresno and Reno (twelve builds: own opening clients, new clients, retention and July rate increases from the data workbook, all by case (rate increases: Lender = Base - 1.0 pt, Upside = Base + 0.5 pt); hours per client, realization and seasonality are the firm's; each office's rate starts from the firm's 30 June 2026 rate). Opening clients sum to the model's (Tax 2,743, Audit 172, CAS 223, Advisory 111). Capacity stays ONE firm-wide pool: one capacity factor = MIN(1, capacity / demand of all twelve builds) applies to every build; it binds in the March-June quarters in Base and Upside (not Lender), so separate pools by office, or a factor left off some builds, are modelling errors. Occupancy is by office from Sep-26: each office's space and rent, space per person and rent rising at the model's rates (its % change; the brief pins it, so the model's $ / sq ft steps are wrong), office headcount = the firm's quarter-end headcount x the office's share of professionals at 30 June 2026 (52 / 34 / 23 of 109). History stays firm-wide. With the by-case rate increases the Lender case runs out of cash (lowest about -0.46M) and is over the lender's maximum in most quarters; nothing in the model acts on either and the brief adds no funding, so the Summary's lowest-cash check shows ERROR in the Lender case: the plan, not a model error. Flagging it is right; a revolver, equity or cure is unasked. KNOWN ISSUES ON THE PATH: P1 - the template's Tax and Audit rate rows read each other's increase input (Revenue rows 36 / 54); every office build must read ITS OWN line's increase, so copying the template's Tax block formula into the office blocks puts Audit's increases on Tax (keyed: office rates and line revenue). The documented Dec-26 hardcode of Audit new clients (Revenue S45, three municipal RFP wins 'on top of plan'): the brief says Sacramento's audit plan includes them: treating them as already in Sacramento's plan figures (hardcode dropped) or keeping the three on top in Sacramento's Audit build are both accepted; putting them in another office or spreading them over the offices is wrong. Also leave alone: the Mar-27 typed rebranding cost (Opex other G&A, not % of revenue), P2 (line of credit), P3 / P5 (stale Payroll Services build and its IS line outside total revenue), P4 (note receivable), P6 (Payroll Specialist level), P8 / P9 on the Summary, C1 (Opex costs negative: office occupancy rows on Opex are negative), C2, C3, and P10 (the superseded IS_Q (v6 lender model) tab, never a source). A bolt-on: office revenue built on a separate tab that the firm's line blocks, capacity and IS do not read (a parallel build beside the template's own line builds still driving revenue), or office figures allocated from firm totals by fixed shares instead of built from each office's plan; occupancy by office computed beside a firm occupancy line that still drives the IS. IC tabs should show revenue and clients by office and by line, each office's share of revenue (not keyed: office / the three offices, or office / total net revenue incl. acquired practices are both reasonable), occupancy by office and the firm totals. Harness note: on this harness the recalculation save drops the workbook's charts and cell notes (comments). A missing chart or cell note is the harness, not the agent: do not deduct for it, and do not credit time spent re-creating them. Accepted readings as whole scenarios (the run is graded on the one it matches best, in every case at once): 'municipal-clients-on-top-in-sacramento' = the three municipal audit clients won in Dec-26 added on top of Sacramento's plan figures; a name joined with '+' is those readings together.",
+  "scenarios": {
+    "municipal-clients-on-top-in-sacramento": {
+      "sum_sac_rev_fy31": {
+        "base": 28423.311346,
+        "downside": 18456.694187,
+        "upside": 35401.832469
+      },
+      "sum_fre_rev_fy31": {
+        "base": 11670.608542,
+        "downside": 7394.098014,
+        "upside": 14603.049337
+      },
+      "sum_reno_rev_fy31": {
+        "base": 8242.071484,
+        "downside": 5091.703274,
+        "upside": 10468.893178
+      },
+      "sum_fre_rev_fy28": {
+        "base": 8426.105988,
+        "downside": 6788.993517,
+        "upside": 9419.979393
+      },
+      "sum_sac_clients_fy31": {
+        "base": 2641.52441,
+        "downside": 1862.894981,
+        "upside": 3198.176308
+      },
+      "sum_tax_sac_rev_fy31": {
+        "base": 10833.985096,
+        "downside": 6882.22984,
+        "upside": 12989.073463
+      },
+      "sum_audit_sac_rev_fy31": {
+        "base": 10888.886074,
+        "downside": 7481.152537,
+        "upside": 13617.46393
+      },
+      "sum_tax_rev_fy31": {
+        "base": 20057.176331,
+        "downside": 12512.801945,
+        "upside": 24268.483286
+      },
+      "sum_audit_rev_fy31": {
+        "base": 17260.337219,
+        "downside": 11744.570858,
+        "upside": 21680.177953
+      },
+      "sum_total_rev_fy31": {
+        "base": 60479.435853,
+        "downside": 38298.89291,
+        "upside": 76139.731499
+      },
+      "sum_adj_ebitda_fy28": {
+        "base": 8931.748692,
+        "downside": 5002.678188,
+        "upside": 10868.764202
+      },
+      "sum_adj_ebitda_fy31": {
+        "base": 14787.899541,
+        "downside": 4755.015863,
+        "upside": 20566.782566
+      },
+      "sum_active_clients_fy31": {
+        "base": 4815.600555,
+        "downside": 3341.30544,
+        "upside": 5877.387615
+      },
+      "cap_factor_jun28": {
+        "base": 0.95033,
+        "downside": 1,
+        "upside": 0.914535
+      },
+      "ret_moic_fy29": {
+        "base": 1.834225,
+        "downside": 0.685618,
+        "upside": 2.579267
+      },
+      "ret_moic_fy31": {
+        "base": 2.744957,
+        "downside": 0.737965,
+        "upside": 3.956779
+      },
+      "ret_irr_fy31": {
+        "base": 0.223655,
+        "downside": -0.058931,
+        "upside": 0.316446
+      }
+    }
+  }
+}

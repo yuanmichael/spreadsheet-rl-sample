@@ -1,0 +1,9 @@
+{
+  "prompt": "prompt_v1.md",
+  "workbook": "Proton Accounting Model.xlsx",
+  "template": "proton",
+  "templateCaseSelector": "Inputs!F11",
+  "circBreak": "Inputs!F13",
+  "answerFormat": "generic",
+  "difficulty": "hard"
+}

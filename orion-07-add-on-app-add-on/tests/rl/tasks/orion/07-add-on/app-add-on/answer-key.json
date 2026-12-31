@@ -1,0 +1,155 @@
+{
+  "cases": {
+    "base": 1,
+    "downside": 2,
+    "upside": 3
+  },
+  "tolerance": 0.005,
+  "outputs": {
+    "addon_purchase_price": {
+      "base": 855576,
+      "downside": 855576,
+      "upside": 855576
+    },
+    "subscribers_dec_2028": {
+      "base": 6160.924726326655,
+      "downside": 5069.609343168001,
+      "upside": 7154.761823507906
+    },
+    "consumer_net_revenue_2028": {
+      "base": 216890.63909807205,
+      "downside": 196314.97674900515,
+      "upside": 235189.44084797968
+    },
+    "consumer_net_revenue_2029": {
+      "base": 447611.46148176887,
+      "downside": 318078.30218195333,
+      "upside": 574447.5762027377
+    },
+    "consumer_paid_media_2029": {
+      "base": 144000,
+      "downside": 108000,
+      "upside": 176400
+    },
+    "ddtl_interest_2029": {
+      "base": 70979.025,
+      "downside": 71250,
+      "upside": 71250
+    },
+    "ebitda_2029": {
+      "base": 631013.3005678649,
+      "downside": 178503.21969089098,
+      "upside": 838758.9826778229
+    },
+    "net_income_2029": {
+      "base": 515231.53352243576,
+      "downside": 98672.96211561974,
+      "upside": 706108.2640635971
+    },
+    "leverage_sep_2028": {
+      "base": 1.615904816507923,
+      "downside": 1.8800242571041645,
+      "upside": 1.5355035601519411
+    },
+    "leverage_dec_2029": {
+      "base": 1.4303834221274834,
+      "downside": 1.8456423724258635,
+      "upside": 1.2945292770078134
+    },
+    "cash_dec_2028": {
+      "base": 1295151.0038318618,
+      "downside": 1148637.9010767776,
+      "upside": 1473903.504554746
+    },
+    "cash_dec_2030": {
+      "base": 2586401.223093159,
+      "downside": 1440191.8262633132,
+      "upside": 3289660.1324605416
+    },
+    "software_arr_dec_2030": {
+      "base": 3075178.99601165,
+      "downside": 2392900.3438653736,
+      "upside": 3331594.6080285334
+    },
+    "consumer_annualized_net_revenue_dec_2030": {
+      "base": 463096.3577626379,
+      "downside": 248382.80056026625,
+      "upside": 706002.9864029689
+    },
+    "tev_2030": {
+      "base": 18302773.551351987,
+      "downside": 9120299.605209606,
+      "upside": 20441779.303365838
+    },
+    "sponsor_moic_2028": {
+      "base": 1.9237728366679259,
+      "downside": 0.8148429978811366,
+      "upside": 2.0940352203156523
+    },
+    "sponsor_moic_2029": {
+      "base": 2.4976796358375735,
+      "downside": 0.9552590140063193,
+      "upside": 2.809360392137695
+    },
+    "sponsor_moic_2030": {
+      "base": 2.966516242585223,
+      "downside": 1.088164711448376,
+      "upside": 3.4659012720383924
+    },
+    "sponsor_irr_2030": {
+      "base": 0.3121421114768284,
+      "downside": 0.021333037491709037,
+      "upside": 0.3641485818106125
+    }
+  },
+  "inputs": {
+    "acquired_subscribers": [
+      6000
+    ],
+    "list_price_monthly": [
+      6.99
+    ],
+    "store_share": [
+      0.15
+    ],
+    "ddtl_amount": [
+      750000
+    ],
+    "ddtl_spread": [
+      0.06
+    ],
+    "consumer_exit_multiple": [
+      3.0
+    ]
+  },
+  "mustRemove": [],
+  "allowedOverwrites": [],
+  "judgeNotes": "In scope: the consumer app as its own monthly block (subscriber bridge with Jul-28 owned and Beginning Jul-28 = 6,000, revenue on average subscribers net of the 15% store share, paid media = new x CAC, hosting per average subscriber), kept OUT of software MRR/ARR, commissions, every %-of-revenue cost line and every %-of-revenue / DSO / DPO balance-sheet line (the template multiplies ~25 cost lines and AR by Total Revenue, so the app needs its own revenue line outside that base); purchase price paid in cash Jul-28 with goodwill = price, not amortized; the NEW delayed-draw term loan ($750k drawn Jul-28, cash interest SOFR + 6% on start-of-month balance from Aug-28, repaid at exit) with its interest on the P&L and tax at 8% of pre-tax income (fixes the template's interest-never-on-P&L / tax-on-EBIT issues, which the brief only hints at); the amended covenant (Funded Debt incl. the new loan / Total ARR incl. 12x the month's consumer net revenue, quarterly from Sep-28, 2.00x; no breach in any case); sum-of-parts exit TEV with debt incl. the new loan; IC tabs (Summary / Model_Output) following. Template quirk: the Debt tab section labelled 'Boundary Street DDTL' is the EXISTING term loan, NOT the new delayed-draw loan. Out of scope / must stay: the existing term loan's booking (PIK as financing cash, no P&L interest for it), operating inputs and opex %s, equity terms and the sponsor step-up. Pre-existing issues to leave: Cash Flow Annual vs BS cash gap, Summary ARR bridge vs ACV ARR, IRR K-column #NUM!, Downside's negative monthly EBITDA before the app. Showing store fees as a cost line instead of netting them changes Total Revenue but not EBITDA (revenue-reporting craft only).",
+  "descriptions": {
+    "addon_purchase_price": "purchase price of the consumer app add-on (= goodwill added by the deal, 2.0x annualized net revenue at close), NOT total balance-sheet goodwill",
+    "subscribers_dec_2028": "consumer app paying subscribers at the END of Dec-28 (ending count), NOT the month's average subscribers",
+    "consumer_net_revenue_2028": "consumer app revenue NET of the 15% app-store share, calendar 2028 (Jul-Dec 2028 only), NOT gross billings and NOT total company revenue",
+    "consumer_net_revenue_2029": "consumer app revenue NET of the 15% app-store share, FY2029, NOT gross billings and NOT total company revenue",
+    "consumer_paid_media_2029": "consumer app paid media (new subscribers x paid media per new subscriber), FY2029; NOT hosting, NOT total marketing",
+    "ddtl_interest_2029": "cash interest on the NEW delayed-draw term loan ($750k), FY2029; NOT the existing term loan (labelled 'Boundary Street DDTL' on the Debt tab) and NOT its PIK",
+    "ebitda_2029": "company (Adj.) EBITDA FY2029 including the consumer app, NOT the app's EBITDA alone",
+    "net_income_2029": "company net income FY2029 (after the new loan's interest and 8% state tax on pre-tax income)",
+    "leverage_sep_2028": "Total Leverage ratio at the 30 Sep 2028 test: Funded Debt (existing term loan incl. PIK + new delayed-draw loan) / Total ARR (12 x software MRR + 12 x that month's consumer net revenue)",
+    "leverage_dec_2029": "Total Leverage ratio at the 31 Dec 2029 test: Funded Debt (existing term loan incl. PIK + new delayed-draw loan) / Total ARR (12 x software MRR + 12 x that month's consumer net revenue)",
+    "cash_dec_2028": "balance-sheet cash at 31 Dec 2028",
+    "cash_dec_2030": "balance-sheet cash at 31 Dec 2030",
+    "software_arr_dec_2030": "software ARR at Dec-30 used for the exit (ACV Total ARR, software only), NOT the covenant's Total ARR incl. the app and NOT Summary's Ending Booked ARR",
+    "consumer_annualized_net_revenue_dec_2030": "consumer app run-rate net revenue at Dec-30 = Dec-30 net revenue x 12 (net of store share), NOT calendar 2030 revenue",
+    "tev_2030": "exit TEV for the 31 Dec 2030 exit, sum of parts: software ARR x ARR multiple + 3.0x consumer run-rate net revenue; NOT software EV alone",
+    "sponsor_moic_2028": "sponsor MOIC for the exit at 31 Dec 2028",
+    "sponsor_moic_2029": "sponsor MOIC for the exit at 31 Dec 2029",
+    "sponsor_moic_2030": "sponsor MOIC for the exit at 31 Dec 2030",
+    "sponsor_irr_2030": "sponsor IRR (XIRR) for the exit at 31 Dec 2030",
+    "acquired_subscribers": "paying subscribers acquired at close (typed input)",
+    "list_price_monthly": "consumer app list price per subscriber per month (typed input)",
+    "store_share": "app stores' share of subscriber payments (typed input)",
+    "ddtl_amount": "new delayed-draw term loan principal (typed input), NOT the existing term loan",
+    "ddtl_spread": "new delayed-draw term loan spread over SOFR (typed input)",
+    "consumer_exit_multiple": "exit multiple on the consumer app's run-rate net revenue (typed input)"
+  }
+}

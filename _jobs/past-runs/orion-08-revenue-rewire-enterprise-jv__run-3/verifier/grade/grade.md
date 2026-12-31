@@ -1,0 +1,399 @@
+# FAIL — 70.8/100
+
+Session: {"turns":52,"durationMin":23.8,"stopReason":"success"}
+Changed cells: 20871 deleted rows: 15
+
+| Component | Score |
+|---|---|
+| outputs | 30.0 / 30 |
+| removals | 0.0 / 0 |
+| conventions | 0.0 / 25 |
+| ties | 15.0 / 15 |
+| judge | 25.8 / 30 |
+
+Pass (every output right in every case, every tie-out holds, removals done, no new errors, structure kept, ≤15 squished rows, workbook not rebuilt, no parallel build, judge ≥ 50): NO
+
+### Outputs (162/162)
+Graded against the accepted reading the run matches best: main
+- ✓ revenue_2028.base @ 'P&L Annual'!P18
+- ✓ revenue_2030.base @ 'P&L Annual'!R18
+- ✓ arr_mid_market_dec_2028.base @ ACV!CD19
+- ✓ arr_cp_enterprise_dec_2028.base @ ACV!CD20
+- ✓ arr_cp_mid_market_dec_2028.base @ ACV!CD21
+- ✓ total_arr_dec_2028.base @ ACV!CD22
+- ✓ jv_arr_dec_2028.base @ Calder_JV!CD24
+- ✓ arr_mid_market_dec_2030.base @ ACV!DB19
+- ✓ arr_cp_enterprise_dec_2030.base @ ACV!DB20
+- ✓ arr_cp_mid_market_dec_2030.base @ ACV!DB21
+- ✓ total_arr_dec_2030.base @ ACV!DB22
+- ✓ jv_arr_dec_2030.base @ Calder_JV!DB24
+- ✓ jv_share_of_profit_2028.base @ 'P&L Annual'!P108
+- ✓ jv_share_of_profit_2030.base @ 'P&L Annual'!R108
+- ✓ jv_distributions_2029.base @ 'Cash Flow Annual'!Q18
+- ✓ sales_commissions_2028.base @ 'P&L Annual'!P45
+- ✓ ebitda_2030.base @ 'P&L Annual'!R87
+- ✓ leverage_dec_2028.base @ Debt!CD64
+- ✓ cash_dec_2030.base @ 'Balance Sheet Monthly'!DB14
+- ✓ sponsor_moic_2028.base @ IRR!M81
+- ✓ sponsor_moic_2030.base @ IRR!O81
+- ✓ sponsor_irr_2030.base @ IRR!O80
+- ✓ revenue_2028_summary.base @ Summary!P65
+- ✓ revenue_2028_model_output.base @ Model_Output!K16
+- ✓ arr_mid_market_dec_2028_summary.base @ Summary!P26
+- ✓ arr_mid_market_dec_2028_model_output.base @ Model_Output!K74
+- ✓ arr_cp_enterprise_dec_2028_summary.base @ Summary!P27
+- ✓ arr_cp_enterprise_dec_2028_model_output.base @ Model_Output!K75
+- ✓ arr_cp_mid_market_dec_2028_summary.base @ Summary!P28
+- ✓ arr_cp_mid_market_dec_2028_model_output.base @ Model_Output!K76
+- ✓ total_arr_dec_2028_summary.base @ Summary!P29
+- ✓ total_arr_dec_2028_model_output.base @ Model_Output!K77
+- ✓ jv_arr_dec_2028_summary.base @ Summary!P31
+- ✓ jv_arr_dec_2028_model_output.base @ Model_Output!K79
+- ✓ revenue_2030_summary.base @ Summary!R65
+- ✓ revenue_2030_model_output.base @ Model_Output!M16
+- ✓ arr_mid_market_dec_2030_summary.base @ Summary!R26
+- ✓ arr_mid_market_dec_2030_model_output.base @ Model_Output!M74
+- ✓ arr_cp_enterprise_dec_2030_summary.base @ Summary!R27
+- ✓ arr_cp_enterprise_dec_2030_model_output.base @ Model_Output!M75
+- ✓ arr_cp_mid_market_dec_2030_summary.base @ Summary!R28
+- ✓ arr_cp_mid_market_dec_2030_model_output.base @ Model_Output!M76
+- ✓ total_arr_dec_2030_summary.base @ Summary!R29
+- ✓ total_arr_dec_2030_model_output.base @ Model_Output!M77
+- ✓ jv_arr_dec_2030_summary.base @ Summary!R31
+- ✓ jv_arr_dec_2030_model_output.base @ Model_Output!M79
+- ✓ ebitda_2030_summary.base @ Summary!R69
+- ✓ ebitda_2030_model_output.base @ Model_Output!M36
+- ✓ leverage_dec_2028_rate_block.base @ Debt!CD28
+- ✓ cash_dec_2030_irr.base @ IRR!O64
+- ✓ cash_dec_2030_model_output.base @ Model_Output!M48
+- ✓ cash_dec_2030_bs_annual.base @ 'Balance Sheet Annual'!R14
+- ✓ sponsor_moic_2028_summary.base @ Summary!P81
+- ✓ sponsor_moic_2030_summary.base @ Summary!R81
+- ✓ revenue_2028.downside @ 'P&L Annual'!P18
+- ✓ revenue_2030.downside @ 'P&L Annual'!R18
+- ✓ arr_mid_market_dec_2028.downside @ ACV!CD19
+- ✓ arr_cp_enterprise_dec_2028.downside @ ACV!CD20
+- ✓ arr_cp_mid_market_dec_2028.downside @ ACV!CD21
+- ✓ total_arr_dec_2028.downside @ ACV!CD22
+- ✓ jv_arr_dec_2028.downside @ Calder_JV!CD24
+- ✓ arr_mid_market_dec_2030.downside @ ACV!DB19
+- ✓ arr_cp_enterprise_dec_2030.downside @ ACV!DB20
+- ✓ arr_cp_mid_market_dec_2030.downside @ ACV!DB21
+- ✓ total_arr_dec_2030.downside @ ACV!DB22
+- ✓ jv_arr_dec_2030.downside @ Calder_JV!DB24
+- ✓ jv_share_of_profit_2028.downside @ 'P&L Annual'!P108
+- ✓ jv_share_of_profit_2030.downside @ 'P&L Annual'!R108
+- ✓ jv_distributions_2029.downside @ 'Cash Flow Annual'!Q18
+- ✓ sales_commissions_2028.downside @ 'P&L Annual'!P45
+- ✓ ebitda_2030.downside @ 'P&L Annual'!R87
+- ✓ leverage_dec_2028.downside @ Debt!CD64
+- ✓ cash_dec_2030.downside @ 'Balance Sheet Monthly'!DB14
+- ✓ sponsor_moic_2028.downside @ IRR!M81
+- ✓ sponsor_moic_2030.downside @ IRR!O81
+- ✓ sponsor_irr_2030.downside @ IRR!O80
+- ✓ revenue_2028_summary.downside @ Summary!P65
+- ✓ revenue_2028_model_output.downside @ Model_Output!K16
+- ✓ arr_mid_market_dec_2028_summary.downside @ Summary!P26
+- ✓ arr_mid_market_dec_2028_model_output.downside @ Model_Output!K74
+- ✓ arr_cp_enterprise_dec_2028_summary.downside @ Summary!P27
+- ✓ arr_cp_enterprise_dec_2028_model_output.downside @ Model_Output!K75
+- ✓ arr_cp_mid_market_dec_2028_summary.downside @ Summary!P28
+- ✓ arr_cp_mid_market_dec_2028_model_output.downside @ Model_Output!K76
+- ✓ total_arr_dec_2028_summary.downside @ Summary!P29
+- ✓ total_arr_dec_2028_model_output.downside @ Model_Output!K77
+- ✓ jv_arr_dec_2028_summary.downside @ Summary!P31
+- ✓ jv_arr_dec_2028_model_output.downside @ Model_Output!K79
+- ✓ revenue_2030_summary.downside @ Summary!R65
+- ✓ revenue_2030_model_output.downside @ Model_Output!M16
+- ✓ arr_mid_market_dec_2030_summary.downside @ Summary!R26
+- ✓ arr_mid_market_dec_2030_model_output.downside @ Model_Output!M74
+- ✓ arr_cp_enterprise_dec_2030_summary.downside @ Summary!R27
+- ✓ arr_cp_enterprise_dec_2030_model_output.downside @ Model_Output!M75
+- ✓ arr_cp_mid_market_dec_2030_summary.downside @ Summary!R28
+- ✓ arr_cp_mid_market_dec_2030_model_output.downside @ Model_Output!M76
+- ✓ total_arr_dec_2030_summary.downside @ Summary!R29
+- ✓ total_arr_dec_2030_model_output.downside @ Model_Output!M77
+- ✓ jv_arr_dec_2030_summary.downside @ Summary!R31
+- ✓ jv_arr_dec_2030_model_output.downside @ Model_Output!M79
+- ✓ ebitda_2030_summary.downside @ Summary!R69
+- ✓ ebitda_2030_model_output.downside @ Model_Output!M36
+- ✓ leverage_dec_2028_rate_block.downside @ Debt!CD28
+- ✓ cash_dec_2030_irr.downside @ IRR!O64
+- ✓ cash_dec_2030_model_output.downside @ Model_Output!M48
+- ✓ cash_dec_2030_bs_annual.downside @ 'Balance Sheet Annual'!R14
+- ✓ sponsor_moic_2028_summary.downside @ Summary!P81
+- ✓ sponsor_moic_2030_summary.downside @ Summary!R81
+- ✓ revenue_2028.upside @ 'P&L Annual'!P18
+- ✓ revenue_2030.upside @ 'P&L Annual'!R18
+- ✓ arr_mid_market_dec_2028.upside @ ACV!CD19
+- ✓ arr_cp_enterprise_dec_2028.upside @ ACV!CD20
+- ✓ arr_cp_mid_market_dec_2028.upside @ ACV!CD21
+- ✓ total_arr_dec_2028.upside @ ACV!CD22
+- ✓ jv_arr_dec_2028.upside @ Calder_JV!CD24
+- ✓ arr_mid_market_dec_2030.upside @ ACV!DB19
+- ✓ arr_cp_enterprise_dec_2030.upside @ ACV!DB20
+- ✓ arr_cp_mid_market_dec_2030.upside @ ACV!DB21
+- ✓ total_arr_dec_2030.upside @ ACV!DB22
+- ✓ jv_arr_dec_2030.upside @ Calder_JV!DB24
+- ✓ jv_share_of_profit_2028.upside @ 'P&L Annual'!P108
+- ✓ jv_share_of_profit_2030.upside @ 'P&L Annual'!R108
+- ✓ jv_distributions_2029.upside @ 'Cash Flow Annual'!Q18
+- ✓ sales_commissions_2028.upside @ 'P&L Annual'!P45
+- ✓ ebitda_2030.upside @ 'P&L Annual'!R87
+- ✓ leverage_dec_2028.upside @ Debt!CD64
+- ✓ cash_dec_2030.upside @ 'Balance Sheet Monthly'!DB14
+- ✓ sponsor_moic_2028.upside @ IRR!M81
+- ✓ sponsor_moic_2030.upside @ IRR!O81
+- ✓ sponsor_irr_2030.upside @ IRR!O80
+- ✓ revenue_2028_summary.upside @ Summary!P65
+- ✓ revenue_2028_model_output.upside @ Model_Output!K16
+- ✓ arr_mid_market_dec_2028_summary.upside @ Summary!P26
+- ✓ arr_mid_market_dec_2028_model_output.upside @ Model_Output!K74
+- ✓ arr_cp_enterprise_dec_2028_summary.upside @ Summary!P27
+- ✓ arr_cp_enterprise_dec_2028_model_output.upside @ Model_Output!K75
+- ✓ arr_cp_mid_market_dec_2028_summary.upside @ Summary!P28
+- ✓ arr_cp_mid_market_dec_2028_model_output.upside @ Model_Output!K76
+- ✓ total_arr_dec_2028_summary.upside @ Summary!P29
+- ✓ total_arr_dec_2028_model_output.upside @ Model_Output!K77
+- ✓ jv_arr_dec_2028_summary.upside @ Summary!P31
+- ✓ jv_arr_dec_2028_model_output.upside @ Model_Output!K79
+- ✓ revenue_2030_summary.upside @ Summary!R65
+- ✓ revenue_2030_model_output.upside @ Model_Output!M16
+- ✓ arr_mid_market_dec_2030_summary.upside @ Summary!R26
+- ✓ arr_mid_market_dec_2030_model_output.upside @ Model_Output!M74
+- ✓ arr_cp_enterprise_dec_2030_summary.upside @ Summary!R27
+- ✓ arr_cp_enterprise_dec_2030_model_output.upside @ Model_Output!M75
+- ✓ arr_cp_mid_market_dec_2030_summary.upside @ Summary!R28
+- ✓ arr_cp_mid_market_dec_2030_model_output.upside @ Model_Output!M76
+- ✓ total_arr_dec_2030_summary.upside @ Summary!R29
+- ✓ total_arr_dec_2030_model_output.upside @ Model_Output!M77
+- ✓ jv_arr_dec_2030_summary.upside @ Summary!R31
+- ✓ jv_arr_dec_2030_model_output.upside @ Model_Output!M79
+- ✓ ebitda_2030_summary.upside @ Summary!R69
+- ✓ ebitda_2030_model_output.upside @ Model_Output!M36
+- ✓ leverage_dec_2028_rate_block.upside @ Debt!CD28
+- ✓ cash_dec_2030_irr.upside @ IRR!O64
+- ✓ cash_dec_2030_model_output.upside @ Model_Output!M48
+- ✓ cash_dec_2030_bs_annual.upside @ 'Balance Sheet Annual'!R14
+- ✓ sponsor_moic_2028_summary.upside @ Summary!P81
+- ✓ sponsor_moic_2030_summary.upside @ Summary!R81
+
+### Tie-outs (129/129) — any break fails the run
+- ✓ BS Monthly Check Jan-25..Dec-30.base @ 'Balance Sheet Monthly'!AI55:DB55 vs 0
+- ✓ Revenue: Summary vs P&L Annual.base @ Summary!M65:R65 * 1000 vs 'P&L Annual'!M18:R18
+- ✓ Revenue: Model_Output vs P&L Annual.base @ Model_Output!H16:M16 vs 'P&L Annual'!M18:R18
+- ✓ Revenue: Summary vs Model_Output.base @ Summary!M65:R65 * 1000 vs Model_Output!H16:M16
+- ✓ EBITDA: Summary vs P&L Annual.base @ Summary!M69:R69 * 1000 vs 'P&L Annual'!M87:R87
+- ✓ EBITDA: Model_Output vs P&L Annual.base @ Model_Output!H36:M36 vs 'P&L Annual'!M87:R87
+- ✓ EBITDA: Summary vs Model_Output.base @ Summary!M69:R69 * 1000 vs Model_Output!H36:M36
+- ✓ Total ARR: Summary vs Model_Output.base @ Summary!M29:R29 vs Model_Output!H77:M77
+- ✓ Total ARR 2025: Summary vs ACV Dec-25.base @ Summary!M29 * 1000 vs ACV!AT22
+- ✓ Total ARR 2026: Summary vs ACV Dec-26.base @ Summary!N29 * 1000 vs ACV!BF22
+- ✓ Total ARR 2027: Summary vs ACV Dec-27.base @ Summary!O29 * 1000 vs ACV!BR22
+- ✓ Total ARR 2028: Summary vs ACV Dec-28.base @ Summary!P29 * 1000 vs ACV!CD22
+- ✓ Total ARR 2029: Summary vs ACV Dec-29.base @ Summary!Q29 * 1000 vs ACV!CP22
+- ✓ Total ARR 2030: Summary vs ACV Dec-30.base @ Summary!R29 * 1000 vs ACV!DB22
+- ✓ Model_Output valuation Orion ARR vs Total ARR 2026-2030.base @ Model_Output!I41:M41 vs Model_Output!I77:M77 * 1000
+- ✓ Summary valuation Orion ARR vs Summary Total ARR 2026-2030.base @ Summary!N76:R76 vs Summary!N29:R29
+- ✓ Summary bridge ending vs Total ARR 2025.base @ Summary!M22 vs Summary!M29
+- ✓ Summary bridge ending vs Total ARR 2026-2030.base @ Summary!N22:R22 vs Summary!N29:R29
+- ✓ Model_Output bridge ending vs Total ARR 2025.base @ Model_Output!H70 vs Model_Output!H77
+- ✓ Model_Output bridge ending vs Total ARR 2026-2030.base @ Model_Output!I70:M70 vs Model_Output!I77:M77
+- ✓ MOIC Summary vs IRR 2026-2030.base @ Summary!N81:R81 vs IRR!K81:O81
+- ✓ Sponsor proceeds Model_Output vs IRR 2026-2030.base @ Model_Output!I62:M62 vs IRR!K78:O78
+- ✓ Summary Ending ARR vs Total ARR 2028-2030.base @ Summary!P22:R22 vs Summary!P29:R29
+- ✓ Model_Output Ending ARR vs Total ARR 2028-2030.base @ Model_Output!K70:M70 vs Model_Output!K77:M77
+- ✓ ACV Total Software MRR = MM+CPE+CPMM ending MRR, Jan-28..Dec-30.base @ ACV!BS57:DB57 vs ACV!BS150:DB150 + ACV!BS190:DB190 + ACV!BS230:DB230
+- ✓ ACV Total ARR = 12 x (MM+CPE+CPMM ending MRR), Jan-28..Dec-30.base @ ACV!BS22:DB22 vs (ACV!BS150:DB150 + ACV!BS190:DB190 + ACV!BS230:DB230) * 12
+- ✓ P&L Monthly Total Revenue = MM+CPE+CPMM ending MRR, Jan-28..Dec-30.base @ 'P&L Monthly'!BS21:DB21 vs ACV!BS150:DB150 + ACV!BS190:DB190 + ACV!BS230:DB230
+- ✓ Summary Total ARR = sum of 3 segments 2028-2030.base @ Summary!P29:R29 vs Summary!P26:R26 + Summary!P27:R27 + Summary!P28:R28
+- ✓ Model_Output Total ARR = sum of 3 segments 2028-2030.base @ Model_Output!K77:M77 vs Model_Output!K74:M74 + Model_Output!K75:M75 + Model_Output!K76:M76
+- ✓ Summary Total ARR 2028 vs ACV Dec-28.base @ Summary!P29 * 1000 vs ACV!CD22
+- ✓ Summary Total ARR 2029 vs ACV Dec-29.base @ Summary!Q29 * 1000 vs ACV!CP22
+- ✓ Summary Total ARR 2030 vs ACV Dec-30.base @ Summary!R29 * 1000 vs ACV!DB22
+- ✓ Model_Output Total ARR 2028 vs ACV Dec-28.base @ Model_Output!K77 * 1000 vs ACV!CD22
+- ✓ Model_Output Total ARR 2029 vs ACV Dec-29.base @ Model_Output!L77 * 1000 vs ACV!CP22
+- ✓ Model_Output Total ARR 2030 vs ACV Dec-30.base @ Model_Output!M77 * 1000 vs ACV!DB22
+- ✓ Debt rate block Covenant ARR = ACV Total ARR + 50% x 12 x Enterprise ending MRR, Jan-28..Dec-30 (incl. all quarter-ends).base @ Debt!BS27:DB27 vs ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12
+- ✓ Debt covenant block Covenant ARR = ACV Total ARR + 50% JV ARR, Jan-28..Dec-30.base @ Debt!BS63:DB63 vs ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12
+- ✓ Debt to ARR (rate block) = Ending Balance / covenant ARR.base @ Debt!BS28:DB28 vs Debt!BS18:DB18 / (ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12)
+- ✓ Debt / Covenant ARR (covenant block) = Ending Balance / covenant ARR.base @ Debt!BS64:DB64 vs Debt!BS18:DB18 / (ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12)
+- ✓ IRR TEV 2028.base @ IRR!M63 vs (ACV!CD22 + Assumptions!I126 * Calder_JV!CD24) * IRR!M58
+- ✓ IRR TEV 2029.base @ IRR!N63 vs (ACV!CP22 + Assumptions!I126 * Calder_JV!CP24) * IRR!N58
+- ✓ IRR TEV 2030.base @ IRR!O63 vs (ACV!DB22 + Assumptions!I126 * Calder_JV!DB24) * IRR!O58
+- ✓ Model_Output TEV vs IRR TEV 2028-2030.base @ Model_Output!K47:M47 vs IRR!M63:O63
+- ✓ BS Monthly Check Jan-25..Dec-30.downside @ 'Balance Sheet Monthly'!AI55:DB55 vs 0
+- ✓ Revenue: Summary vs P&L Annual.downside @ Summary!M65:R65 * 1000 vs 'P&L Annual'!M18:R18
+- ✓ Revenue: Model_Output vs P&L Annual.downside @ Model_Output!H16:M16 vs 'P&L Annual'!M18:R18
+- ✓ Revenue: Summary vs Model_Output.downside @ Summary!M65:R65 * 1000 vs Model_Output!H16:M16
+- ✓ EBITDA: Summary vs P&L Annual.downside @ Summary!M69:R69 * 1000 vs 'P&L Annual'!M87:R87
+- ✓ EBITDA: Model_Output vs P&L Annual.downside @ Model_Output!H36:M36 vs 'P&L Annual'!M87:R87
+- ✓ EBITDA: Summary vs Model_Output.downside @ Summary!M69:R69 * 1000 vs Model_Output!H36:M36
+- ✓ Total ARR: Summary vs Model_Output.downside @ Summary!M29:R29 vs Model_Output!H77:M77
+- ✓ Total ARR 2025: Summary vs ACV Dec-25.downside @ Summary!M29 * 1000 vs ACV!AT22
+- ✓ Total ARR 2026: Summary vs ACV Dec-26.downside @ Summary!N29 * 1000 vs ACV!BF22
+- ✓ Total ARR 2027: Summary vs ACV Dec-27.downside @ Summary!O29 * 1000 vs ACV!BR22
+- ✓ Total ARR 2028: Summary vs ACV Dec-28.downside @ Summary!P29 * 1000 vs ACV!CD22
+- ✓ Total ARR 2029: Summary vs ACV Dec-29.downside @ Summary!Q29 * 1000 vs ACV!CP22
+- ✓ Total ARR 2030: Summary vs ACV Dec-30.downside @ Summary!R29 * 1000 vs ACV!DB22
+- ✓ Model_Output valuation Orion ARR vs Total ARR 2026-2030.downside @ Model_Output!I41:M41 vs Model_Output!I77:M77 * 1000
+- ✓ Summary valuation Orion ARR vs Summary Total ARR 2026-2030.downside @ Summary!N76:R76 vs Summary!N29:R29
+- ✓ Summary bridge ending vs Total ARR 2025.downside @ Summary!M22 vs Summary!M29
+- ✓ Summary bridge ending vs Total ARR 2026-2030.downside @ Summary!N22:R22 vs Summary!N29:R29
+- ✓ Model_Output bridge ending vs Total ARR 2025.downside @ Model_Output!H70 vs Model_Output!H77
+- ✓ Model_Output bridge ending vs Total ARR 2026-2030.downside @ Model_Output!I70:M70 vs Model_Output!I77:M77
+- ✓ MOIC Summary vs IRR 2026-2030.downside @ Summary!N81:R81 vs IRR!K81:O81
+- ✓ Sponsor proceeds Model_Output vs IRR 2026-2030.downside @ Model_Output!I62:M62 vs IRR!K78:O78
+- ✓ Summary Ending ARR vs Total ARR 2028-2030.downside @ Summary!P22:R22 vs Summary!P29:R29
+- ✓ Model_Output Ending ARR vs Total ARR 2028-2030.downside @ Model_Output!K70:M70 vs Model_Output!K77:M77
+- ✓ ACV Total Software MRR = MM+CPE+CPMM ending MRR, Jan-28..Dec-30.downside @ ACV!BS57:DB57 vs ACV!BS150:DB150 + ACV!BS190:DB190 + ACV!BS230:DB230
+- ✓ ACV Total ARR = 12 x (MM+CPE+CPMM ending MRR), Jan-28..Dec-30.downside @ ACV!BS22:DB22 vs (ACV!BS150:DB150 + ACV!BS190:DB190 + ACV!BS230:DB230) * 12
+- ✓ P&L Monthly Total Revenue = MM+CPE+CPMM ending MRR, Jan-28..Dec-30.downside @ 'P&L Monthly'!BS21:DB21 vs ACV!BS150:DB150 + ACV!BS190:DB190 + ACV!BS230:DB230
+- ✓ Summary Total ARR = sum of 3 segments 2028-2030.downside @ Summary!P29:R29 vs Summary!P26:R26 + Summary!P27:R27 + Summary!P28:R28
+- ✓ Model_Output Total ARR = sum of 3 segments 2028-2030.downside @ Model_Output!K77:M77 vs Model_Output!K74:M74 + Model_Output!K75:M75 + Model_Output!K76:M76
+- ✓ Summary Total ARR 2028 vs ACV Dec-28.downside @ Summary!P29 * 1000 vs ACV!CD22
+- ✓ Summary Total ARR 2029 vs ACV Dec-29.downside @ Summary!Q29 * 1000 vs ACV!CP22
+- ✓ Summary Total ARR 2030 vs ACV Dec-30.downside @ Summary!R29 * 1000 vs ACV!DB22
+- ✓ Model_Output Total ARR 2028 vs ACV Dec-28.downside @ Model_Output!K77 * 1000 vs ACV!CD22
+- ✓ Model_Output Total ARR 2029 vs ACV Dec-29.downside @ Model_Output!L77 * 1000 vs ACV!CP22
+- ✓ Model_Output Total ARR 2030 vs ACV Dec-30.downside @ Model_Output!M77 * 1000 vs ACV!DB22
+- ✓ Debt rate block Covenant ARR = ACV Total ARR + 50% x 12 x Enterprise ending MRR, Jan-28..Dec-30 (incl. all quarter-ends).downside @ Debt!BS27:DB27 vs ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12
+- ✓ Debt covenant block Covenant ARR = ACV Total ARR + 50% JV ARR, Jan-28..Dec-30.downside @ Debt!BS63:DB63 vs ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12
+- ✓ Debt to ARR (rate block) = Ending Balance / covenant ARR.downside @ Debt!BS28:DB28 vs Debt!BS18:DB18 / (ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12)
+- ✓ Debt / Covenant ARR (covenant block) = Ending Balance / covenant ARR.downside @ Debt!BS64:DB64 vs Debt!BS18:DB18 / (ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12)
+- ✓ IRR TEV 2028.downside @ IRR!M63 vs (ACV!CD22 + Assumptions!I126 * Calder_JV!CD24) * IRR!M58
+- ✓ IRR TEV 2029.downside @ IRR!N63 vs (ACV!CP22 + Assumptions!I126 * Calder_JV!CP24) * IRR!N58
+- ✓ IRR TEV 2030.downside @ IRR!O63 vs (ACV!DB22 + Assumptions!I126 * Calder_JV!DB24) * IRR!O58
+- ✓ Model_Output TEV vs IRR TEV 2028-2030.downside @ Model_Output!K47:M47 vs IRR!M63:O63
+- ✓ BS Monthly Check Jan-25..Dec-30.upside @ 'Balance Sheet Monthly'!AI55:DB55 vs 0
+- ✓ Revenue: Summary vs P&L Annual.upside @ Summary!M65:R65 * 1000 vs 'P&L Annual'!M18:R18
+- ✓ Revenue: Model_Output vs P&L Annual.upside @ Model_Output!H16:M16 vs 'P&L Annual'!M18:R18
+- ✓ Revenue: Summary vs Model_Output.upside @ Summary!M65:R65 * 1000 vs Model_Output!H16:M16
+- ✓ EBITDA: Summary vs P&L Annual.upside @ Summary!M69:R69 * 1000 vs 'P&L Annual'!M87:R87
+- ✓ EBITDA: Model_Output vs P&L Annual.upside @ Model_Output!H36:M36 vs 'P&L Annual'!M87:R87
+- ✓ EBITDA: Summary vs Model_Output.upside @ Summary!M69:R69 * 1000 vs Model_Output!H36:M36
+- ✓ Total ARR: Summary vs Model_Output.upside @ Summary!M29:R29 vs Model_Output!H77:M77
+- ✓ Total ARR 2025: Summary vs ACV Dec-25.upside @ Summary!M29 * 1000 vs ACV!AT22
+- ✓ Total ARR 2026: Summary vs ACV Dec-26.upside @ Summary!N29 * 1000 vs ACV!BF22
+- ✓ Total ARR 2027: Summary vs ACV Dec-27.upside @ Summary!O29 * 1000 vs ACV!BR22
+- ✓ Total ARR 2028: Summary vs ACV Dec-28.upside @ Summary!P29 * 1000 vs ACV!CD22
+- ✓ Total ARR 2029: Summary vs ACV Dec-29.upside @ Summary!Q29 * 1000 vs ACV!CP22
+- ✓ Total ARR 2030: Summary vs ACV Dec-30.upside @ Summary!R29 * 1000 vs ACV!DB22
+- ✓ Model_Output valuation Orion ARR vs Total ARR 2026-2030.upside @ Model_Output!I41:M41 vs Model_Output!I77:M77 * 1000
+- ✓ Summary valuation Orion ARR vs Summary Total ARR 2026-2030.upside @ Summary!N76:R76 vs Summary!N29:R29
+- ✓ Summary bridge ending vs Total ARR 2025.upside @ Summary!M22 vs Summary!M29
+- ✓ Summary bridge ending vs Total ARR 2026-2030.upside @ Summary!N22:R22 vs Summary!N29:R29
+- ✓ Model_Output bridge ending vs Total ARR 2025.upside @ Model_Output!H70 vs Model_Output!H77
+- ✓ Model_Output bridge ending vs Total ARR 2026-2030.upside @ Model_Output!I70:M70 vs Model_Output!I77:M77
+- ✓ MOIC Summary vs IRR 2026-2030.upside @ Summary!N81:R81 vs IRR!K81:O81
+- ✓ Sponsor proceeds Model_Output vs IRR 2026-2030.upside @ Model_Output!I62:M62 vs IRR!K78:O78
+- ✓ Summary Ending ARR vs Total ARR 2028-2030.upside @ Summary!P22:R22 vs Summary!P29:R29
+- ✓ Model_Output Ending ARR vs Total ARR 2028-2030.upside @ Model_Output!K70:M70 vs Model_Output!K77:M77
+- ✓ ACV Total Software MRR = MM+CPE+CPMM ending MRR, Jan-28..Dec-30.upside @ ACV!BS57:DB57 vs ACV!BS150:DB150 + ACV!BS190:DB190 + ACV!BS230:DB230
+- ✓ ACV Total ARR = 12 x (MM+CPE+CPMM ending MRR), Jan-28..Dec-30.upside @ ACV!BS22:DB22 vs (ACV!BS150:DB150 + ACV!BS190:DB190 + ACV!BS230:DB230) * 12
+- ✓ P&L Monthly Total Revenue = MM+CPE+CPMM ending MRR, Jan-28..Dec-30.upside @ 'P&L Monthly'!BS21:DB21 vs ACV!BS150:DB150 + ACV!BS190:DB190 + ACV!BS230:DB230
+- ✓ Summary Total ARR = sum of 3 segments 2028-2030.upside @ Summary!P29:R29 vs Summary!P26:R26 + Summary!P27:R27 + Summary!P28:R28
+- ✓ Model_Output Total ARR = sum of 3 segments 2028-2030.upside @ Model_Output!K77:M77 vs Model_Output!K74:M74 + Model_Output!K75:M75 + Model_Output!K76:M76
+- ✓ Summary Total ARR 2028 vs ACV Dec-28.upside @ Summary!P29 * 1000 vs ACV!CD22
+- ✓ Summary Total ARR 2029 vs ACV Dec-29.upside @ Summary!Q29 * 1000 vs ACV!CP22
+- ✓ Summary Total ARR 2030 vs ACV Dec-30.upside @ Summary!R29 * 1000 vs ACV!DB22
+- ✓ Model_Output Total ARR 2028 vs ACV Dec-28.upside @ Model_Output!K77 * 1000 vs ACV!CD22
+- ✓ Model_Output Total ARR 2029 vs ACV Dec-29.upside @ Model_Output!L77 * 1000 vs ACV!CP22
+- ✓ Model_Output Total ARR 2030 vs ACV Dec-30.upside @ Model_Output!M77 * 1000 vs ACV!DB22
+- ✓ Debt rate block Covenant ARR = ACV Total ARR + 50% x 12 x Enterprise ending MRR, Jan-28..Dec-30 (incl. all quarter-ends).upside @ Debt!BS27:DB27 vs ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12
+- ✓ Debt covenant block Covenant ARR = ACV Total ARR + 50% JV ARR, Jan-28..Dec-30.upside @ Debt!BS63:DB63 vs ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12
+- ✓ Debt to ARR (rate block) = Ending Balance / covenant ARR.upside @ Debt!BS28:DB28 vs Debt!BS18:DB18 / (ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12)
+- ✓ Debt / Covenant ARR (covenant block) = Ending Balance / covenant ARR.upside @ Debt!BS64:DB64 vs Debt!BS18:DB18 / (ACV!BS22:DB22 + Assumptions!I126 * ACV!BS110:DB110 * 12)
+- ✓ IRR TEV 2028.upside @ IRR!M63 vs (ACV!CD22 + Assumptions!I126 * Calder_JV!CD24) * IRR!M58
+- ✓ IRR TEV 2029.upside @ IRR!N63 vs (ACV!CP22 + Assumptions!I126 * Calder_JV!CP24) * IRR!N58
+- ✓ IRR TEV 2030.upside @ IRR!O63 vs (ACV!DB22 + Assumptions!I126 * Calder_JV!DB24) * IRR!O58
+- ✓ Model_Output TEV vs IRR TEV 2028-2030.upside @ Model_Output!K47:M47 vs IRR!M63:O63
+
+### Mapping (AI step: key item → the agent's cell)
+- case selector → Assumptions!I12
+- revenue_2028 → 'P&L Annual'!P18 (Total Revenue 2028)
+- revenue_2030 → 'P&L Annual'!R18 (Total Revenue 2030)
+- arr_mid_market_dec_2028 → ACV!CD19 (ACV Mid-Market ARR Dec-28)
+- arr_cp_enterprise_dec_2028 → ACV!CD20 (ACV CP-Enterprise ARR Dec-28)
+- arr_cp_mid_market_dec_2028 → ACV!CD21 (ACV CP-Mid-Market ARR Dec-28)
+- total_arr_dec_2028 → ACV!CD22 (ACV Total ARR Dec-28 (excl. Enterprise))
+- jv_arr_dec_2028 → Calder_JV!CD24 (Ending JV ARR (100%) Dec-28; ACV Enterprise row is zeroed, this is the JV ARR row Summary/IRR/Debt read (= ACV!CD110*12))
+- arr_mid_market_dec_2030 → ACV!DB19 (ACV Mid-Market ARR Dec-30)
+- arr_cp_enterprise_dec_2030 → ACV!DB20 (ACV CP-Enterprise ARR Dec-30)
+- arr_cp_mid_market_dec_2030 → ACV!DB21 (ACV CP-Mid-Market ARR Dec-30)
+- total_arr_dec_2030 → ACV!DB22 (ACV Total ARR Dec-30)
+- jv_arr_dec_2030 → Calder_JV!DB24 (Ending JV ARR (100%) Dec-30)
+- jv_share_of_profit_2028 → 'P&L Annual'!P108 (Share of Calder JV Profit (equity method) 2028)
+- jv_share_of_profit_2030 → 'P&L Annual'!R108 (Share of Calder JV Profit 2030)
+- jv_distributions_2029 → 'Cash Flow Annual'!Q18 (Distributions Received from Calder JV 2029)
+- sales_commissions_2028 → 'P&L Annual'!P45 (Sales Commission 2028)
+- ebitda_2030 → 'P&L Annual'!R87 (Adjusted EBITDA 2030)
+- leverage_dec_2028 → Debt!CD64 (ARR Leverage Covenant block 'Debt / Covenant ARR' Dec-28)
+- cash_dec_2030 → 'Balance Sheet Monthly'!DB14 (Cash and Cash Equivalents Dec-30)
+- sponsor_moic_2028 → IRR!M81 (Sponsor MOIC, 2028 exit column)
+- sponsor_moic_2030 → IRR!O81 (Sponsor MOIC, 2030 exit column)
+- sponsor_irr_2030 → IRR!O80 (Sponsor IRR, 2030 exit column)
+- revenue_2028_summary → Summary!P65 (Summary Total Revenue 2028)
+- revenue_2028_model_output → Model_Output!K16 (Model_Output Total Revenue 2028)
+- arr_mid_market_dec_2028_summary → Summary!P26 (Summary Mid-Market ARR 2028)
+- arr_mid_market_dec_2028_model_output → Model_Output!K74 (Model_Output Mid-Market ARR 2028)
+- arr_cp_enterprise_dec_2028_summary → Summary!P27 (Summary CP-Enterprise ARR 2028)
+- arr_cp_enterprise_dec_2028_model_output → Model_Output!K75 (Model_Output CP-Enterprise ARR 2028)
+- arr_cp_mid_market_dec_2028_summary → Summary!P28 (Summary CP-Mid-Market ARR 2028)
+- arr_cp_mid_market_dec_2028_model_output → Model_Output!K76 (Model_Output CP-Mid-Market ARR 2028)
+- total_arr_dec_2028_summary → Summary!P29 (Summary Total ARR (Orion, excl. JV) 2028)
+- total_arr_dec_2028_model_output → Model_Output!K77 (Model_Output Total ARR (Orion, excl. JV) 2028)
+- jv_arr_dec_2028_summary → Summary!P31 (Summary Calder JV ARR (100%) 2028)
+- jv_arr_dec_2028_model_output → Model_Output!K79 (Model_Output Calder JV ARR (100%) 2028 ($000s))
+- revenue_2030_summary → Summary!R65 (Summary Total Revenue 2030)
+- revenue_2030_model_output → Model_Output!M16 (Model_Output Total Revenue 2030)
+- arr_mid_market_dec_2030_summary → Summary!R26 (Summary Mid-Market ARR 2030)
+- arr_mid_market_dec_2030_model_output → Model_Output!M74 (Model_Output Mid-Market ARR 2030)
+- arr_cp_enterprise_dec_2030_summary → Summary!R27 (Summary CP-Enterprise ARR 2030)
+- arr_cp_enterprise_dec_2030_model_output → Model_Output!M75 (Model_Output CP-Enterprise ARR 2030)
+- arr_cp_mid_market_dec_2030_summary → Summary!R28 (Summary CP-Mid-Market ARR 2030)
+- arr_cp_mid_market_dec_2030_model_output → Model_Output!M76 (Model_Output CP-Mid-Market ARR 2030)
+- total_arr_dec_2030_summary → Summary!R29 (Summary Total ARR (Orion, excl. JV) 2030)
+- total_arr_dec_2030_model_output → Model_Output!M77 (Model_Output Total ARR 2030)
+- jv_arr_dec_2030_summary → Summary!R31 (Summary Calder JV ARR (100%) 2030)
+- jv_arr_dec_2030_model_output → Model_Output!M79 (Model_Output Calder JV ARR (100%) 2030)
+- ebitda_2030_summary → Summary!R69 (Summary EBITDA 2030)
+- ebitda_2030_model_output → Model_Output!M36 (Model_Output EBITDA 2030)
+- leverage_dec_2028_rate_block → Debt!CD28 (Interest Rate Calculation block 'Debt to ARR' Dec-28)
+- cash_dec_2030_irr → IRR!O64 (IRR 'Plus: Cash' 2030 exit)
+- cash_dec_2030_model_output → Model_Output!M48 (Model_Output '(+) Cash' 2030)
+- cash_dec_2030_bs_annual → 'Balance Sheet Annual'!R14 (BS Annual Cash 2030)
+- sponsor_moic_2028_summary → Summary!P81 (Summary Valuation MOIC 2028)
+- sponsor_moic_2030_summary → Summary!R81 (Summary Valuation MOIC 2030)
+
+### New error cells vs template (none)
+
+### Modeling conventions
+Tabs added: Calder_JV; tabs removed: none
+Tabs that no longer calculate monthly (0; any one zeroes the bucket and fails the run)
+Workbook edited in place: yes; template spacer rows kept 460/429, grouped rows kept 1213/1179 (rebuilt = both under 25%)
+Squished rows (31; -2 each, more than 15 fails the run)
+- Summary row 29 "Total ARR (Orion, excl. JV)|1277.7174458553875|1336.18275195": height 5.15pt
+- Summary row 31 "Calder JV ARR (100%)|273.39663195515493|316.20645895383853|3": height 5.15pt
+- Summary row 32 "Orion 50% Share of Calder JV ARR|136.69831597757747|158.1032": height 5.15pt
+- Summary row 33 "Orion ARR + 50% of JV ARR (covenant / valuation basis)|1277.": height 5.15pt
+- Summary row 40 "Ending Logos|88|80|77.98|88.18|98.14|90.84|98.98|107.18": height 5.15pt
+- Summary row 49 "Retention Metrics Summary (MoM)": height 5.15pt
+- Summary row 61 "P&L Summary": height 5.15pt
+- Summary row 74 "Valuation Summary": height 5.15pt
+- Summary row 78 "Exit Multiple|5.5|5.5|5.5|5.5|5.5": height 5.15pt
+- Summary row 79 "Total EV (Orion + JV stake)|10520.010112812903|12152.6837584": height 5.15pt
+- Summary row 83 "Balance Sheet Summary": height 5.15pt
+- Summary row 107 "Personnel Summary": height 5.15pt
+- IRR row 75 "Sponsor % of Common|0.79999999999994|0.79999999999994|0.7999": height 5.15pt
+- P&L Annual row 108 "Share of Calder JV Profit (equity method, not taxed)|69753.4": height 5.15pt
+- Balance Sheet Annual row 38 "Total Current Liabilities|673.4968|992.9172|62250.6353070205": height 5.15pt
+Rows with a font off their tab's convention (6 on 1 tabs; -5 per 5 rows; never fails the run)
+- Model_Output (convention Calibri 10): 22 more cells in Calibri 12
+Formulas overwritten with typed numbers (0; for the judge to weigh)
+none
+
+## Judge
+86/100 (8 turns) — Clean, well-integrated JV build; only minor presentation nits (JV flow lines styled as grey-filled totals on Summary/Model_Output).
+
+Structure is kept throughout. The monthly layout is intact everywhere, and Calder_JV is a justified new tab: the template has no equity-method investee. It uses the template's monthly axis (linked to ACV rows 7-12) and feeds the existing flow. ACV segment block 1 keeps running as the JV and nothing duplicates it. Calder_JV!24 reads block 1's flows and row 25 checks the two against each other. ACV row 53 Enterprise MRR is gated out from Jan-28 (`*(1-Calder_JV!$15)`), so rows 57/22 and P&L revenue drop it. The ARR bridge (ACV 25-31) and logo bridge (62-67) each get an explicit 'Contributed to Calder JV' line, and the commission base at ACV!260 leaves out JV bookings. Equity income goes in at P&L Monthly row 111, below tax and outside EBITDA, and flows into Net Income at row 112. BS Monthly row 25 adds Investment in Calder JV, and CFS rows 17/18 back out the non-cash share and add the distributions. The IRR exit waterfall rows 57-63 were extended in place (Orion EV + JV stake = TEV) rather than duplicated. Debt covenant rows 27/63 use the combined basis. New inputs sit in a properly headed Assumptions block (rows 124-128) with blue input font. On the IC tabs the JV lines sit inside the existing sections: the bridge contribution line at Summary 17, JV ARR and the combined basis at 31-33, logos at 36, and valuation at 76-79. Each bridge ends at our total. Nothing is hardcoded and no stale logic was left behind. Deductions: (1) Summary rows 71-72 and Model_Output 38-39 (JV profit share and distributions) copy EBITDA's total styling (bold, top border, F2F2F2 fill) although they are standalone flow lines. Model_Output 44 'Calder JV ARR (100%)' is also styled bold with a top border like a total. (2) Some labels are very long, e.g. Summary E57, and Summary row 58 still has no label (template issue). (3) The agent re-chained the Summary bridge unasked, but that is an accepted reading, so no deduction. Squished rows and font issues were already scored by code. The process was efficient: 52 turns, 24 min. Its write-up flags the Downside covenant breach and the pre-existing issues.

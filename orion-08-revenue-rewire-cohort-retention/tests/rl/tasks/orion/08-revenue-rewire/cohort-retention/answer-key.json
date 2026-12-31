@@ -1,0 +1,426 @@
+{
+  "cases": {
+    "base": 1,
+    "downside": 2,
+    "upside": 3
+  },
+  "tolerance": 0.005,
+  "outputs": {
+    "total_arr_dec_2027": {
+      "base": 2081176.4298020806,
+      "downside": 1838948.0136599992,
+      "upside": 2300796.2100135675
+    },
+    "total_arr_dec_2027_model_output": {
+      "base": 2081176.4298020806,
+      "downside": 1838948.0136599992,
+      "upside": 2300796.2100135675
+    },
+    "total_arr_dec_2027_irr": {
+      "base": 2081176.4298020806,
+      "downside": 1838948.0136599992,
+      "upside": 2300796.2100135675
+    },
+    "total_arr_dec_2027_model_output_valuation": {
+      "base": 2081176.4298020806,
+      "downside": 1838948.0136599992,
+      "upside": 2300796.2100135675
+    },
+    "total_arr_dec_2027_summary_valuation": {
+      "base": 2081176.4298020806,
+      "downside": 1838948.0136599992,
+      "upside": 2300796.2100135675
+    },
+    "total_arr_dec_2027_debt": {
+      "base": 2081176.4298020806,
+      "downside": 1838948.0136599992,
+      "upside": 2300796.2100135675
+    },
+    "total_arr_dec_2030": {
+      "base": 2904456.249170906,
+      "downside": 2293659.3125149584,
+      "upside": 3811447.7997091874
+    },
+    "total_arr_dec_2030_model_output": {
+      "base": 2904456.249170906,
+      "downside": 2293659.3125149584,
+      "upside": 3811447.7997091874
+    },
+    "total_arr_dec_2030_irr": {
+      "base": 2904456.249170906,
+      "downside": 2293659.3125149584,
+      "upside": 3811447.7997091874
+    },
+    "total_arr_dec_2030_model_output_valuation": {
+      "base": 2904456.249170906,
+      "downside": 2293659.3125149584,
+      "upside": 3811447.7997091874
+    },
+    "total_arr_dec_2030_summary_valuation": {
+      "base": 2904456.249170906,
+      "downside": 2293659.3125149584,
+      "upside": 3811447.7997091874
+    },
+    "total_arr_dec_2030_debt": {
+      "base": 2904456.249170906,
+      "downside": 2293659.3125149584,
+      "upside": 3811447.7997091874
+    },
+    "arr_enterprise_dec_2030": {
+      "base": 308951.71932098863,
+      "downside": 238713.49837494784,
+      "upside": 410605.14970377105
+    },
+    "arr_enterprise_dec_2030_model_output": {
+      "base": 308951.71932098863,
+      "downside": 238713.49837494784,
+      "upside": 410605.14970377105
+    },
+    "arr_mid_market_dec_2030": {
+      "base": 735845.4300877443,
+      "downside": 599458.8345996293,
+      "upside": 918200.204136585
+    },
+    "arr_mid_market_dec_2030_model_output": {
+      "base": 735845.4300877443,
+      "downside": 599458.8345996293,
+      "upside": 918200.204136585
+    },
+    "arr_cp_enterprise_dec_2030": {
+      "base": 195651.79246849217,
+      "downside": 135621.51909169642,
+      "upside": 308935.51624803076
+    },
+    "arr_cp_enterprise_dec_2030_model_output": {
+      "base": 195651.79246849217,
+      "downside": 135621.51909169642,
+      "upside": 308935.51624803076
+    },
+    "arr_cp_mid_market_dec_2030": {
+      "base": 1664007.3072936805,
+      "downside": 1319865.460448685,
+      "upside": 2173706.9296208005
+    },
+    "arr_cp_mid_market_dec_2030_model_output": {
+      "base": 1664007.3072936805,
+      "downside": 1319865.460448685,
+      "upside": 2173706.9296208005
+    },
+    "ending_customers_dec_2027": {
+      "base": 81.73202867384157,
+      "downside": 73.33633750232568,
+      "upside": 93.22337779676982
+    },
+    "ending_customers_dec_2027_summary_by_segment": {
+      "base": 81.73202867384157,
+      "downside": 73.33633750232568,
+      "upside": 93.22337779676982
+    },
+    "ending_customers_dec_2027_model_output": {
+      "base": 81.73202867384157,
+      "downside": 73.33633750232568,
+      "upside": 93.22337779676982
+    },
+    "ending_customers_dec_2027_model_output_by_segment": {
+      "base": 81.73202867384157,
+      "downside": 73.33633750232568,
+      "upside": 93.22337779676982
+    },
+    "ending_customers_dec_2030": {
+      "base": 78.02261504028537,
+      "downside": 62.4477400118119,
+      "upside": 106.91819999714951
+    },
+    "ending_customers_dec_2030_summary_by_segment": {
+      "base": 78.02261504028537,
+      "downside": 62.4477400118119,
+      "upside": 106.91819999714951
+    },
+    "ending_customers_dec_2030_model_output": {
+      "base": 78.02261504028537,
+      "downside": 62.4477400118119,
+      "upside": 106.91819999714951
+    },
+    "ending_customers_dec_2030_model_output_by_segment": {
+      "base": 78.02261504028537,
+      "downside": 62.4477400118119,
+      "upside": 106.91819999714951
+    },
+    "ending_customers_enterprise_dec_2030": {
+      "base": 12.86771513189512,
+      "downside": 10.11373877216244,
+      "upside": 17.484594979697356
+    },
+    "ending_customers_enterprise_dec_2030_model_output": {
+      "base": 12.86771513189512,
+      "downside": 10.11373877216244,
+      "upside": 17.484594979697356
+    },
+    "ending_customers_cp_mid_market_dec_2030": {
+      "base": 30.108595882976,
+      "downside": 24.695911847006737,
+      "upside": 40.15661566632545
+    },
+    "ending_customers_cp_mid_market_dec_2030_model_output": {
+      "base": 30.108595882976,
+      "downside": 24.695911847006737,
+      "upside": 40.15661566632545
+    },
+    "customers_leaving_2028": {
+      "base": 7.390142830333286,
+      "downside": 7.083805984464318,
+      "upside": 7.15600711718698
+    },
+    "customers_leaving_2028_model_output": {
+      "base": 7.390142830333286,
+      "downside": 7.083805984464318,
+      "upside": 7.15600711718698
+    },
+    "arr_signed_2030_dec_2030": {
+      "base": 103259.69332137934,
+      "downside": 50530.31764509388,
+      "upside": 211051.93812915595
+    },
+    "ebitda_2030": {
+      "base": 496068.969360972,
+      "downside": 51591.92106659143,
+      "upside": 1227502.002866003
+    },
+    "ebitda_2030_summary": {
+      "base": 496068.969360972,
+      "downside": 51591.92106659143,
+      "upside": 1227502.002866003
+    },
+    "ebitda_2030_model_output": {
+      "base": 496068.969360972,
+      "downside": 51591.92106659143,
+      "upside": 1227502.002866003
+    },
+    "leverage_dec_2028": {
+      "base": 1.6070891400771303,
+      "downside": 1.8941733121444726,
+      "upside": 1.3653161061836
+    },
+    "cash_dec_2030": {
+      "base": 1912795.2630966052,
+      "downside": 1108918.6876606867,
+      "upside": 3383691.5286202086
+    },
+    "cash_dec_2030_irr": {
+      "base": 1912795.2630966052,
+      "downside": 1108918.6876606867,
+      "upside": 3383691.5286202086
+    },
+    "sponsor_moic_2028": {
+      "base": 1.7464080225270333,
+      "downside": 0.7238353504929468,
+      "upside": 2.1865879103113666
+    },
+    "sponsor_moic_2028_summary": {
+      "base": 1.7464080225270333,
+      "downside": 0.7238353504929468,
+      "upside": 2.1865879103113666
+    },
+    "sponsor_moic_2030": {
+      "base": 2.557405554274116,
+      "downside": 0.9659686646139738,
+      "upside": 3.7127183929492182
+    },
+    "sponsor_moic_2030_summary": {
+      "base": 2.557405554274116,
+      "downside": 0.9659686646139738,
+      "upside": 3.7127183929492182
+    },
+    "sponsor_irr_2030": {
+      "base": 0.2643872858645506,
+      "downside": -0.00861274219498298,
+      "upside": 0.3877956413083339
+    }
+  },
+  "scenarios": {
+    "wiring-fixed": {
+      "total_arr_dec_2027": {
+        "base": 2116011.89122,
+        "downside": 1838948.01366,
+        "upside": 2300796.210014
+      },
+      "total_arr_dec_2030": {
+        "base": 2949004.121987,
+        "downside": 2293659.312515,
+        "upside": 3811447.799709
+      },
+      "arr_cp_mid_market_dec_2030": {
+        "base": 1708555.18011,
+        "downside": 1319865.460449,
+        "upside": 2173706.929621
+      },
+      "ebitda_2030": {
+        "base": 537136.045107,
+        "downside": 51591.921066,
+        "upside": 1227502.002866
+      },
+      "leverage_dec_2028": {
+        "base": 1.581465,
+        "downside": 1.894173,
+        "upside": 1.365316
+      },
+      "cash_dec_2030": {
+        "base": 2060254.825276,
+        "downside": 1108918.687661,
+        "upside": 3383691.52862
+      },
+      "sponsor_moic_2028": {
+        "base": 1.794553,
+        "downside": 0.723835,
+        "upside": 2.186588
+      },
+      "sponsor_moic_2030": {
+        "base": 2.628792,
+        "downside": 0.965969,
+        "upside": 3.712718
+      },
+      "sponsor_irr_2030": {
+        "base": 0.273114,
+        "downside": -0.008613,
+        "upside": 0.387796
+      },
+      "total_arr_dec_2027_model_output": {
+        "base": 2116011.89122,
+        "downside": 1838948.01366,
+        "upside": 2300796.210014
+      },
+      "total_arr_dec_2027_irr": {
+        "base": 2116011.89122,
+        "downside": 1838948.01366,
+        "upside": 2300796.210014
+      },
+      "total_arr_dec_2027_model_output_valuation": {
+        "base": 2116011.89122,
+        "downside": 1838948.01366,
+        "upside": 2300796.210014
+      },
+      "total_arr_dec_2027_summary_valuation": {
+        "base": 2116011.89122,
+        "downside": 1838948.01366,
+        "upside": 2300796.210014
+      },
+      "total_arr_dec_2027_debt": {
+        "base": 2116011.89122,
+        "downside": 1838948.01366,
+        "upside": 2300796.210014
+      },
+      "total_arr_dec_2030_model_output": {
+        "base": 2949004.121987,
+        "downside": 2293659.312515,
+        "upside": 3811447.799709
+      },
+      "total_arr_dec_2030_irr": {
+        "base": 2949004.121987,
+        "downside": 2293659.312515,
+        "upside": 3811447.799709
+      },
+      "total_arr_dec_2030_model_output_valuation": {
+        "base": 2949004.121987,
+        "downside": 2293659.312515,
+        "upside": 3811447.799709
+      },
+      "total_arr_dec_2030_summary_valuation": {
+        "base": 2949004.121987,
+        "downside": 2293659.312515,
+        "upside": 3811447.799709
+      },
+      "total_arr_dec_2030_debt": {
+        "base": 2949004.121987,
+        "downside": 2293659.312515,
+        "upside": 3811447.799709
+      },
+      "arr_cp_mid_market_dec_2030_model_output": {
+        "base": 1708555.18011,
+        "downside": 1319865.460449,
+        "upside": 2173706.929621
+      },
+      "ebitda_2030_summary": {
+        "base": 537136.045107,
+        "downside": 51591.921066,
+        "upside": 1227502.002866
+      },
+      "ebitda_2030_model_output": {
+        "base": 537136.045107,
+        "downside": 51591.921066,
+        "upside": 1227502.002866
+      },
+      "cash_dec_2030_irr": {
+        "base": 2060254.825276,
+        "downside": 1108918.687661,
+        "upside": 3383691.52862
+      },
+      "sponsor_moic_2028_summary": {
+        "base": 1.794553,
+        "downside": 0.723835,
+        "upside": 2.186588
+      },
+      "sponsor_moic_2030_summary": {
+        "base": 2.628792,
+        "downside": 0.965969,
+        "upside": 3.712718
+      }
+    }
+  },
+  "ties": [
+    "Each IC tab's ARR bridge ends at that tab's Total ARR for 2027-2030 with no gap: Summary 'Ending Booked ARR' (or its renamed ending line) = Summary 'Total ARR', and Model_Output 'Ending ARR' = Model_Output 'Total ARR', at each of 2027, 2028, 2029, 2030. For 2025 and 2026 the template's own -114.3 ($000s) gap (unchained history bridge, quirk #7) remains and is allowed.",
+    "Ending customers at each December 2027-2030 counted once on every IC tab: Summary logo-bridge 'Ending Logos', the total of Summary's by-segment logo block, Model_Output's logo-bridge 'Ending Logos' and the total of Model_Output's by-segment logo block each equal the sum of the four ACV segments' ending customers.",
+    "From Jan-2027, ACV Total ARR = the sum of the four segments' ARR = 12 x ACV total MRR in every month, and P&L Monthly recurring revenue = ACV total MRR in every month.",
+    "Summary's Valuation Summary 'Total ARR' equals Summary's ARR-section 'Total ARR' for each exit year 2027-2030, and the IRR tab's exit 'ARR' for each exit year 2027-2030 equals ACV Total ARR at that December."
+  ],
+  "mustRemove": [],
+  "allowedOverwrites": [],
+  "judgeNotes": "In scope: from Jan-27 retention depends on customer age (first year = first 12 months, second year = next 12, mature after), not segment, in every segment and case: monthly churn and monthly MRR change per remaining customer by band and case; a leaver pays its cohort's average. Each ACV segment block must become cohort layers inside the monthly revenue build: the Dec-26 base split 70% / 18% / 12% of customers AND MRR into a mature group (2024-or-earlier), a 2025 group (first month Jul-25: second year Jan-Jun 27, mature from Jul-27) and a 2026 group (first month Jul-26: first year Jan-Jun 27, second year Jul-27 to Jun-28, mature from Jul-28), plus one cohort per signing month from the plan's new customers at the plan's price, joining at month-end (no churn or growth in its signing month), first year from the next month. A cohort tab is a legitimate home, but the ACV blocks (MRR, customers, ARR rows) must then read it; a parallel cohort tab beside unchanged ACV blocks, or one added on top of them, double counts customers and MRR (wrong numbers, not just style). Template quirks this task touches: (#1) crossed retention wiring (ACV segment 3 reads Mid-Market's rates, segment 4 reads the block labelled CP-Enterprise): from Jan-27 the segment expansion / contraction / churn rates must stop driving anything; the crossed wiring may be repaired or left (a repair also moves the 2025-26 book; a fix is graded against the `wiring-fixed` scenario; a fix that breaks something else is still a miss), but a build where the old segment rates still drive any 2027+ MRR (e.g. cohorts only for new customers, Dec-26 base still on segment rates) is wrong (Base 2030 ARR ~3% high, ending customers ~104 vs ~78). (#10) the churned-customer / ARPA loop (churned customers = ROUND(churned MRR / segment ARPA, 2), circular) must stop driving customers from Jan-27: churned customers = each cohort's customers x its band churn, no ROUND; leaving the loop on gives Base customers leaving 2028 = 6.99 vs 7.39 and Dec-30 customers 79.61 vs 78.02 (ARR unaffected). (#8) the Summary logo section double counts: 'Other Logos' repeats CP-Mid-Market, so Summary's by-segment 'Ending Logos' (Base Dec-30 ~108.1) exceeds the true total (~78.0), and Model_Output's 'Group / Individual / Other Logos' block sums Enterprise + CP-MM + CP-MM (~73.1, missing Mid-Market and CP-Enterprise): the brief asks for every customer counted once on every IC tab, so both by-segment totals must be fixed (in scope, graded through the ending-customer duplicates and the tie). Both IC ARR bridges must end at Total ARR for 2027-2030: the template's -114.3 ($000s) gap comes from the unchained 2023-25 history (#7); closing it for 2027+ (e.g. restating 2027 beginning ARR to Dec-26 Total ARR) is required; history itself is a neighbour. Neighbours to LEAVE: the plan's new-customer counts (ACV rows 72 / 77 / 85 / 90) and the new-customer price escalator (rows 73-74 etc., 'price correction', compounding from Feb-27): the brief says new customers and their pricing stay as planned, so removing or freezing the escalator is an error (Base 2030 ARR -0.7%, ARR from 2030 signings 94.3k vs 103.3k); commissions stay on new bookings (unchanged). The term loan's booking (#13: interest never reaches the P&L, PIK accretes as financing): booking interest is a FAIL-level change to cash and MOIC. Tax stays 8% of EBIT (negative in loss months). The equity terms (sponsor equity plug, rollover, the +6.67%/yr step-up on IRR rows 67/71) don't change; the 2026 exit (zero-year hold, K76 #NUM!) stays. Expected: ending customers fall in Base (84.0 Dec-26 -> 78.0 Dec-30) while ARR grows (age-band expansion); Downside customers fall to ~62; the Downside trips the 2.0x ARR leverage covenant at Mar / Jun / Sep 2027 (the template trips Mar-27 only); the brief attaches no consequence, so a flag is good craft, a cure mechanic is not asked for. Base 2027 EBITDA and Downside 2027-29 EBITDA are negative, as in the template. Monthly structure must stay. Bridge components (new / expansion / contraction 0 / churn) are not keyed, only the tie. Downside 2030 IRR is about -0.9%: judge near-misses there against the MOIC.",
+  "descriptions": {
+    "total_arr_dec_2027": "Total ARR at Dec-2027, all four segments, under retention by customer age from Jan-27 (cohort build: Dec-26 base split 70/18/12, one cohort per signing month), full dollars (Summary 'Total ARR' row / ACV Total ARR). NOT Summary 'Ending Booked ARR' unless the bridge was fixed to tie, NOT the template's segment-rate ARR, NOT Dec-2030.",
+    "total_arr_dec_2027_model_output": "Model_Output ARR section 'Total ARR' at 2027 ($000s): Total ARR at Dec-2027. NOT Model_Output 'Ending ARR' (bridge) unless it ties, NOT Dec-2030.",
+    "total_arr_dec_2027_irr": "IRR tab exit 'ARR' for the 2027 exit (column for 12/31/2027): Total ARR at Dec-2027. NOT TEV (ARR x multiple), NOT another exit year.",
+    "total_arr_dec_2027_model_output_valuation": "Model_Output valuation block 'ARR' for 2027 ($, read from the IRR tab): Total ARR at Dec-2027. NOT Total Enterprise Value, NOT another year.",
+    "total_arr_dec_2027_summary_valuation": "Summary 'Valuation Summary' 'Total ARR' for 2027 ($000s; template reads the bridge's 'Ending Booked ARR'): Total ARR at Dec-2027. NOT Total EV, NOT the template's -114.3k gapped figure.",
+    "total_arr_dec_2027_debt": "Debt tab ARR Leverage Covenant 'ARR Balance' at Dec-2027: Total ARR at Dec-2027. NOT the debt balance, NOT the Debt/ARR ratio.",
+    "total_arr_dec_2030": "Total ARR at Dec-2030, all four segments, under retention by customer age from Jan-27 (cohort build: Dec-26 base split 70/18/12, one cohort per signing month), full dollars (Summary 'Total ARR' row / ACV Total ARR). NOT Summary 'Ending Booked ARR' unless the bridge was fixed to tie, NOT the template's segment-rate ARR, NOT Dec-2027.",
+    "total_arr_dec_2030_model_output": "Model_Output ARR section 'Total ARR' at 2030 ($000s): Total ARR at Dec-2030. NOT Model_Output 'Ending ARR' (bridge) unless it ties, NOT Dec-2027.",
+    "total_arr_dec_2030_irr": "IRR tab exit 'ARR' for the 2030 exit (column for 12/31/2030): Total ARR at Dec-2030. NOT TEV (ARR x multiple), NOT another exit year.",
+    "total_arr_dec_2030_model_output_valuation": "Model_Output valuation block 'ARR' for 2030 ($, read from the IRR tab): Total ARR at Dec-2030. NOT Total Enterprise Value, NOT another year.",
+    "total_arr_dec_2030_summary_valuation": "Summary 'Valuation Summary' 'Total ARR' for 2030 ($000s; template reads the bridge's 'Ending Booked ARR'): Total ARR at Dec-2030. NOT Total EV, NOT the template's -114.3k gapped figure.",
+    "total_arr_dec_2030_debt": "Debt tab ARR Leverage Covenant 'ARR Balance' at Dec-2030: Total ARR at Dec-2030. NOT the debt balance, NOT the Debt/ARR ratio.",
+    "arr_enterprise_dec_2030": "Enterprise (direct) segment ARR at Dec-2030 (12 x the segment's MRR = sum of its cohorts), full dollars (Summary / ACV segment ARR row). NOT Channel Partner - Enterprise, NOT Total ARR, NOT Dec-2027.",
+    "arr_enterprise_dec_2030_model_output": "Model_Output ARR-by-segment row for Enterprise (direct) at 2030 ($000s). NOT Channel Partner - Enterprise, NOT Total ARR, NOT 2027.",
+    "arr_mid_market_dec_2030": "Mid-Market (direct) segment ARR at Dec-2030 (12 x the segment's MRR = sum of its cohorts), full dollars (Summary / ACV segment ARR row). NOT Channel Partner - Mid-Market, NOT Total ARR, NOT Dec-2027.",
+    "arr_mid_market_dec_2030_model_output": "Model_Output ARR-by-segment row for Mid-Market (direct) at 2030 ($000s). NOT Channel Partner - Mid-Market, NOT Total ARR, NOT 2027.",
+    "arr_cp_enterprise_dec_2030": "Channel Partner - Enterprise segment ARR at Dec-2030 (12 x the segment's MRR = sum of its cohorts), full dollars (Summary / ACV segment ARR row). NOT direct Enterprise or Channel Partner - Mid-Market, NOT Total ARR, NOT Dec-2027.",
+    "arr_cp_enterprise_dec_2030_model_output": "Model_Output ARR-by-segment row for Channel Partner - Enterprise at 2030 ($000s). NOT direct Enterprise or Channel Partner - Mid-Market, NOT Total ARR, NOT 2027.",
+    "arr_cp_mid_market_dec_2030": "Channel Partner - Mid-Market segment ARR at Dec-2030 (12 x the segment's MRR = sum of its cohorts), full dollars (Summary / ACV segment ARR row). NOT direct Mid-Market or Channel Partner - Enterprise, NOT Total ARR, NOT Dec-2027.",
+    "arr_cp_mid_market_dec_2030_model_output": "Model_Output ARR-by-segment row for Channel Partner - Mid-Market at 2030 ($000s). NOT direct Mid-Market or Channel Partner - Enterprise, NOT Total ARR, NOT 2027.",
+    "ending_customers_dec_2027": "Ending customers at Dec-2027 = sum of the four segments' ending customers (each customer once; fractional is expected), under retention by customer age from Jan-27 (cohort build: Dec-26 base split 70/18/12, one cohort per signing month): Summary logo bridge 'Ending Logos'. NOT a total that adds Channel Partner - Mid-Market twice via 'Other Logos' (template quirk #8), NOT new customers, NOT Dec-2030.",
+    "ending_customers_dec_2027_summary_by_segment": "Ending customers at Dec-2027 = sum of the four segments' ending customers (each customer once; fractional is expected), under retention by customer age from Jan-27 (cohort build: Dec-26 base split 70/18/12, one cohort per signing month): the TOTAL of Summary's by-segment logo block (rows Enterprise / Mid-Market / CP-Enterprise / CP-Mid-Market Logos, template's second 'Ending Logos'). NOT the template sum that includes 'Other Logos' (a copy of CP-Mid-Market, quirk #8), NOT Dec-2030.",
+    "ending_customers_dec_2027_model_output": "Ending customers at Dec-2027 = sum of the four segments' ending customers (each customer once; fractional is expected), under retention by customer age from Jan-27 (cohort build: Dec-26 base split 70/18/12, one cohort per signing month): Model_Output logo bridge 'Ending Logos' (first logo block). NOT Dec-2030.",
+    "ending_customers_dec_2027_model_output_by_segment": "Ending customers at Dec-2027 = sum of the four segments' ending customers (each customer once; fractional is expected), under retention by customer age from Jan-27 (cohort build: Dec-26 base split 70/18/12, one cohort per signing month): the TOTAL of Model_Output's by-segment logo block (template 'Group / Individual / Other Logos' = Summary Enterprise / CP-MM / 'Other' rows, then 'Ending Logos'). NOT the template's Enterprise + CP-Mid-Market + CP-Mid-Market sum, NOT Dec-2030.",
+    "ending_customers_dec_2030": "Ending customers at Dec-2030 = sum of the four segments' ending customers (each customer once; fractional is expected), under retention by customer age from Jan-27 (cohort build: Dec-26 base split 70/18/12, one cohort per signing month): Summary logo bridge 'Ending Logos'. NOT a total that adds Channel Partner - Mid-Market twice via 'Other Logos' (template quirk #8), NOT new customers, NOT Dec-2027.",
+    "ending_customers_dec_2030_summary_by_segment": "Ending customers at Dec-2030 = sum of the four segments' ending customers (each customer once; fractional is expected), under retention by customer age from Jan-27 (cohort build: Dec-26 base split 70/18/12, one cohort per signing month): the TOTAL of Summary's by-segment logo block (rows Enterprise / Mid-Market / CP-Enterprise / CP-Mid-Market Logos, template's second 'Ending Logos'). NOT the template sum that includes 'Other Logos' (a copy of CP-Mid-Market, quirk #8), NOT Dec-2027.",
+    "ending_customers_dec_2030_model_output": "Ending customers at Dec-2030 = sum of the four segments' ending customers (each customer once; fractional is expected), under retention by customer age from Jan-27 (cohort build: Dec-26 base split 70/18/12, one cohort per signing month): Model_Output logo bridge 'Ending Logos' (first logo block). NOT Dec-2027.",
+    "ending_customers_dec_2030_model_output_by_segment": "Ending customers at Dec-2030 = sum of the four segments' ending customers (each customer once; fractional is expected), under retention by customer age from Jan-27 (cohort build: Dec-26 base split 70/18/12, one cohort per signing month): the TOTAL of Model_Output's by-segment logo block (template 'Group / Individual / Other Logos' = Summary Enterprise / CP-MM / 'Other' rows, then 'Ending Logos'). NOT the template's Enterprise + CP-Mid-Market + CP-Mid-Market sum, NOT Dec-2027.",
+    "ending_customers_enterprise_dec_2030": "Enterprise (direct) ending customers at Dec-2030 (sum of the segment's cohorts), Summary 'Enterprise (direct) Logos' / ACV segment ending customers. NOT Channel Partner - Enterprise, NOT all segments, NOT Dec-2027.",
+    "ending_customers_enterprise_dec_2030_model_output": "Model_Output's Enterprise (direct) customer row at 2030 (template label 'Group Logos'): Enterprise (direct) ending customers at Dec-2030. NOT Channel Partner - Enterprise, NOT the total.",
+    "ending_customers_cp_mid_market_dec_2030": "Channel Partner - Mid-Market ending customers at Dec-2030 (sum of the segment's cohorts), Summary 'Channel Partner - Mid-Market Logos' / ACV segment ending customers. NOT direct Mid-Market or Channel Partner - Enterprise, NOT all segments, NOT Dec-2027.",
+    "ending_customers_cp_mid_market_dec_2030_model_output": "Model_Output's Channel Partner - Mid-Market customer row at 2030 (template label 'Individual Logos'): Channel Partner - Mid-Market ending customers at Dec-2030. NOT direct Mid-Market or Channel Partner - Enterprise, NOT the total.",
+    "customers_leaving_2028": "Customers leaving during fiscal 2028 = sum of churned customers Jan-Dec 2028, all four segments, each cohort's band churn rate x its customers (sign may be negative in the logo bridge). Summary 'Churned Logos' 2028 / ACV churned logos summed. NOT churned ARR or MRR, NOT the template's ROUND(churned MRR / ARPA) count, NOT 2027 or 2030.",
+    "customers_leaving_2028_model_output": "Model_Output 'Churned Logos' for 2028: customers leaving in fiscal 2028, all segments. NOT churned ARR, NOT another year.",
+    "arr_signed_2030_dec_2030": "ARR at Dec-2030 from customers signed in 2030 = 12 x Dec-2030 MRR of the Mar / Jun / Sep / Dec 2030 signing cohorts, all segments (after their own churn and growth), full dollars. NOT new ARR booked in 2030 at signing (12 x new MRR), NOT total Dec-2030 ARR, NOT customers signed 2027-2029.",
+    "ebitda_2030": "EBITDA for fiscal 2030, full dollars (P&L Annual line labelled 'Adjusted EBITDA', which is plain EBITDA). NOT net income, NOT EBIT, NOT the template's segment-rate EBITDA, NOT 2029.",
+    "ebitda_2030_summary": "Summary 'EBITDA' for 2030 ($000s). NOT EBITDA margin, NOT 2029.",
+    "ebitda_2030_model_output": "Model_Output 'EBITDA' for 2030 ($). NOT EBITDA margin, NOT Gross Profit.",
+    "leverage_dec_2028": "Debt / ARR at Dec-2028 = term loan balance incl. PIK / Total ARR (Debt tab ARR Leverage Covenant 'Debt/ARR'), as a multiple. NOT the 2.0x covenant limit, NOT 'ARR Needed to be Compliant', NOT Dec-2027.",
+    "cash_dec_2030": "Cash balance at Dec-2030 (Balance Sheet Monthly cash, December 2030), full dollars. NOT 2030 cash flow, NOT Liquidity, NOT Dec-2029.",
+    "cash_dec_2030_irr": "IRR tab '(+) Cash' for the 2030 exit (also Model_Output valuation '(+) Cash' 2030): cash at Dec-2030. NOT equity value, NOT another exit year.",
+    "sponsor_moic_2028": "Sponsor MOIC for the 2028 exit (IRR tab 'Sponsor MOIC', exit 12/31/2028) = sponsor proceeds / sponsor equity. NOT IRR, NOT the 2030 exit, NOT the template's segment-rate MOIC.",
+    "sponsor_moic_2028_summary": "Summary Valuation Summary 'MOIC' for 2028: sponsor MOIC for the 2028 exit. NOT Total EV, NOT another year.",
+    "sponsor_moic_2030": "Sponsor MOIC for the 2030 exit (IRR tab 'Sponsor MOIC', exit 12/31/2030) = sponsor proceeds / sponsor equity. NOT IRR, NOT the 2028 exit, NOT the template's segment-rate MOIC.",
+    "sponsor_moic_2030_summary": "Summary Valuation Summary 'MOIC' for 2030: sponsor MOIC for the 2030 exit. NOT Total EV, NOT another year.",
+    "sponsor_irr_2030": "Sponsor IRR (XIRR) for the 2030 exit (IRR tab 'Sponsor IRR', column 12/31/2030), as a decimal. NOT MOIC, NOT the 2029 or 2028 exit."
+  }
+}
